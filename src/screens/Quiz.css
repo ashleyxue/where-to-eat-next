@@ -1,0 +1,143 @@
+.quiz { display: flex; flex-direction: column; gap: 22px; }
+
+.quiz-top { display: flex; align-items: center; justify-content: space-between; }
+
+/* Four little plates: filled once answered */
+.progress { display: flex; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.progress li {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  background: var(--white);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+.progress li.now { border-color: var(--navy); }
+.progress li.done { background: var(--star); border-color: var(--star); }
+
+.step { display: flex; flex-direction: column; gap: 18px; animation: step-in 0.35s ease both; }
+@keyframes step-in { from { opacity: 0; transform: translateX(18px); } }
+
+.q-title { font-size: clamp(34px, 10vw, 42px); }
+.q-sub { margin: -10px 0 0; color: var(--ink-soft); font-size: 15px; }
+
+/* The Chicago star that lands on a choice */
+.stamp {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 24px;
+  height: 24px;
+  fill: var(--star);
+  transform: scale(0) rotate(-90deg);
+  transition: transform 0.3s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+[aria-pressed='true'] .stamp { transform: scale(1) rotate(0); }
+
+button.tile, button.price-tag, button.craving, button.way { position: relative; border: none; text-align: left; }
+.tile:focus-visible, .price-tag:focus-visible, .craving:focus-visible, .way:focus-visible {
+  outline: 3px solid var(--sky-deep);
+  outline-offset: 3px;
+}
+
+/* Occasion: big, soft tiles */
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  aspect-ratio: 1 / 0.86;
+  padding: 16px;
+  border-radius: 26px;
+  box-shadow: inset 0 0 0 2px transparent;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+.tile:active { transform: scale(0.97); }
+.tone-0 { background: var(--sky-soft); }
+.tone-1 { background: var(--star-soft); }
+.tone-2 { background: var(--white); box-shadow: inset 0 0 0 1.5px var(--line); }
+.tile[aria-pressed='true'] { box-shadow: inset 0 0 0 2.5px var(--navy); }
+.tile-emoji { font-size: 38px; line-height: 1; }
+.tile-label { font-family: var(--serif); font-size: 20px; font-weight: 600; line-height: 1.1; }
+
+/* Budget: hang tags that grow with the price */
+.tags { display: flex; flex-direction: column; gap: 12px; }
+.price-tag {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 16px 20px 16px 40px;
+  border-radius: 10px 22px 22px 10px;
+  background: var(--white);
+  box-shadow: inset 0 0 0 1.5px var(--line);
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+.price-tag:active { transform: scale(0.98); }
+.size-1 { width: 64%; }
+.size-2 { width: 76%; }
+.size-3 { width: 88%; }
+.size-4 { width: 100%; }
+.tag-hole {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: var(--cream);
+  box-shadow: inset 0 0 0 1.5px var(--line);
+}
+.tag-price { font-family: var(--serif); font-size: 26px; font-weight: 700; color: var(--sky-deep); }
+.tag-name { font-size: 15px; color: var(--ink-soft); }
+.price-tag .stamp { top: 50%; margin-top: -12px; right: 14px; }
+.price-tag[aria-pressed='true'] { background: var(--sky-soft); box-shadow: none; }
+
+/* Cuisine: little plates */
+.plates { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 8px; }
+.craving { display: grid; justify-items: center; gap: 6px; background: none; padding: 0; text-align: center; }
+.craving-plate {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  font-size: 46px;
+  background: radial-gradient(circle, var(--white) 0 54%, #f1f2ef 56% 100%);
+  box-shadow: 0 3px 8px rgba(30, 43, 69, 0.1), inset 0 0 0 1px var(--line);
+  transition: box-shadow 0.2s ease, transform 0.15s ease;
+}
+.craving:active .craving-plate { transform: scale(0.94); }
+.craving[aria-pressed='true'] .craving-plate { box-shadow: 0 3px 8px rgba(30, 43, 69, 0.1), inset 0 0 0 3px var(--star); }
+.craving-plate .stamp { top: -2px; right: -2px; width: 26px; height: 26px; }
+.craving-label { text-align: center; font-size: 15px; font-weight: 500; line-height: 1.2; max-width: 110px; }
+.step-next { justify-content: center; margin-top: 6px; }
+
+/* Distance: how you're getting there */
+.ways { display: flex; flex-direction: column; gap: 12px; }
+.way {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: 999px;
+  background: var(--white);
+  box-shadow: inset 0 0 0 1.5px var(--line);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.way:disabled { opacity: 0.5; cursor: wait; }
+.way-emoji { font-size: 30px; }
+.way-text { display: grid; }
+.way-label { font-family: var(--serif); font-size: 22px; font-weight: 600; }
+.way-note { font-size: 14px; color: var(--ink-soft); }
+.way .stamp { top: 50%; margin-top: -12px; right: 22px; }
+.way[aria-pressed='true'] { background: var(--navy); color: var(--white); box-shadow: none; }
+.way[aria-pressed='true'] .way-note { color: var(--sky-soft); }
+
+.from { margin: 4px 0 0; font-size: 14px; color: var(--ink-soft); }
+.from strong { color: var(--ink); }
+.from-note { display: block; margin-top: 4px; font-size: 12px; }
+
+.surprise .craving-plate { box-shadow: none; outline: 2px dashed var(--star); outline-offset: -6px; }
+.surprise:active .craving-plate { transform: scale(0.94) rotate(-12deg); }

@@ -1,0 +1,50 @@
+.landing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  text-align: center;
+  background: var(--cream);
+}
+
+.landing-art { width: min(64vw, 250px); height: auto; }
+
+.landing-copy { display: grid; gap: 12px; }
+.landing-title {
+  font-size: clamp(42px, 12.5vw, 54px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  max-width: 9ch;
+  margin: 0 auto;
+}
+
+.landing-cta {
+  justify-content: center;
+  max-width: 320px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* The EAT sign lights up letter by letter like neon, then flickers now and then */
+.neon {
+  opacity: 0.25;
+  animation: neon-on 0.5s linear forwards, neon-flicker 7s infinite;
+  filter: drop-shadow(0 0 3px #fff6d8);
+}
+.neon-0 { animation-delay: 0.5s, 3s; }
+.neon-1 { animation-delay: 0.9s, 3.4s; }
+.neon-2 { animation-delay: 1.3s, 3.8s; }
+@keyframes neon-on {
+  0% { opacity: 0.25; }
+  40% { opacity: 1; }
+  60% { opacity: 0.35; }
+  100% { opacity: 1; }
+}
+@keyframes neon-flicker {
+  0%, 90%, 94%, 100% { opacity: 1; }
+  92% { opacity: 0.3; }
+}
+
+.landing { --tomato: #C1272D; }

@@ -1,0 +1,203 @@
+import { useEffect, useMemo, useState } from 'react';
+import { Circle, MapContainer, Marker, TileLayer, useMap } from 'react-leaflet';
+import L from 'leaflet';
+import RESTAURANTS from '../data/restaurants.json';
+import BottomSheet from '../components/BottomSheet.jsx';
+import RadiusSlider from '../components/RadiusSlider.jsx';
+import RestaurantCard from '../components/RestaurantCard.jsx';
+import LocationPicker from '../components/LocationPicker.jsx';
+import { spoonIcon, youIcon } from '../components/SpoonMarker.js';
+import { rankRestaurants } from '../lib/rank.js';
+import { formatMiles } from '../lib/geo.js';
+import { RADIUS_MAX, cuisineGroupLabel, cuisineLabel, occasionLabel, priceLabel } from '../lib/options.js';
+import './Results.css';
+
+const MILES_TO_M = 1609.34;
+
+/** Keeps the radius circle in view above the bottom sheet. */
+function FitToRadius({ origin, radius, sheetShare }) {
+  const map = useMap();
+  useEffect(() => {
+    const bounds = L.latLng(origin.lat, origin.lng).toBounds(radius * MILES_TO_M * 2);
+    const sheetPx = map.getSize().y * sheetShare;
+    map.flyToBounds(bounds, { paddingTopLeft: [16, 70], paddingBottomRight: [16, sheetPx], duration: 0.6 });
+  }, [map, origin.lat, origin.lng, radius, sheetShare]);
+  return null;
+}
+
+/** Pans so the selected spoon sits in the visible part of the map. */
+function PanToSelected({ selected, sheetShare }) {
+  const map = useMap();
+  useEffect(() => {
+    if (!selected) return;
+    const sheetPx = map.getSize().y * sheetShare;
+    const point = map.project([selected.lat, selected.lng]).add([0, sheetPx / 2]);
+    map.panTo(map.unproject(point), { animate: true });
+  }, [map, selected, sheetShare]);
+  return null;
+}
+
+export default function Results({ answers, location, onLocationChange, onBack }) {
+  const [radius, setRadius] = useState(answers.radius);
+  const [selectedId, setSelectedId] = useState(null);
+  const [cardOpen, setCardOpen] = useState(false);
+  const [pickingLocation, setPickingLocation] = useState(false);
+  const [sheetShare, setSheetShare] = useState(0.55);
+
+  const { results, inRange, fewResults } = useMemo(
+    () => rankRestaurants(RESTAURANTS, answers, location, radius),
+    [answers, location, radius]
+  );
+
+  const PAGE = 6;
+  const [shown, setShown] = useState(PAGE);
+  useEffect(() => setShown(PAGE), [answers, location, radius]);
+  const visible = results.slice(0, shown);
+
+  const selected = results.find((r) => r.id === selectedId) ?? null;
+
+  const open = (id) => {
+    setSelectedId(id);
+    setCardOpen(true);
+  };
+
+  const summary = [
+    occasionLabel(answers.occasion),
+    answers.budgets.map(priceLabel).join(' / '),
+    answers.cuisines.length ? answers.cuisines.map(cuisineGroupLabel).join(', ') : 'any cuisine',
+  ].join(' · ');
+
+  return (
+    <main className="results">
+      <MapContainer
+        className="map"
+        center={[location.lat, location.lng]}
+        zoom={13}
+        zoomControl={false}
+        attributionControl={true}
+      >
+        {/* OpenStreetMap's free tiles: no API key. Softened with CSS (.map-tiles) to fit the palette. */}
+        <TileLayer
+          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          className="map-tiles"
+          maxZoom={19}
+        />
+        <Circle
+          center={[location.lat, location.lng]}
+          radius={radius * MILES_TO_M}
+          pathOptions={{ color: '#2F8FC4', weight: 1.5, dashArray: '4 6', fillColor: '#5DB7E5', fillOpacity: 0.1 }}
+        />
+        <Marker
+          position={[location.lat, location.lng]}
+          icon={youIcon}
+          draggable
+          zIndexOffset={1000}
+          eventHandlers={{
+            dragend: (e) => {
+              const { lat, lng } = e.target.getLatLng();
+              onLocationChange({ lat, lng, label: 'Dropped pin', source: 'pin', note: null });
+            },
+          }}
+        />
+        {visible.map((r, i) => (
+          <Marker
+            key={r.id}
+            position={[r.lat, r.lng]}
+            icon={spoonIcon({ rank: i + 1, selected: r.id === selectedId })}
+            zIndexOffset={r.id === selectedId ? 900 : 0}
+            title={r.name}
+            eventHandlers={{ click: () => open(r.id) }}
+          />
+        ))}
+        <FitToRadius origin={location} radius={radius} sheetShare={sheetShare} />
+        <PanToSelected selected={selected} sheetShare={sheetShare} />
+      </MapContainer>
+
+      <div className="map-top">
+        <button className="icon-btn" onClick={onBack} aria-label="Back to questions">←</button>
+        <button className="location-pill" onClick={() => setPickingLocation(true)}>
+          📍 {location.label} <span aria-hidden="true">▾</span>
+        </button>
+      </div>
+
+      <BottomSheet
+        onHeightChange={setSheetShare}
+        header={
+          <div className="sheet-header">
+            <h1 className="display">Your spots</h1>
+            <p className="sheet-summary">{summary}</p>
+          </div>
+        }
+      >
+        <div className="sheet-controls">
+          <RadiusSlider value={radius} onChange={setRadius} />
+          {location.note && <p className="sheet-note">{location.note}</p>}
+        </div>
+
+        {fewResults && (
+          <div className="few">
+            <p>
+              {inRange === 0 ? 'No' : `Only ${inRange}`}
+              {answers.cuisines?.length ? ` ${answers.cuisines.map(cuisineGroupLabel).join(" or ")}` : ''}{' '}
+              {inRange === 1 ? 'spot' : 'spots'} within {radius} mi.
+              {radius < RADIUS_MAX && ' Try widening your radius.'}
+            </p>
+            {radius < RADIUS_MAX && (
+              <button className="chip" onClick={() => setRadius(Math.min(RADIUS_MAX, radius + 3))}>
+                + 3 miles
+              </button>
+            )}
+          </div>
+        )}
+
+        <ol className="result-list">
+          {visible.map((r, i) => (
+            <li key={r.id}>
+              <button
+                className={`result ${r.id === selectedId ? 'result-selected' : ''}`}
+                onClick={() => open(r.id)}
+              >
+                <span className="result-rank">{i + 1}</span>
+                <span className="result-main">
+                  <span className="result-name">{r.name}</span>
+                  <span className="result-sub">
+                    {r.neighborhood} · {cuisineLabel(r.cuisine[0])} · {priceLabel(r.price)}
+                  </span>
+                  <span className="result-vibe">{r.vibe}</span>
+                </span>
+                <span className="result-side">
+                  <span className="result-dist">{formatMiles(r.distance)}</span>
+                </span>
+              </button>
+            </li>
+          ))}
+        </ol>
+        {results.length > shown && (
+          <button className="btn btn-ghost show-more" onClick={() => setShown((n) => n + PAGE)}>
+            Show {Math.min(PAGE, results.length - shown)} more
+          </button>
+        )}
+        <p className="sheet-fine">
+          Hand-picked list. No ads, no sponsored spots.
+        </p>
+      </BottomSheet>
+
+      {cardOpen && selected && (
+        <RestaurantCard restaurant={selected} answers={answers} onClose={() => setCardOpen(false)} />
+      )}
+
+      {pickingLocation && (
+        <LocationPicker
+          current={location}
+          onPick={(loc) => {
+            onLocationChange(loc);
+            setSelectedId(null);
+            setPickingLocation(false);
+          }}
+          onClose={() => setPickingLocation(false)}
+        />
+      )}
+    </main>
+  );
+}
