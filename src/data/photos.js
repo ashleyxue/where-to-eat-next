@@ -1,4 +1,5 @@
-// Example photos from Unsplash (free to use), matched by cuisine.
+// Real photos come from the restaurant's own website (data-src/photos.py).
+// Fallback: example photos from Unsplash (free to use), matched by cuisine.
 // They show the *kind* of food, not the actual restaurant. Swap in real
 // photos later by giving a restaurant its own `photos: [url, ...]` list.
 
@@ -40,12 +41,15 @@ const EMOJI = {
 };
 
 /**
- * Up to 3 photos for a restaurant. A real photo of the place (from Wikimedia
- * Commons, with its credit) comes first when we have one; the rest are cuisine examples.
+ * Up to 4 photos for a restaurant. Real photos come first: ones from the
+ * restaurant's own website, then a Wikimedia Commons photo; cuisine examples fill the rest.
  */
-export function photosFor(r) {
+export function photosFor(r, max = 4) {
   const emoji = EMOJI[r.cuisine[0]] ?? '🍽️';
-  const real = r.photo ? [{ ...r.photo, alt: r.name, emoji, real: true }] : [];
+  const site = (r.sitePhotos ?? []).map((url) => ({ url, alt: r.name, emoji, real: true, fromSite: true }));
+  const wiki = r.photo ? [{ ...r.photo, alt: r.name, emoji, real: true }] : [];
+  const real = [...site, ...wiki];
+  if (real.length >= 2) return real.slice(0, max);
 
   const seen = new Set();
   const picks = [];
@@ -59,5 +63,5 @@ export function photosFor(r) {
   }
   const room = r.price >= 3 ? ROOMS.fancy : ROOMS.casual;
   const examples = [...picks.slice(0, 2), { url: u(room[0]), alt: room[1], emoji }];
-  return [...real, ...examples].slice(0, 3);
+  return [...real, ...examples].slice(0, Math.min(max, 3));
 }

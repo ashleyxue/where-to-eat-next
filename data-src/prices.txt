@@ -1,0 +1,36 @@
+# Per-person price range shown in the app, when it differs from the tier default.
+# Tier defaults: 1 = $10–30, 2 = $30–50, 3 = $50–70, 4 = $70–100
+# name | range
+Alinea | $350+
+Next | $200+
+Smyth | $300+
+Oriole | $300+
+Ever | $300+
+Esmé | $250+
+Schwa | $200+
+Indienne | $150+
+Topolobampo | $150+
+Mako | $200+
+Kyōten | $400+
+Omakase Yume | $175+
+Jeong | $150+
+Bonyeon | $200+
+El Ideas | $250+
+Moody Tongue | $250+
+Elske | $150+
+Kasama | $30–50 by day, $300+ tasting
+Cariño | $150+
+Han 202 | $50–70
+Asador Bastian | $100–150
+Swift & Sons | $100–150
+Bavette's Bar & Boeuf | $100–150
+Gene & Georgetti | $80–120
+Gibsons Bar & Steakhouse | $100–150
+Joe's Seafood, Prime Steak & Stone Crab | $100–150
+Maple & Ash | $120–175
+Chicago Cut Steakhouse | $100–150
+RPM Steak | $120–175
+RPM Seafood | $100–150
+Adalina | $90–130
+Tre Dita | $100–150
+Boka | $100–150

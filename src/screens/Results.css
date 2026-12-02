@@ -141,15 +141,23 @@
 .few p { margin: 0; }
 .few .chip { flex: none; padding: 7px 12px; font-size: 13px; }
 
+/* How we rank */
+.how-ranked { margin: 10px 2px 0; font-size: 13px; color: var(--ink-soft); }
+.how-ranked summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.how-ranked ul { list-style: none; margin: 8px 0 4px; padding: 0; display: grid; gap: 5px; }
+.how-ranked li { display: grid; grid-template-columns: 130px 1fr 24px; align-items: center; gap: 8px; }
+.how-bar { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--blush) var(--w), var(--line) var(--w)); }
+.how-ranked strong { text-align: right; color: var(--ink); }
+.how-ranked p { margin: 4px 0 0; }
+
 /* Result list */
-.result-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.result-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
 
 .result {
   width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 14px;
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px 12px;
   border: 1.5px solid transparent;
   border-radius: 18px;
   background: var(--white);
@@ -159,33 +167,32 @@
 .result:active { transform: scale(0.99); }
 .result-selected { border-color: var(--tomato); }
 
-.result-rank {
-  flex: none;
-  width: 30px;
-  height: 30px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--blush);
-  color: var(--white);
-  font-weight: 700;
-  font-size: 14px;
-}
-.result-rank.is-gem { background: var(--orange); }
+.result-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 6px; }
+.thumb { width: 100%; height: 74px; object-fit: cover; border-radius: 10px; background: var(--cream); display: block; }
+.thumb:first-child { border-radius: 12px 4px 4px 12px; }
+.thumb:last-child { border-radius: 4px 12px 12px 4px; }
+.thumb-fallback { display: grid; place-items: center; font-size: 28px; }
 
-.result-main { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.result-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
 .result-name { font-family: var(--serif); font-weight: 600; font-size: 18px; line-height: 1.15; }
-.result-sub { font-size: 13px; color: var(--ink-soft); }
-.result-vibe {
-  font-size: 13px;
-  color: var(--olive);
-  font-weight: 500;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+.result-match { flex: none; font-size: 12px; font-weight: 700; color: var(--blush); }
+.result-sub { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-soft); }
+.cuisine-icons { display: inline-flex; gap: 3px; }
+.cuisine-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--sky-soft);
+  font-size: 14px;
+  line-height: 1;
+  vertical-align: middle;
 }
-.result-side { flex: none; display: grid; justify-items: end; gap: 6px; }
-.result-dist { font-size: 13px; font-weight: 700; }
+.result-why { font-size: 13px; line-height: 1.35; color: var(--ink); }
+.result-why strong { color: var(--olive); font-weight: 700; }
+.result-why-off { color: var(--ink-soft); font-style: italic; }
+.result-travel { font-size: 12px; font-weight: 700; color: var(--sky-deep); }
 
 .sheet-fine { margin: 16px 6px 4px; font-size: 12px; color: var(--ink-soft); text-align: center; }
 .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin: 0 2px 0 8px; vertical-align: middle; }
@@ -257,9 +264,11 @@
   font-weight: 500;
 }
 
-.card-good { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 14px; }
-.card-good span { padding: 4px 10px; border-radius: var(--radius-pill); background: var(--white); border: 1px solid var(--line); }
-.card-good .good-match { background: var(--blush); color: var(--white); border-color: transparent; }
+.card-why { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14px; }
+.card-why li { padding: 8px 12px; border-radius: 12px; background: var(--white); border: 1px solid var(--line); }
+.card-why strong { display: block; font-size: 12px; color: var(--olive); }
+.card-why .good-match { border-color: var(--blush); }
+.card-why .good-match strong { color: var(--blush); }
 
 .card-address { margin: 6px 0 4px; font-size: 14px; color: var(--ink-soft); }
 .card-body .btn { text-decoration: none; }

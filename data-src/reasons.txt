@@ -1,0 +1,299 @@
+# Why each restaurant suits an occasion. Merged into restaurants.json by build.py.
+# name | occasion: reason; occasion: reason
+# Occasions: date friends solo family quick late  (one short phrase each)
+
+Lou Mitchell's | family: Big booths, free donut holes, kids love it; solo: Counter seats and fast, friendly service
+The Berghoff | family: Roomy hall and hearty plates everyone likes; friends: Steins and schnitzel at the old bar
+Cafecito | quick: Order at the counter, out in ten minutes; solo: Grab a Cubano and a stool by the window
+Cindy's | date: Sunset views over the park and lake; friends: Shareable plates and drinks on the terrace
+Billy Goat Tavern | quick: Burgers hit the counter in minutes; solo: Belly up to the bar, nobody minds; late: Open late for a post-bar cheezborger
+Shaw's Crab House | date: Martinis and oysters in a clubby room
+Frontera Grill | date: Festive, colorful room with great margaritas; friends: Share moles and guac around a big table
+Lou Malnati's | family: Deep dish everyone agrees on; friends: Split a couple of pies for the table
+Mr. Beef | quick: Beef in hand in five minutes; solo: Stand at the counter like a regular; late: Open late for a dipped beef
+Gene & Georgetti | date: Old-school glamour with white-jacket service
+Quartino | friends: Cheap carafes and lots of small plates to pass; family: Pizza and pasta for every age, easy prices
+Cafe Iberico | friends: Loud, cheap and made for big groups with sangria
+The Purple Pig | friends: Small plates built for sharing; date: Wine-bar energy and rich plates to split
+Robert's Pizza and Dough Co. | friends: Pies and beers by the river; date: River views and a laid-back pizza night
+Bavette's Bar & Boeuf | date: Dim, jazzy and made for lingering
+Au Cheval | late: Kitchen runs late and the burger tastes better then; friends: Loud, fun room with famous burgers; date: Dim, buzzy diner for a casual date
+Green Street Smoked Meats | friends: Picnic tables, beers and meat by the pound; late: Bar stays lively into the night
+Girl & the Goat | date: Bold shared plates spark conversation; friends: Order a bunch and pass it all around
+Avec | date: Cozy cedar room and a great wine list; friends: Communal tables make it easy to share
+Monteverde | date: Watch pasta made while you sip wine
+Publican | friends: Long communal tables and Belgian beer
+Duck Duck Goat | friends: Big shareable Chinese plates in playful rooms
+Rose Mary | date: Polished but warm, with standout pasta
+Momotaro | date: Sleek and intimate sushi counter
+Kumiko | date: Hushed, world-class cocktails for two; late: Downstairs bar runs late
+The Loyalist | late: Late kitchen and a cult burger; friends: Divey basement bar, easy hang
+Greek Islands | family: Flaming cheese and a huge menu for all ages
+Manny's Deli | family: Cafeteria line, something for everyone; quick: Grab a tray and go; solo: Corned beef at a counter seat
+Tempesta Market | quick: Sandwiches made fast; solo: Grab a sandwich and a seat
+Bari Foods | quick: Subs wrapped and out the door; solo: Classic sub counter, no fuss
+Coalfire | friends: Split a few charred pies over beers; date: Small, low-key pizza date
+Al's #1 Italian Beef | quick: Beef in hand in minutes; solo: Eat standing at the counter; late: Open late for a beef fix
+Mario's Italian Lemonade | quick: Walk-up window, icy treat to go; family: Kids love the lemon ice
+Pompei | family: Cheap, cozy, and pizza for everyone; quick: Square slices ready to grab
+Conte di Savoia | quick: Deli subs to go; solo: Browse the grocery and grab lunch
+Sweet Maple Cafe | family: Big breakfasts everyone shares; solo: Counter-friendly and cozy
+Tufano's Vernon Park Tap | family: Generous red-sauce plates, cash only; friends: Old-school tavern fun
+Carnitas Uruapan | quick: Carnitas by the pound, fast; family: Order a pound and feed everyone; solo: Quick plate of tacos
+5 Rabanitos | quick: Fast and chef-driven; friends: Cheap and fun to share; solo: Easy solo taco lunch
+Don Pedro Carnitas | quick: In and out with fresh carnitas; solo: Counter tacos, no fuss
+Taqueria El Milagro | quick: Cafeteria-style, quick and cheap; family: Kid-friendly and cheap; solo: Easy solo plate
+Birrieria Zaragoza | family: Big bowls of birria for the table; quick: One dish, done fast
+La Chaparrita | quick: Corner-store tacos in minutes; solo: Grab a stool at the counter; friends: Order every taco and share
+Taqueria Atotonilco | quick: Al pastor off the spit, fast; late: Open late for tacos
+La Catedral Cafe | family: Cozy brunch in a former church; friends: Brunch hangout with great coffee
+Vito & Nick's | family: Cheap tavern pizza and big booths; friends: Pitchers and thin-crust pies
+Original Rainbow Cone | family: Kids love the five-flavor cone; quick: Walk up and go; date: Classic summer date stop
+Lao Sze Chuan | friends: Fiery dishes for a big table; family: Lazy Susan feasts
+MingHin Cuisine | family: Dim sum to share for all ages; friends: Order lots of dim sum together
+Qing Xiang Yuan Dumplings | quick: Dumplings fast and cheap; solo: Bowl of dumplings for one; friends: Try every filling together
+Chi Café | late: Open very late; solo: Easy solo HK comfort food; friends: Cheap late-night hang
+Saint Anna Bakery | quick: Grab egg tarts on the go; solo: Pastry and a tea for one
+Ricobene's | quick: Breaded steak in minutes; family: Giant sandwiches to split; late: Open late
+Ed's Potsticker House | friends: Cheap, shareable plates; family: Big menu and friendly prices
+Maxwell Street Depot | late: Open all night; quick: Polish sausage through the window
+Kimski | friends: Fun bar food and beers; quick: Counter service, quick bites
+Ramova Grill | family: Classic diner booths; solo: Counter seats and chili
+Duck Inn | date: Supper-club charm with a great patio; friends: Cocktails and the famous duck hot dog
+Virtue | date: Warm, polished Southern dinner; family: Welcoming room and comforting food
+Valois | family: Cafeteria line with something for all; solo: Easy seat and a hot breakfast
+Medici on 57th | family: Pizzas and burgers for all ages; friends: Casual campus hangout
+Peach's Restaurant | family: Big brunch plates for the table; friends: Weekend brunch hang
+Chicago's Home of Chicken & Waffles | family: Comfort food everyone likes; friends: Big plates and Sunday vibes
+Daley's Restaurant | family: Old-school diner with easy prices; solo: Counter seat and a classic plate
+Lem's Bar-B-Q | late: Open late for rib tips; quick: Takeout window, fast; family: Feed everyone with a slab
+Brown Sugar Bakery | quick: Grab a caramel cake slice; family: Cake everyone loves
+Dat Donut | quick: In and out with the Big Dat; late: Open into the night
+Haire's Gulf Shrimp | quick: Fried shrimp to go, fast; family: Cheap baskets for everyone
+Calumet Fisheries | quick: Smoked fish to go; family: Fun road-trip stop by the bridge
+Twin Anchors | friends: Ribs and beers in a classic tavern; family: Welcoming and kid-friendly
+Chicago Pizza and Oven Grinder | date: Cozy basement room, unique pot pie; friends: Fun, quirky dinner to share
+Boka | date: Polished, romantic and plant-filled
+Pequod's Pizza | friends: Pan pizza and pitchers; family: Easy, casual and filling; late: Kitchen open late
+Galit | date: Warm, fire-kissed plates for two
+Batter & Berries | friends: Fun brunch with French toast flights; family: Sweet brunch kids enjoy
+Wiener's Circle | late: Late-night chaos is the point; quick: Char dogs, fast
+Del Seoul | quick: Korean tacos at the counter; friends: Cheap and fun to share
+mfk. | date: Tiny, intimate and great wine
+Ann Sather | family: Classic breakfast and cinnamon rolls; solo: Easy solo brunch
+Chicago Diner | friends: Veggie comfort food everyone enjoys; family: Shakes and comfort food
+Crisp | quick: Fast bowls and fried chicken; friends: Casual and cheap
+TAC Quick | quick: Fast Thai, BYOB; solo: Easy solo bowl
+Small Cheval | quick: Au Cheval burger with no wait; friends: Patio and burgers
+Big Star | late: Bar open late with tacos; friends: Patio, whiskey and tacos
+Piece Brewery and Pizzeria | friends: House beer and big pies; family: Roomy and casual
+Tortello | date: Casual but cute pasta night; solo: Pasta at the counter
+Le Bouchon | date: Tiny, candlelit French bistro
+Club Lucky | friends: Martinis and red sauce in a retro room
+Margie's Candies | family: Giant sundaes kids love; date: Sweet, old-fashioned date stop
+Redhot Ranch | late: Open late; quick: Dogs and fried shrimp fast
+Irazu | family: Cheap, friendly and BYOB; quick: Quick Costa Rican plates; friends: BYOB and shareable
+Sultan's Market | quick: Falafel in minutes; solo: Cheap solo lunch
+Kasama | date: Tasting menu for a special night; solo: Pastry and coffee by day
+Hoosier Mama Pie Company | quick: Slice of pie to go; date: Pie and coffee date
+Uncle Mike's Place | family: Filipino breakfast to share; solo: Counter-friendly diner
+Papa's Cache Sabroso | quick: Jibaritos fast; family: Cheap and filling
+Café Colao | quick: Grab a pastry and coffee; solo: Café seat for one
+Spinning J | solo: Soda fountain counter seats; family: Pie and egg creams for all
+Jimmy's Red Hots | quick: Dogs out the window; late: Open late
+Lula Cafe | date: Warm, artsy room and seasonal food; friends: Easy neighborhood dinner
+Daisies | date: Sunny, plant-filled room with great pasta; friends: Pasta and veggie plates to share
+Andros Taverna | date: Elevated Greek with a cozy room; friends: Share dips and grilled fish
+Longman & Eagle | late: Whiskey bar open late; friends: Great bar food and drinks
+Parson's Chicken & Fish | friends: Big patio and Negroni slushies; late: Bar runs late
+Bungalow by Middle Brow | friends: Beer and pizza in a bright hall; family: Spacious and kid-friendly
+Osteria Langhe | date: Intimate, wine-focused Italian
+Akahoshi Ramen | solo: Ramen counter for one; friends: Worth the wait together
+Superkhana International | friends: Playful dishes to share; date: Fun, colorful and different
+Kuma's Corner | friends: Loud metal and giant burgers; late: Kitchen open late
+Honey Butter Fried Chicken | friends: Fried chicken and drinks; family: Easy and everyone loves it
+Joong Boo Market | quick: Food court, fast; solo: Grab a stool and a bowl
+Smoque BBQ | family: BBQ everyone agrees on; friends: Share brisket and ribs
+Sabatino's | date: Candlelit supper club with a piano bar; family: Old-school and welcoming
+Spacca Napoli | date: Relaxed patio and great pizza; family: Easy Neapolitan pies for all
+Bayan Ko | date: Small, warm and unique; friends: Share Filipino-Cuban plates
+Cho Sun Ok | friends: BYOB bulgogi feasts; family: Homey Korean for all
+Boonie's Filipino Restaurant | friends: Shareable Filipino plates; family: Home-style and cheap
+Gene's Sausage Shop | friends: Rooftop beer garden; quick: Grab a sausage and go
+Bistro Campagne | date: Garden patio and French comfort
+Spoon Thai | quick: Fast Thai dishes; family: Cheap, crowd-pleasing menu
+Opart Thai House | family: Big menu and fair prices; quick: Fast and reliable
+Dancen | late: Korean pub open late; friends: Soju and bar food
+San Soo Gab San | late: Open very late for BBQ; friends: Grill at the table together
+Noon-O-Kabab | family: Big kebab platters to share; date: Calm, warm Persian room
+Semiramis | quick: Fresh-baked Lebanese, fast; family: Cheap and generous
+Salam Restaurant | quick: Falafel in minutes; solo: Cheap solo meal
+Nazareth Sweets | quick: Knafeh to go; date: Dessert-date stop
+Chicago Kalbi | friends: Grill at the table with friends
+Nhu Lan Bakery | quick: Banh mi in minutes; solo: Cheap solo lunch
+Smak Tak | family: Homey Polish plates for all; friends: Pierogi to share
+Superdawg | family: Drive-in fun for kids; quick: Order from the car; late: Open late
+Tank Noodle | family: Big menu and fair prices; friends: Pho and shareable plates
+Pho 777 | quick: Fast pho; solo: Bowl of pho for one
+Ba Le Bakery | quick: Banh mi to go; solo: Cheap solo lunch
+Sun Wah BBQ | family: Peking duck for the table; friends: Big shareable feast
+Immm Rice & Beyond | quick: Fast Thai street food; friends: Cheap and shareable
+Demera Ethiopian | date: Share injera from one platter; friends: Communal plates for the group
+Kie-Gol-Lanee | date: Small, warm and special; family: Home cooking for all
+Siam Noodle | quick: Fast and cheap; family: Easy menu for all
+Big Jones | date: Charming Southern dinner; family: Comforting brunch for all
+Hopleaf | friends: Belgian beers and mussels; late: Bar open late
+Lost Larson | solo: Pastry and coffee for one; quick: Grab a cardamom bun
+Middle East Bakery & Grocery | quick: Grab from the deli case; solo: Cheap solo lunch
+Ras Dashen | date: Cozy room, shared injera; friends: Share platters together
+Ethiopian Diamond | family: Big shareable platters; friends: Communal dining
+Moody's Pub | friends: Hidden beer garden; family: Burgers in a relaxed garden
+Sabri Nihari | family: Big portions to share; friends: Nihari feast together
+Ghareeb Nawaz | quick: Huge portions fast; solo: Cheap and filling; late: Open late
+Usmania Fine Dining | family: Pakistani feast for the table
+Annapurna | quick: Snacks and chaat fast; solo: Cheap veggie bites
+Khan BBQ | friends: Grilled meats to share; late: Open late
+Taste of Peru | family: Warm, family-run spot; friends: Share ceviche and lomo saltado
+Gibsons Bar & Steakhouse | date: Classic steakhouse glamour
+Le Colonial | date: 1920s Saigon glamour and candlelight
+RPM Italian | date: Glossy, see-and-be-seen pasta night
+Portillo's | quick: Fast counter service; family: Something for everyone
+Pizzeria Uno | family: Deep dish classic for all; friends: Share the original deep dish
+Pizzeria Due | family: Deep dish with less wait
+Sushi-San | friends: Hip-hop and hand rolls to share; date: Fun, lively sushi date
+Ramen-san | friends: Ramen and whisky together; late: Open late
+Gilt Bar | date: Candlelit and moody; late: Bar runs late
+Bub City | friends: Honky-tonk BBQ and live music; late: Bar runs late
+Ema | friends: Mezze spreads to share; date: Bright, stylish room
+Obelix | date: Playful modern French
+Italian Village | date: Lantern-lit booths and old-world charm; family: Classic Italian for all
+Exchequer | family: Deep dish and pub classics
+Miller's Pub | late: Open late in the Loop; friends: Classic pub hang
+Do-Rite Donuts | quick: Donut and coffee to go; solo: Easy solo treat
+Topo Gigio Ristorante | date: Romantic Old Town patio
+La Fournette | solo: Croissant and café for one; quick: Grab pastries fast
+Aba | date: Rooftop Mediterranean with skyline views
+Formento's | date: Supper-club Italian with great cocktails
+Bonci Pizzeria | quick: Pizza by weight, fast; solo: Grab a slice
+La Josie | friends: Tequila and tacos together
+La Scarola | family: Generous red-sauce plates; friends: Packed, lively and fun
+Athena Greek Restaurant | friends: Skyline patio and shared plates; family: Big menu for all
+Artopolis Bakery | quick: Grab a spanakopita; solo: Café for one
+Esmé | date: Artistic tasting menu for a big night
+Elske | date: Fireside patio and refined plates
+Indienne | date: Elegant Indian tasting menu
+Xoco | quick: Tortas fast; solo: Counter seat and churros
+Tzuco | date: Glamorous room and modern Mexican
+Omakase Yume | date: Eight-seat omakase, very intimate
+Gaijin | friends: Watch okonomiyaki cooked together
+Kamehachi | friends: Casual sushi to share; family: Long-standing, welcoming
+Wasabi | friends: Ramen and rolls, casual
+Jeong | date: Refined Korean tasting
+Mott St | friends: Playful plates to pass around
+Han 202 | date: Prix fixe at a bargain, quiet room
+Joy Yee Noodle | family: Giant menu for all; quick: Fast with bubble tea
+Pho Xe Tang | quick: Fast, great pho
+Rooh | date: Stylish, modern Indian; friends: Shareable small plates
+Jaipur | friends: Curries to share; family: Easy Indian for all
+Sifr | date: Live-fire and moody lighting; friends: Share mezze and grilled meats
+Old Jerusalem | quick: Falafel fast
+Avli Taverna | date: Warm modern Greek; friends: Share dips and grilled plates
+Bolat African Cuisine | friends: Hearty Nigerian plates to share
+Yassa African Restaurant | family: Senegalese home cooking for all
+Iyanze | friends: Big flavors to share
+Margeaux Brasserie | date: Parisian brasserie elegance
+Café Marie-Jeanne | date: Cozy neighborhood bistro; solo: Bar seat and a good plate
+Lardon | solo: Sandwich and a stool; quick: Fast salumi sandwiches
+Mi Tocaya Antojería | friends: Playful plates to share; date: Colorful, lively room
+Cariño | date: Mexican-inspired tasting for two
+Taqueria Chingón | quick: Al pastor fast; late: Open late
+Cruz Blanca | friends: Tacos and house beer
+Tecalitlan | family: Giant burritos for all; late: Open late
+La Casa de Samuel | family: Handmade tortillas and big plates
+Ixcateco Grill | date: BYOB and intimate
+90 Miles Cuban Cafe | quick: Cuban sandwiches fast; friends: Casual and cheap
+Boeufhaus | date: Cozy brasserie steaks
+Hugo's Frog Bar & Fish House | friends: Lively seafood and drinks
+Two Fish Crab Shack | friends: Seafood boils to share
+Piccolo Sogno | date: Garden patio, romantic
+Volare | family: Family-style plates for all; friends: Big portions to share
+Ciccio Mio | date: Tiny, candlelit Italian
+Adalina | date: Elegant coastal Italian
+Gioia | date: Fresh pasta, intimate room
+Giordano's | family: Stuffed deep dish for all; friends: Share a stuffed pie
+Gino's East | family: Graffiti walls kids enjoy
+Bartoli's | family: Deep dish everyone agrees on
+Milly's Pizza in the Pan | friends: Crispy pan pizza to share
+Pizza Lobo | friends: Pizza and patio hang
+Art of Pizza | quick: Slices fast; family: Cheap pies for all
+Gene & Jude's | quick: Dogs and fries in minutes; late: Open late
+Johnnie's Beef | quick: Beef and lemon ice, fast
+Fatso's Last Stand | late: Open late; quick: Char dogs fast
+Wolfy's | quick: Hot dogs fast; family: Cheap and kid-friendly
+Golden Nugget | late: Open 24 hours; family: Classic diner for all
+Haymarket Pub & Brewery | friends: House beer and pub food
+Monk's Pub | friends: Cozy Loop pub; solo: Burger at the bar
+Atwood | date: Polished Loop dinner
+Summer House Santa Monica | friends: Bright, breezy and fun
+Café Ba-Ba-Reeba! | friends: Tapas and sangria for the group
+Tavern on Rush | friends: People-watching patio
+Josephine's Southern Cooking | family: Southern comfort for all
+Original Soul Vegetarian | family: Vegan soul food for all
+Alice & Friends' Vegan Kitchen | quick: Fast vegan bowls
+Bang Bang Pie & Biscuits | solo: Pie and coffee for one
+Aya Pastry | solo: Pastry and café for one; quick: Grab a pastry
+Hendrickx Belgian Bread Crafter | quick: Grab bread and pastries
+Firecakes Donuts | quick: Donuts to go
+Cafe Selmarie | solo: Café seat for one; family: Cakes and brunch for all
+Pretty Cool Ice Cream | family: Ice cream bars kids love
+Chicago Brauhaus | friends: German beer hall with music
+Forbidden Root | friends: Botanical beers and shared plates
+Dove's Luncheonette | friends: Retro diner and mezcal
+Lady Gregory's | friends: Irish pub with big booths
+John's Food and Wine | date: Neighborhood wine bistro
+Red Light Chicken | quick: Fried chicken fast; late: Open late
+Monster Ramen | solo: Ramen for one; friends: Hearty bowls together
+The Leavitt St. Inn & Tavern | friends: Corner tavern with great food
+Honey 1 BBQ | quick: Ribs to go; family: Cheap, big portions
+Munno Pizzeria & Bistro | date: Cozy Neapolitan pizza date; family: Pizza and pasta for all
+Zazas Pizzeria | quick: Slices fast; friends: Cheap pizza hang
+Kai Zan | date: Small, playful sushi room
+Perilla Fare | friends: Korean-American plates to share
+Hokkaido Ramen Santouka | solo: Food-court ramen for one; quick: Order and eat fast
+Gopchang Story | friends: Grill intestines together
+Half Shell | friends: Cash-only basement oysters
+Halal Inn | quick: Halal pizza fast; family: Cheap pizza for all
+Jimmy's Pizza Café | quick: NY slices fast; solo: Grab a slice
+Torteria San Lenchito | quick: Tortas fast
+Pho Nam Lua | family: Pho for all; quick: Fast bowls
+Bob Chinn's Crab House | family: Big seafood feast for the table
+Omarcito's Latin Cafe | quick: Food trailer, fast
+Evanston Chicken Shack | quick: Fried chicken fast; family: Cheap and filling
+Jeonju Restaurant | family: Korean home cooking for all
+Monti's | friends: Cheesesteaks and beers
+SGD Dubu So Gong Dong Tofu | family: Bubbling tofu stew for all; solo: Bowl of stew for one
+Kabobi | quick: Kebabs fast; family: Cheap Persian plates
+Cross Rhodes | quick: Greek fries fast; family: Cheap, casual and filling
+Brasero | date: Wood-fired, warm room
+JT's Genuine Sandwich Shop | quick: Sandwiches fast
+Han Bat | solo: Ox bone soup for one; family: Comforting soup for all
+Happy Lamb Hot Pot | friends: Hot pot to share; family: Everyone cooks their own
+Nine Bar | late: Hidden cocktail bar open late; date: Secret bar date
+RPM Seafood | date: Riverfront seafood glamour
+MCCB Chicago | friends: Bold Sichuan to share; family: Big lazy Susan dinners
+Go 4 Food | family: Cantonese seafood for the table
+Goose Island Shrimp House | quick: Fried shrimp in a bag; family: Cheap and fun
+Wildberry Pancakes & Café | family: Big pancake brunch; friends: Brunch hang
+The Breakfast Club & Grill | family: Old-school breakfast for all
+Yolk | family: Big breakfast menu; friends: Easy brunch spot
+Dear Margaret | date: Cozy French-Canadian bistro
+Cabra | friends: Rooftop Peruvian and drinks; date: Rooftop with skyline views
+Honky Tonk BBQ | friends: BBQ and live music
+Moody Tongue | date: Brewery tasting menu, polished
+Lao Peng You | friends: Hand-pulled noodles to share; quick: Fast noodles
+Giant | date: Tiny, inventive and beloved; friends: Share inventive plates
+J.P. Graziano Grocery | quick: Classic Italian subs fast
+Intelligentsia Coffee | solo: Coffee for one
+Sawada Coffee | solo: Latte and a seat; quick: Coffee to go
+The Gundis Kurdish Kitchen | date: Warm, unique Kurdish dinner; family: Comfort food for all
+HaiSous Vietnamese Kitchen | date: Chef-driven Vietnamese; friends: Share plates together

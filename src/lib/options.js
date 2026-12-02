@@ -27,7 +27,7 @@ export const CUISINES = [
   { key: 'thai', label: 'Thai' },
   { key: 'vietnamese', label: 'Vietnamese' },
   { key: 'filipino', label: 'Filipino' },
-  { key: 'south-asian', label: 'Indian & Pakistani' },
+  { key: 'south-asian', label: 'South Asian' },
   { key: 'middle-eastern', label: 'Middle Eastern' },
   { key: 'mediterranean', label: 'Greek & Med' },
   { key: 'french', label: 'French' },
@@ -46,7 +46,8 @@ export const CUISINE_GROUPS = [
   { key: 'italian', label: 'Italian', emoji: '🍝', includes: ['italian', 'pizza'] },
   { key: 'american', label: 'American', emoji: '🍔', includes: ['american', 'southern', 'seafood'] },
   { key: 'mexican', label: 'Mexican & Latin', emoji: '🌮', includes: ['mexican', 'latin'] },
-  { key: 'asian', label: 'Asian', emoji: '🥟', includes: ['chinese', 'japanese', 'korean', 'thai', 'vietnamese', 'filipino', 'south-asian'] },
+  { key: 'asian', label: 'East & SE Asian', emoji: '🥟', includes: ['chinese', 'japanese', 'korean', 'thai', 'vietnamese', 'filipino'] },
+  { key: 'south-asian', label: 'South Asian', emoji: '🍛', includes: ['south-asian'] },
   { key: 'african', label: 'African', emoji: '🍲', includes: ['african'] },
   { key: 'mediterranean', label: 'Mediterranean', emoji: '🧆', includes: ['middle-eastern', 'mediterranean'] },
   { key: 'french', label: 'French', emoji: '🥐', includes: ['french'] },
@@ -57,11 +58,25 @@ export const CUISINE_GROUPS = [
 export const tagsForGroups = (groupKeys) =>
   CUISINE_GROUPS.filter((g) => groupKeys.includes(g.key)).flatMap((g) => g.includes);
 
+// How you're getting there. mph is a door-to-door average for Chicago streets;
+// minutes add a 1.3x detour factor over straight-line distance.
 export const DISTANCES = [
-  { key: 1, label: 'Walk', emoji: '🚶', note: 'about a mile' },
-  { key: 3, label: 'Bike', emoji: '🚲', note: 'about 3 miles' },
-  { key: 8, label: 'Drive', emoji: '🚗', note: 'about 8 miles' },
+  { key: 1, mode: 'walk', label: 'Walk', emoji: '🚶', mph: 3 },
+  { key: 3, mode: 'bike', label: 'Bike', emoji: '🚲', mph: 9 },
+  { key: 4, mode: 'drive', label: 'Drive', emoji: '🚗', mph: 16 },
 ];
+const DETOUR = 1.3;
+
+/** Estimated minutes to cover a straight-line distance by this mode, rounded to 5. */
+export function travelMinutes(miles, mode) {
+  const m = DISTANCES.find((d) => d.mode === mode) ?? DISTANCES[0];
+  const raw = ((miles * DETOUR) / m.mph) * 60 + (mode === 'drive' ? 5 : 0); // parking
+  return Math.max(5, Math.round(raw / 5) * 5);
+}
+export const travelLabel = (miles, mode) => {
+  const verb = { walk: 'walk', bike: 'bike ride', drive: 'drive' }[mode] ?? 'walk';
+  return `${travelMinutes(miles, mode)} min ${verb}`;
+};
 
 export const RADIUS_MIN = 1;
 export const RADIUS_MAX = 15;
@@ -70,3 +85,17 @@ export const occasionLabel = (key) => OCCASIONS.find((o) => o.key === key)?.labe
 export const cuisineGroupLabel = (key) => CUISINE_GROUPS.find((g) => g.key === key)?.label ?? key;
 export const cuisineLabel = (key) => CUISINES.find((c) => c.key === key)?.label ?? key;
 export const priceLabel = (n) => '$'.repeat(n);
+
+// Per person, before drinks. A restaurant's own priceRange (tasting menus etc.) wins.
+const PRICE_RANGES = { 1: '$10–30', 2: '$30–50', 3: '$50–70', 4: '$70–100' };
+export const priceRange = (r) => r.priceRange ?? PRICE_RANGES[r.price];
+export const budgetRange = (n) => PRICE_RANGES[n].replace('$70–100', '$70+');
+
+// A little picture for each cuisine, used instead of writing it out.
+const CUISINE_ICONS = {
+  mexican: '🌮', italian: '🍝', pizza: '🍕', korean: '🍲', japanese: '🍣', chinese: '🥟',
+  thai: '🌶️', vietnamese: '🍜', filipino: '🍢', 'south-asian': '🍛', 'middle-eastern': '🧆',
+  mediterranean: '🫒', french: '🥖', 'eastern-european': '🥨', southern: '🍖', latin: '🫓',
+  african: '🥘', seafood: '🦪', american: '🍔', 'bakery-cafe': '☕', vegetarian: '🥗',
+};
+export const cuisineIcon = (key) => CUISINE_ICONS[key] ?? '🍽️';

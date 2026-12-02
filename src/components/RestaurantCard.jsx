@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { photosFor } from '../data/photos.js';
-import { formatMiles } from '../lib/geo.js';
-import { cuisineLabel, occasionLabel, priceLabel } from '../lib/options.js';
+import { cuisineIcon, cuisineLabel, occasionLabel, priceRange, travelLabel } from '../lib/options.js';
 
 const isApple = /iPhone|iPad|Macintosh/.test(navigator.userAgent);
 
@@ -48,7 +47,7 @@ export default function RestaurantCard({ restaurant: r, answers, onClose }) {
               src={p.url}
               alt={p.real ? p.alt : `${p.alt} (example photo)`}
               fallback={p.emoji}
-              credit={p.real ? p : null}
+              credit={p.source ? p : null}
             />
           ))}
         </div>
@@ -56,12 +55,18 @@ export default function RestaurantCard({ restaurant: r, answers, onClose }) {
 
         <div className="card-body">
           <div className="card-tags">
-            <span className="card-meta">{formatMiles(r.distance)} away</span>
+            <span className="card-meta">{travelLabel(r.distance, answers.mode)}</span>
+            <span className="card-meta">{r.match}% match</span>
           </div>
 
           <h2 className="display card-name">{r.name}</h2>
           <p className="card-sub">
-            {r.neighborhood} · {r.cuisine.map(cuisineLabel).join(', ')} · {priceLabel(r.price)}
+            {r.cuisine.map((c) => (
+              <span key={c} className="cuisine-icon" title={cuisineLabel(c)} role="img" aria-label={cuisineLabel(c)}>
+                {cuisineIcon(c)}
+              </span>
+            ))}{' '}
+            {r.neighborhood} · {priceRange(r)} per person
           </p>
 
           <p className="card-vibe">“{r.vibe}”</p>
@@ -75,13 +80,19 @@ export default function RestaurantCard({ restaurant: r, answers, onClose }) {
           </div>
 
           <h3 className="card-h">Good for</h3>
-          <p className="card-good">
-            {r.occasions.map((o) => (
-              <span key={o} className={o === answers.occasion ? 'good-match' : ''}>
-                {occasionLabel(o)}
-              </span>
-            ))}
-          </p>
+          <ul className="card-why">
+            {r.occasions
+              .filter((o) => r.why?.[o])
+              .sort((a, b) => (b === answers.occasion) - (a === answers.occasion))
+              .map((o) => (
+                <li key={o} className={o === answers.occasion ? 'good-match' : ''}>
+                  <strong>{occasionLabel(o)}</strong> {r.why[o]}
+                </li>
+              ))}
+            {r.occasions.includes('celebration') && (
+              <li><strong>Celebrations</strong> A go-to for birthdays and big nights</li>
+            )}
+          </ul>
 
           <p className="card-address">{r.address}</p>
 
@@ -90,9 +101,11 @@ export default function RestaurantCard({ restaurant: r, answers, onClose }) {
             <span aria-hidden="true">↗</span>
           </a>
           <p className="card-fine">
-            {r.photo
-              ? 'First photo is the real restaurant, via Wikimedia Commons. Others are examples of the cuisine.'
-              : 'Photos are examples of the cuisine, not this restaurant.'}
+            {r.sitePhotos?.length
+              ? "Photos from the restaurant's website."
+              : r.photo
+                ? 'First photo is the real restaurant, via Wikimedia Commons. Others are examples of the cuisine.'
+                : 'Photos are examples of the cuisine, not this restaurant.'}
           </p>
         </div>
       </article>

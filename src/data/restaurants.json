@@ -27,7 +27,17 @@
    "credit": "Sheila Scarborough",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lou_Mitchells_in_Chicago.jpg"
-  }
+  },
+  "why": {
+   "family": "Big booths, free donut holes, kids love it",
+   "solo": "Counter seats and fast, friendly service"
+  },
+  "sitePhotos": [
+   "/photos/lou-mitchell-s/s1.jpg",
+   "/photos/lou-mitchell-s/s2.jpg",
+   "/photos/lou-mitchell-s/s3.jpg",
+   "/photos/lou-mitchell-s/s4.jpg"
+  ]
  },
  {
   "id": "the-berghoff",
@@ -58,7 +68,16 @@
    "credit": "David K. Staub",
    "license": "CC BY-SA 2.5",
    "source": "https://commons.wikimedia.org/wiki/File:Berghoff1.JPG"
-  }
+  },
+  "why": {
+   "family": "Roomy hall and hearty plates everyone likes",
+   "friends": "Steins and schnitzel at the old bar"
+  },
+  "sitePhotos": [
+   "/photos/the-berghoff/1.jpg",
+   "/photos/the-berghoff/3.jpg",
+   "/photos/the-berghoff/4.jpg"
+  ]
  },
  {
   "id": "cafecito",
@@ -88,7 +107,17 @@
    "credit": "Another Believer",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Chicago,_Illinois,_U.S._(2023)_-_010.jpg"
-  }
+  },
+  "why": {
+   "quick": "Order at the counter, out in ten minutes",
+   "solo": "Grab a Cubano and a stool by the window"
+  },
+  "sitePhotos": [
+   "/photos/cafecito/1.jpg",
+   "/photos/cafecito/2.jpg",
+   "/photos/cafecito/3.jpg",
+   "/photos/cafecito/4.jpg"
+  ]
  },
  {
   "id": "cindy-s",
@@ -113,7 +142,11 @@
    "Sunset cocktails"
   ],
   "lat": 41.88166,
-  "lng": -87.62498
+  "lng": -87.62498,
+  "why": {
+   "date": "Sunset views over the park and lake",
+   "friends": "Shareable plates and drinks on the terrace"
+  }
  },
  {
   "id": "billy-goat-tavern",
@@ -144,7 +177,15 @@
    "credit": "User:JeremyA",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Billy_Goat_Tavern_in_Chicago,_Illinois.jpg"
-  }
+  },
+  "why": {
+   "quick": "Burgers hit the counter in minutes",
+   "solo": "Belly up to the bar, nobody minds",
+   "late": "Open late for a post-bar cheezborger"
+  },
+  "sitePhotos": [
+   "/photos/billy-goat-tavern/3.jpg"
+  ]
  },
  {
   "id": "shaw-s-crab-house",
@@ -168,7 +209,16 @@
    "Crab cakes"
   ],
   "lat": 41.88988,
-  "lng": -87.62715
+  "lng": -87.62715,
+  "why": {
+   "date": "Martinis and oysters in a clubby room"
+  },
+  "sitePhotos": [
+   "/photos/shaw-s-crab-house/1.jpg",
+   "/photos/shaw-s-crab-house/2.jpg",
+   "/photos/shaw-s-crab-house/3.jpg",
+   "/photos/shaw-s-crab-house/4.jpg"
+  ]
  },
  {
   "id": "frontera-grill",
@@ -193,7 +243,11 @@
    "Classic margarita"
   ],
   "lat": 41.89054,
-  "lng": -87.63092
+  "lng": -87.63092,
+  "why": {
+   "date": "Festive, colorful room with great margaritas",
+   "friends": "Share moles and guac around a big table"
+  }
  },
  {
   "id": "lou-malnati-s",
@@ -223,7 +277,15 @@
    "credit": "Yeyeyeboy",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lou_Malnati_Pizza_Food_Items.png"
-  }
+  },
+  "why": {
+   "family": "Deep dish everyone agrees on",
+   "friends": "Split a couple of pies for the table"
+  },
+  "sitePhotos": [
+   "/photos/lou-malnati-s/1.jpg",
+   "/photos/lou-malnati-s/s1.jpg"
+  ]
  },
  {
   "id": "mr-beef",
@@ -254,7 +316,18 @@
    "credit": "Luiysia",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Mr._Beef_Chicago_Illinois.jpg"
-  }
+  },
+  "why": {
+   "quick": "Beef in hand in five minutes",
+   "solo": "Stand at the counter like a regular",
+   "late": "Open late for a dipped beef"
+  },
+  "sitePhotos": [
+   "/photos/mr-beef/s1.jpg",
+   "/photos/mr-beef/s2.jpg",
+   "/photos/mr-beef/s3.jpg",
+   "/photos/mr-beef/s4.jpg"
+  ]
  },
  {
   "id": "gene-georgetti",
@@ -278,7 +351,16 @@
    "Garbage salad"
   ],
   "lat": 41.89098,
-  "lng": -87.63581
+  "lng": -87.63581,
+  "why": {
+   "date": "Old-school glamour with white-jacket service"
+  },
+  "priceRange": "$80–120",
+  "sitePhotos": [
+   "/photos/gene-georgetti/1.jpg",
+   "/photos/gene-georgetti/2.jpg",
+   "/photos/gene-georgetti/3.jpg"
+  ]
  },
  {
   "id": "quartino",
@@ -302,7 +384,17 @@
    "Arancini"
   ],
   "lat": 41.89343,
-  "lng": -87.62831
+  "lng": -87.62831,
+  "why": {
+   "friends": "Cheap carafes and lots of small plates to pass",
+   "family": "Pizza and pasta for every age, easy prices"
+  },
+  "sitePhotos": [
+   "/photos/quartino/1.jpg",
+   "/photos/quartino/s1.jpg",
+   "/photos/quartino/s2.jpg",
+   "/photos/quartino/s3.jpg"
+  ]
  },
  {
   "id": "cafe-iberico",
@@ -326,7 +418,16 @@
    "Sangria"
   ],
   "lat": 41.89597,
-  "lng": -87.63237
+  "lng": -87.63237,
+  "why": {
+   "friends": "Loud, cheap and made for big groups with sangria"
+  },
+  "sitePhotos": [
+   "/photos/cafe-iberico/s1.jpg",
+   "/photos/cafe-iberico/s2.jpg",
+   "/photos/cafe-iberico/s3.jpg",
+   "/photos/cafe-iberico/s4.jpg"
+  ]
  },
  {
   "id": "the-purple-pig",
@@ -350,7 +451,15 @@
    "Whipped feta"
   ],
   "lat": 41.89069,
-  "lng": -87.62479
+  "lng": -87.62479,
+  "why": {
+   "friends": "Small plates built for sharing",
+   "date": "Wine-bar energy and rich plates to split"
+  },
+  "sitePhotos": [
+   "/photos/the-purple-pig/1.jpg",
+   "/photos/the-purple-pig/2.jpg"
+  ]
  },
  {
   "id": "robert-s-pizza-and-dough-co",
@@ -374,7 +483,11 @@
    "Caesar salad"
   ],
   "lat": 41.89066,
-  "lng": -87.6166
+  "lng": -87.6166,
+  "why": {
+   "friends": "Pies and beers by the river",
+   "date": "River views and a laid-back pizza night"
+  }
  },
  {
   "id": "bavette-s-bar-boeuf",
@@ -398,7 +511,15 @@
    "Chocolate cream pie"
   ],
   "lat": 41.88929,
-  "lng": -87.63489
+  "lng": -87.63489,
+  "why": {
+   "date": "Dim, jazzy and made for lingering"
+  },
+  "priceRange": "$100–150",
+  "sitePhotos": [
+   "/photos/bavette-s-bar-boeuf/2.jpg",
+   "/photos/bavette-s-bar-boeuf/4.jpg"
+  ]
  },
  {
   "id": "au-cheval",
@@ -429,7 +550,18 @@
    "credit": "Bex Walton from London, England",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Top_hamburgerology_at_Au_Cheval,_West_Loop_(47090484304).jpg"
-  }
+  },
+  "why": {
+   "late": "Kitchen runs late and the burger tastes better then",
+   "friends": "Loud, fun room with famous burgers",
+   "date": "Dim, buzzy diner for a casual date"
+  },
+  "sitePhotos": [
+   "/photos/au-cheval/s1.jpg",
+   "/photos/au-cheval/s2.jpg",
+   "/photos/au-cheval/s3.jpg",
+   "/photos/au-cheval/s4.jpg"
+  ]
  },
  {
   "id": "green-street-smoked-meats",
@@ -453,7 +585,15 @@
    "Pulled pork sandwich"
   ],
   "lat": 41.88365,
-  "lng": -87.64894
+  "lng": -87.64894,
+  "why": {
+   "friends": "Picnic tables, beers and meat by the pound",
+   "late": "Bar stays lively into the night"
+  },
+  "sitePhotos": [
+   "/photos/green-street-smoked-meats/2.jpg",
+   "/photos/green-street-smoked-meats/3.jpg"
+  ]
  },
  {
   "id": "girl-the-goat",
@@ -484,7 +624,17 @@
    "credit": "opacity",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Girl_and_the_Goat_-_bacon_soup_(6936716738).jpg"
-  }
+  },
+  "why": {
+   "date": "Bold shared plates spark conversation",
+   "friends": "Order a bunch and pass it all around"
+  },
+  "sitePhotos": [
+   "/photos/girl-the-goat/s1.jpg",
+   "/photos/girl-the-goat/s2.jpg",
+   "/photos/girl-the-goat/s3.jpg",
+   "/photos/girl-the-goat/s4.jpg"
+  ]
  },
  {
   "id": "avec",
@@ -508,7 +658,17 @@
    "Wood-oven flatbread"
   ],
   "lat": 41.88421,
-  "lng": -87.64339
+  "lng": -87.64339,
+  "why": {
+   "date": "Cozy cedar room and a great wine list",
+   "friends": "Communal tables make it easy to share"
+  },
+  "sitePhotos": [
+   "/photos/avec/1.jpg",
+   "/photos/avec/2.jpg",
+   "/photos/avec/3.jpg",
+   "/photos/avec/4.jpg"
+  ]
  },
  {
   "id": "monteverde",
@@ -532,7 +692,15 @@
    "Burrata e prosciutto"
   ],
   "lat": 41.88194,
-  "lng": -87.653
+  "lng": -87.653,
+  "why": {
+   "date": "Watch pasta made while you sip wine"
+  },
+  "sitePhotos": [
+   "/photos/monteverde/2.jpg",
+   "/photos/monteverde/3.jpg",
+   "/photos/monteverde/4.jpg"
+  ]
  },
  {
   "id": "publican",
@@ -563,7 +731,15 @@
    "credit": "Kent Wang from Barcelona, Spain",
    "license": "CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:The_Publican_(7705716124).jpg"
-  }
+  },
+  "why": {
+   "friends": "Long communal tables and Belgian beer"
+  },
+  "sitePhotos": [
+   "/photos/publican/2.jpg",
+   "/photos/publican/3.jpg",
+   "/photos/publican/4.jpg"
+  ]
  },
  {
   "id": "duck-duck-goat",
@@ -587,7 +763,16 @@
    "Goat dumplings"
   ],
   "lat": 41.8866,
-  "lng": -87.64964
+  "lng": -87.64964,
+  "why": {
+   "friends": "Big shareable Chinese plates in playful rooms"
+  },
+  "sitePhotos": [
+   "/photos/duck-duck-goat/1.jpg",
+   "/photos/duck-duck-goat/2.jpg",
+   "/photos/duck-duck-goat/3.jpg",
+   "/photos/duck-duck-goat/4.jpg"
+  ]
  },
  {
   "id": "rose-mary",
@@ -612,7 +797,16 @@
    "Grilled octopus"
   ],
   "lat": 41.88694,
-  "lng": -87.65119
+  "lng": -87.65119,
+  "why": {
+   "date": "Polished but warm, with standout pasta"
+  },
+  "sitePhotos": [
+   "/photos/rose-mary/1.jpg",
+   "/photos/rose-mary/2.jpg",
+   "/photos/rose-mary/3.jpg",
+   "/photos/rose-mary/4.jpg"
+  ]
  },
  {
   "id": "momotaro",
@@ -642,7 +836,16 @@
    "credit": "Lou Stejskal",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Best_Restaurant_Design_Momotaro_(25222394910).jpg"
-  }
+  },
+  "why": {
+   "date": "Sleek and intimate sushi counter"
+  },
+  "sitePhotos": [
+   "/photos/momotaro/1.jpg",
+   "/photos/momotaro/2.jpg",
+   "/photos/momotaro/3.jpg",
+   "/photos/momotaro/4.jpg"
+  ]
  },
  {
   "id": "kumiko",
@@ -666,7 +869,17 @@
    "Seasonal cocktails"
   ],
   "lat": 41.88587,
-  "lng": -87.64406
+  "lng": -87.64406,
+  "why": {
+   "date": "Hushed, world-class cocktails for two",
+   "late": "Downstairs bar runs late"
+  },
+  "sitePhotos": [
+   "/photos/kumiko/1.jpg",
+   "/photos/kumiko/2.jpg",
+   "/photos/kumiko/3.jpg",
+   "/photos/kumiko/4.jpg"
+  ]
  },
  {
   "id": "the-loyalist",
@@ -690,7 +903,15 @@
    "Bar snacks"
   ],
   "lat": 41.88497,
-  "lng": -87.66041
+  "lng": -87.66041,
+  "why": {
+   "late": "Late kitchen and a cult burger",
+   "friends": "Divey basement bar, easy hang"
+  },
+  "sitePhotos": [
+   "/photos/the-loyalist/1.jpg",
+   "/photos/the-loyalist/2.jpg"
+  ]
  },
  {
   "id": "greek-islands",
@@ -714,7 +935,15 @@
    "Grilled octopus"
   ],
   "lat": 41.87899,
-  "lng": -87.64751
+  "lng": -87.64751,
+  "why": {
+   "family": "Flaming cheese and a huge menu for all ages"
+  },
+  "sitePhotos": [
+   "/photos/greek-islands/1.jpg",
+   "/photos/greek-islands/2.jpg",
+   "/photos/greek-islands/4.jpg"
+  ]
  },
  {
   "id": "manny-s-deli",
@@ -745,7 +974,18 @@
    "credit": "Sblument",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Manny%27s_Deli.jpg"
-  }
+  },
+  "why": {
+   "family": "Cafeteria line, something for everyone",
+   "quick": "Grab a tray and go",
+   "solo": "Corned beef at a counter seat"
+  },
+  "sitePhotos": [
+   "/photos/manny-s-deli/s1.jpg",
+   "/photos/manny-s-deli/s2.jpg",
+   "/photos/manny-s-deli/s3.jpg",
+   "/photos/manny-s-deli/s4.jpg"
+  ]
  },
  {
   "id": "tempesta-market",
@@ -769,7 +1009,16 @@
    "House 'nduja"
   ],
   "lat": 41.89127,
-  "lng": -87.66181
+  "lng": -87.66181,
+  "why": {
+   "quick": "Sandwiches made fast",
+   "solo": "Grab a sandwich and a seat"
+  },
+  "sitePhotos": [
+   "/photos/tempesta-market/2.jpg",
+   "/photos/tempesta-market/3.jpg",
+   "/photos/tempesta-market/4.jpg"
+  ]
  },
  {
   "id": "bari-foods",
@@ -793,7 +1042,16 @@
    "Italian cookies"
   ],
   "lat": 41.89131,
-  "lng": -87.65554
+  "lng": -87.65554,
+  "why": {
+   "quick": "Subs wrapped and out the door",
+   "solo": "Classic sub counter, no fuss"
+  },
+  "sitePhotos": [
+   "/photos/bari-foods/2.jpg",
+   "/photos/bari-foods/3.jpg",
+   "/photos/bari-foods/4.jpg"
+  ]
  },
  {
   "id": "coalfire",
@@ -817,7 +1075,16 @@
    "Pepperoni"
   ],
   "lat": 41.89084,
-  "lng": -87.65991
+  "lng": -87.65991,
+  "why": {
+   "friends": "Split a few charred pies over beers",
+   "date": "Small, low-key pizza date"
+  },
+  "sitePhotos": [
+   "/photos/coalfire/1.jpg",
+   "/photos/coalfire/2.jpg",
+   "/photos/coalfire/3.jpg"
+  ]
  },
  {
   "id": "al-s-1-italian-beef",
@@ -842,7 +1109,18 @@
    "Fries"
   ],
   "lat": 41.86932,
-  "lng": -87.654
+  "lng": -87.654,
+  "why": {
+   "quick": "Beef in hand in minutes",
+   "solo": "Eat standing at the counter",
+   "late": "Open late for a beef fix"
+  },
+  "sitePhotos": [
+   "/photos/al-s-1-italian-beef/s1.jpg",
+   "/photos/al-s-1-italian-beef/s2.jpg",
+   "/photos/al-s-1-italian-beef/s3.jpg",
+   "/photos/al-s-1-italian-beef/s4.jpg"
+  ]
  },
  {
   "id": "mario-s-italian-lemonade",
@@ -872,7 +1150,17 @@
    "credit": "Chris Rycroft from Madison, Wisconsin, United States",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Chicago_in_2022_Mario%27s_Italian_Lemonade_(52060872052).jpg"
-  }
+  },
+  "why": {
+   "quick": "Walk-up window, icy treat to go",
+   "family": "Kids love the lemon ice"
+  },
+  "sitePhotos": [
+   "/photos/mario-s-italian-lemonade/s1.jpg",
+   "/photos/mario-s-italian-lemonade/s2.jpg",
+   "/photos/mario-s-italian-lemonade/s3.jpg",
+   "/photos/mario-s-italian-lemonade/s4.jpg"
+  ]
  },
  {
   "id": "pompei",
@@ -897,7 +1185,16 @@
    "Chicken parmesan"
   ],
   "lat": 41.86912,
-  "lng": -87.66554
+  "lng": -87.66554,
+  "why": {
+   "family": "Cheap, cozy, and pizza for everyone",
+   "quick": "Square slices ready to grab"
+  },
+  "sitePhotos": [
+   "/photos/pompei/1.jpg",
+   "/photos/pompei/3.jpg",
+   "/photos/pompei/4.jpg"
+  ]
  },
  {
   "id": "conte-di-savoia",
@@ -921,7 +1218,17 @@
    "Imported cheeses"
   ],
   "lat": 41.86945,
-  "lng": -87.66327
+  "lng": -87.66327,
+  "why": {
+   "quick": "Deli subs to go",
+   "solo": "Browse the grocery and grab lunch"
+  },
+  "sitePhotos": [
+   "/photos/conte-di-savoia/s1.jpg",
+   "/photos/conte-di-savoia/s2.jpg",
+   "/photos/conte-di-savoia/s3.jpg",
+   "/photos/conte-di-savoia/s4.jpg"
+  ]
  },
  {
   "id": "sweet-maple-cafe",
@@ -945,7 +1252,15 @@
    "Corned beef hash"
   ],
   "lat": 41.86917,
-  "lng": -87.66074
+  "lng": -87.66074,
+  "why": {
+   "family": "Big breakfasts everyone shares",
+   "solo": "Counter-friendly and cozy"
+  },
+  "sitePhotos": [
+   "/photos/sweet-maple-cafe/2.jpg",
+   "/photos/sweet-maple-cafe/3.jpg"
+  ]
  },
  {
   "id": "tufano-s-vernon-park-tap",
@@ -969,7 +1284,17 @@
    "Eggplant parmesan"
   ],
   "lat": 41.8728,
-  "lng": -87.65406
+  "lng": -87.65406,
+  "why": {
+   "family": "Generous red-sauce plates, cash only",
+   "friends": "Old-school tavern fun"
+  },
+  "sitePhotos": [
+   "/photos/tufano-s-vernon-park-tap/s1.jpg",
+   "/photos/tufano-s-vernon-park-tap/s2.jpg",
+   "/photos/tufano-s-vernon-park-tap/s3.jpg",
+   "/photos/tufano-s-vernon-park-tap/s4.jpg"
+  ]
  },
  {
   "id": "carnitas-uruapan",
@@ -994,7 +1319,18 @@
    "Carnitas tacos"
   ],
   "lat": 41.85753,
-  "lng": -87.66969
+  "lng": -87.66969,
+  "why": {
+   "quick": "Carnitas by the pound, fast",
+   "family": "Order a pound and feed everyone",
+   "solo": "Quick plate of tacos"
+  },
+  "sitePhotos": [
+   "/photos/carnitas-uruapan/1.jpg",
+   "/photos/carnitas-uruapan/2.jpg",
+   "/photos/carnitas-uruapan/3.jpg",
+   "/photos/carnitas-uruapan/4.jpg"
+  ]
  },
  {
   "id": "5-rabanitos",
@@ -1019,7 +1355,17 @@
    "Short rib tacos"
   ],
   "lat": 41.85799,
-  "lng": -87.67094
+  "lng": -87.67094,
+  "why": {
+   "quick": "Fast and chef-driven",
+   "friends": "Cheap and fun to share",
+   "solo": "Easy solo taco lunch"
+  },
+  "sitePhotos": [
+   "/photos/5-rabanitos/2.jpg",
+   "/photos/5-rabanitos/3.jpg",
+   "/photos/5-rabanitos/4.jpg"
+  ]
  },
  {
   "id": "don-pedro-carnitas",
@@ -1043,7 +1389,17 @@
    "Consomé"
   ],
   "lat": 41.85779,
-  "lng": -87.6538
+  "lng": -87.6538,
+  "why": {
+   "quick": "In and out with fresh carnitas",
+   "solo": "Counter tacos, no fuss"
+  },
+  "sitePhotos": [
+   "/photos/don-pedro-carnitas/s1.jpg",
+   "/photos/don-pedro-carnitas/s2.jpg",
+   "/photos/don-pedro-carnitas/s3.jpg",
+   "/photos/don-pedro-carnitas/s4.jpg"
+  ]
  },
  {
   "id": "taqueria-el-milagro",
@@ -1068,7 +1424,17 @@
    "Fresh corn tortillas"
   ],
   "lat": 41.85538,
-  "lng": -87.66303
+  "lng": -87.66303,
+  "why": {
+   "quick": "Cafeteria-style, quick and cheap",
+   "family": "Kid-friendly and cheap",
+   "solo": "Easy solo plate"
+  },
+  "sitePhotos": [
+   "/photos/taqueria-el-milagro/2.jpg",
+   "/photos/taqueria-el-milagro/3.jpg",
+   "/photos/taqueria-el-milagro/4.jpg"
+  ]
  },
  {
   "id": "birrieria-zaragoza",
@@ -1092,7 +1458,17 @@
    "Handmade tortillas"
   ],
   "lat": 41.80447,
-  "lng": -87.72378
+  "lng": -87.72378,
+  "why": {
+   "family": "Big bowls of birria for the table",
+   "quick": "One dish, done fast"
+  },
+  "sitePhotos": [
+   "/photos/birrieria-zaragoza/s1.jpg",
+   "/photos/birrieria-zaragoza/s2.jpg",
+   "/photos/birrieria-zaragoza/s3.jpg",
+   "/photos/birrieria-zaragoza/s4.jpg"
+  ]
  },
  {
   "id": "la-chaparrita",
@@ -1117,7 +1493,18 @@
    "Longaniza tacos"
   ],
   "lat": 41.84625,
-  "lng": -87.70176
+  "lng": -87.70176,
+  "why": {
+   "quick": "Corner-store tacos in minutes",
+   "solo": "Grab a stool at the counter",
+   "friends": "Order every taco and share"
+  },
+  "sitePhotos": [
+   "/photos/la-chaparrita/s1.jpg",
+   "/photos/la-chaparrita/s2.jpg",
+   "/photos/la-chaparrita/s3.jpg",
+   "/photos/la-chaparrita/s4.jpg"
+  ]
  },
  {
   "id": "taqueria-atotonilco",
@@ -1141,7 +1528,17 @@
    "Horchata"
   ],
   "lat": 41.84446,
-  "lng": -87.72287
+  "lng": -87.72287,
+  "why": {
+   "quick": "Al pastor off the spit, fast",
+   "late": "Open late for tacos"
+  },
+  "sitePhotos": [
+   "/photos/taqueria-atotonilco/1.jpg",
+   "/photos/taqueria-atotonilco/2.jpg",
+   "/photos/taqueria-atotonilco/3.jpg",
+   "/photos/taqueria-atotonilco/4.jpg"
+  ]
  },
  {
   "id": "la-catedral-cafe",
@@ -1166,7 +1563,17 @@
    "Café de olla"
   ],
   "lat": 41.84615,
-  "lng": -87.70898
+  "lng": -87.70898,
+  "why": {
+   "family": "Cozy brunch in a former church",
+   "friends": "Brunch hangout with great coffee"
+  },
+  "sitePhotos": [
+   "/photos/la-catedral-cafe/s1.jpg",
+   "/photos/la-catedral-cafe/s2.jpg",
+   "/photos/la-catedral-cafe/s3.jpg",
+   "/photos/la-catedral-cafe/s4.jpg"
+  ]
  },
  {
   "id": "vito-nick-s",
@@ -1190,7 +1597,17 @@
    "Pitcher of beer"
   ],
   "lat": 41.73929,
-  "lng": -87.72128
+  "lng": -87.72128,
+  "why": {
+   "family": "Cheap tavern pizza and big booths",
+   "friends": "Pitchers and thin-crust pies"
+  },
+  "sitePhotos": [
+   "/photos/vito-nick-s/s1.jpg",
+   "/photos/vito-nick-s/s2.jpg",
+   "/photos/vito-nick-s/s3.jpg",
+   "/photos/vito-nick-s/s4.jpg"
+  ]
  },
  {
   "id": "original-rainbow-cone",
@@ -1215,7 +1632,12 @@
    "Ice cream sundae"
   ],
   "lat": 41.7255,
-  "lng": -87.68195
+  "lng": -87.68195,
+  "why": {
+   "family": "Kids love the five-flavor cone",
+   "quick": "Walk up and go",
+   "date": "Classic summer date stop"
+  }
  },
  {
   "id": "lao-sze-chuan",
@@ -1239,7 +1661,17 @@
    "Mapo tofu"
   ],
   "lat": 41.85328,
-  "lng": -87.63498
+  "lng": -87.63498,
+  "why": {
+   "friends": "Fiery dishes for a big table",
+   "family": "Lazy Susan feasts"
+  },
+  "sitePhotos": [
+   "/photos/lao-sze-chuan/1.jpg",
+   "/photos/lao-sze-chuan/2.jpg",
+   "/photos/lao-sze-chuan/3.jpg",
+   "/photos/lao-sze-chuan/4.jpg"
+  ]
  },
  {
   "id": "minghin-cuisine",
@@ -1264,7 +1696,17 @@
    "Salt and pepper squid"
   ],
   "lat": 41.85335,
-  "lng": -87.63481
+  "lng": -87.63481,
+  "why": {
+   "family": "Dim sum to share for all ages",
+   "friends": "Order lots of dim sum together"
+  },
+  "sitePhotos": [
+   "/photos/minghin-cuisine/s1.jpg",
+   "/photos/minghin-cuisine/s2.jpg",
+   "/photos/minghin-cuisine/s3.jpg",
+   "/photos/minghin-cuisine/s4.jpg"
+  ]
  },
  {
   "id": "qing-xiang-yuan-dumplings",
@@ -1289,7 +1731,18 @@
    "Pickled cabbage dumplings"
   ],
   "lat": 41.85492,
-  "lng": -87.63213
+  "lng": -87.63213,
+  "why": {
+   "quick": "Dumplings fast and cheap",
+   "solo": "Bowl of dumplings for one",
+   "friends": "Try every filling together"
+  },
+  "sitePhotos": [
+   "/photos/qing-xiang-yuan-dumplings/s1.jpg",
+   "/photos/qing-xiang-yuan-dumplings/s2.jpg",
+   "/photos/qing-xiang-yuan-dumplings/s3.jpg",
+   "/photos/qing-xiang-yuan-dumplings/s4.jpg"
+  ]
  },
  {
   "id": "chi-caf",
@@ -1314,7 +1767,18 @@
    "Hong Kong milk tea"
   ],
   "lat": 41.8535,
-  "lng": -87.63451
+  "lng": -87.63451,
+  "why": {
+   "late": "Open very late",
+   "solo": "Easy solo HK comfort food",
+   "friends": "Cheap late-night hang"
+  },
+  "sitePhotos": [
+   "/photos/chi-caf/1.jpg",
+   "/photos/chi-caf/2.jpg",
+   "/photos/chi-caf/3.jpg",
+   "/photos/chi-caf/4.jpg"
+  ]
  },
  {
   "id": "saint-anna-bakery",
@@ -1339,7 +1803,17 @@
    "Pineapple buns"
   ],
   "lat": 41.85354,
-  "lng": -87.63444
+  "lng": -87.63444,
+  "why": {
+   "quick": "Grab egg tarts on the go",
+   "solo": "Pastry and a tea for one"
+  },
+  "sitePhotos": [
+   "/photos/saint-anna-bakery/s1.jpg",
+   "/photos/saint-anna-bakery/s2.jpg",
+   "/photos/saint-anna-bakery/s3.jpg",
+   "/photos/saint-anna-bakery/s4.jpg"
+  ]
  },
  {
   "id": "ricobene-s",
@@ -1370,7 +1844,18 @@
    "credit": "AlphaBeta135",
    "license": "CC BY 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Ricobene%27s_sign_-_Chicago,_IL_-_January_2024.jpg"
-  }
+  },
+  "why": {
+   "quick": "Breaded steak in minutes",
+   "family": "Giant sandwiches to split",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/ricobene-s/1.jpg",
+   "/photos/ricobene-s/2.jpg",
+   "/photos/ricobene-s/3.jpg",
+   "/photos/ricobene-s/4.jpg"
+  ]
  },
  {
   "id": "ed-s-potsticker-house",
@@ -1394,7 +1879,16 @@
    "Hot and sour soup"
   ],
   "lat": 41.8369,
-  "lng": -87.6459
+  "lng": -87.6459,
+  "why": {
+   "friends": "Cheap, shareable plates",
+   "family": "Big menu and friendly prices"
+  },
+  "sitePhotos": [
+   "/photos/ed-s-potsticker-house/s1.jpg",
+   "/photos/ed-s-potsticker-house/s2.jpg",
+   "/photos/ed-s-potsticker-house/s3.jpg"
+  ]
  },
  {
   "id": "maxwell-street-depot",
@@ -1418,7 +1912,17 @@
    "Fries"
   ],
   "lat": 41.83803,
-  "lng": -87.63715
+  "lng": -87.63715,
+  "why": {
+   "late": "Open all night",
+   "quick": "Polish sausage through the window"
+  },
+  "sitePhotos": [
+   "/photos/maxwell-street-depot/s1.jpg",
+   "/photos/maxwell-street-depot/s2.jpg",
+   "/photos/maxwell-street-depot/s3.jpg",
+   "/photos/maxwell-street-depot/s4.jpg"
+  ]
  },
  {
   "id": "kimski",
@@ -1443,7 +1947,16 @@
    "Kimchi pierogi"
   ],
   "lat": 41.83819,
-  "lng": -87.65107
+  "lng": -87.65107,
+  "why": {
+   "friends": "Fun bar food and beers",
+   "quick": "Counter service, quick bites"
+  },
+  "sitePhotos": [
+   "/photos/kimski/2.jpg",
+   "/photos/kimski/3.jpg",
+   "/photos/kimski/4.jpg"
+  ]
  },
  {
   "id": "ramova-grill",
@@ -1467,7 +1980,17 @@
    "Pie"
   ],
   "lat": 41.83039,
-  "lng": -87.64621
+  "lng": -87.64621,
+  "why": {
+   "family": "Classic diner booths",
+   "solo": "Counter seats and chili"
+  },
+  "sitePhotos": [
+   "/photos/ramova-grill/s1.jpg",
+   "/photos/ramova-grill/s2.jpg",
+   "/photos/ramova-grill/s3.jpg",
+   "/photos/ramova-grill/s4.jpg"
+  ]
  },
  {
   "id": "duck-inn",
@@ -1491,7 +2014,16 @@
    "Seasonal cocktails"
   ],
   "lat": 41.84442,
-  "lng": -87.66014
+  "lng": -87.66014,
+  "why": {
+   "date": "Supper-club charm with a great patio",
+   "friends": "Cocktails and the famous duck hot dog"
+  },
+  "sitePhotos": [
+   "/photos/duck-inn/s1.jpg",
+   "/photos/duck-inn/s2.jpg",
+   "/photos/duck-inn/s3.jpg"
+  ]
  },
  {
   "id": "virtue",
@@ -1516,7 +2048,16 @@
    "Braised short rib"
   ],
   "lat": 41.79967,
-  "lng": -87.5893
+  "lng": -87.5893,
+  "why": {
+   "date": "Warm, polished Southern dinner",
+   "family": "Welcoming room and comforting food"
+  },
+  "sitePhotos": [
+   "/photos/virtue/1.jpg",
+   "/photos/virtue/3.jpg",
+   "/photos/virtue/4.jpg"
+  ]
  },
  {
   "id": "valois",
@@ -1540,7 +2081,17 @@
    "Meatloaf"
   ],
   "lat": 41.79982,
-  "lng": -87.5883
+  "lng": -87.5883,
+  "why": {
+   "family": "Cafeteria line with something for all",
+   "solo": "Easy seat and a hot breakfast"
+  },
+  "sitePhotos": [
+   "/photos/valois/s1.jpg",
+   "/photos/valois/s2.jpg",
+   "/photos/valois/s3.jpg",
+   "/photos/valois/s4.jpg"
+  ]
  },
  {
   "id": "medici-on-57th",
@@ -1565,7 +2116,15 @@
    "Shakes"
   ],
   "lat": 41.79122,
-  "lng": -87.59375
+  "lng": -87.59375,
+  "why": {
+   "family": "Pizzas and burgers for all ages",
+   "friends": "Casual campus hangout"
+  },
+  "sitePhotos": [
+   "/photos/medici-on-57th/2.jpg",
+   "/photos/medici-on-57th/3.jpg"
+  ]
  },
  {
   "id": "peach-s-restaurant",
@@ -1589,7 +2148,17 @@
    "Fried green tomatoes"
   ],
   "lat": 41.80489,
-  "lng": -87.61807
+  "lng": -87.61807,
+  "why": {
+   "family": "Big brunch plates for the table",
+   "friends": "Weekend brunch hang"
+  },
+  "sitePhotos": [
+   "/photos/peach-s-restaurant/s1.jpg",
+   "/photos/peach-s-restaurant/s2.jpg",
+   "/photos/peach-s-restaurant/s3.jpg",
+   "/photos/peach-s-restaurant/s4.jpg"
+  ]
  },
  {
   "id": "chicago-s-home-of-chicken-waffles",
@@ -1614,7 +2183,17 @@
    "Peach cobbler"
   ],
   "lat": 41.81765,
-  "lng": -87.61807
+  "lng": -87.61807,
+  "why": {
+   "family": "Comfort food everyone likes",
+   "friends": "Big plates and Sunday vibes"
+  },
+  "sitePhotos": [
+   "/photos/chicago-s-home-of-chicken-waffles/s1.jpg",
+   "/photos/chicago-s-home-of-chicken-waffles/s2.jpg",
+   "/photos/chicago-s-home-of-chicken-waffles/s3.jpg",
+   "/photos/chicago-s-home-of-chicken-waffles/s4.jpg"
+  ]
  },
  {
   "id": "daley-s-restaurant",
@@ -1639,7 +2218,15 @@
    "Grits"
   ],
   "lat": 41.78061,
-  "lng": -87.60567
+  "lng": -87.60567,
+  "why": {
+   "family": "Old-school diner with easy prices",
+   "solo": "Counter seat and a classic plate"
+  },
+  "sitePhotos": [
+   "/photos/daley-s-restaurant/3.jpg",
+   "/photos/daley-s-restaurant/4.jpg"
+  ]
  },
  {
   "id": "lem-s-bar-b-q",
@@ -1670,7 +2257,18 @@
    "credit": "Southern Foodways Alliance",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lem%27s_Bar-B-Q,_Chicago.jpg"
-  }
+  },
+  "why": {
+   "late": "Open late for rib tips",
+   "quick": "Takeout window, fast",
+   "family": "Feed everyone with a slab"
+  },
+  "sitePhotos": [
+   "/photos/lem-s-bar-b-q/s1.jpg",
+   "/photos/lem-s-bar-b-q/s2.jpg",
+   "/photos/lem-s-bar-b-q/s3.jpg",
+   "/photos/lem-s-bar-b-q/s4.jpg"
+  ]
  },
  {
   "id": "brown-sugar-bakery",
@@ -1695,7 +2293,15 @@
    "Peach cobbler"
   ],
   "lat": 41.75854,
-  "lng": -87.61716
+  "lng": -87.61716,
+  "why": {
+   "quick": "Grab a caramel cake slice",
+   "family": "Cake everyone loves"
+  },
+  "sitePhotos": [
+   "/photos/brown-sugar-bakery/1.jpg",
+   "/photos/brown-sugar-bakery/2.jpg"
+  ]
  },
  {
   "id": "dat-donut",
@@ -1719,7 +2325,17 @@
    "Apple fritter"
   ],
   "lat": 41.74429,
-  "lng": -87.60473
+  "lng": -87.60473,
+  "why": {
+   "quick": "In and out with the Big Dat",
+   "late": "Open into the night"
+  },
+  "sitePhotos": [
+   "/photos/dat-donut/s1.jpg",
+   "/photos/dat-donut/s2.jpg",
+   "/photos/dat-donut/s3.jpg",
+   "/photos/dat-donut/s4.jpg"
+  ]
  },
  {
   "id": "haire-s-gulf-shrimp",
@@ -1744,7 +2360,11 @@
    "Hush puppies"
   ],
   "lat": 41.75862,
-  "lng": -87.63142
+  "lng": -87.63142,
+  "why": {
+   "quick": "Fried shrimp to go, fast",
+   "family": "Cheap baskets for everyone"
+  }
  },
  {
   "id": "calumet-fisheries",
@@ -1774,7 +2394,17 @@
    "credit": "Alex Barth",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:CalumetFisheries2.jpg"
-  }
+  },
+  "why": {
+   "quick": "Smoked fish to go",
+   "family": "Fun road-trip stop by the bridge"
+  },
+  "sitePhotos": [
+   "/photos/calumet-fisheries/s1.jpg",
+   "/photos/calumet-fisheries/s2.jpg",
+   "/photos/calumet-fisheries/s3.jpg",
+   "/photos/calumet-fisheries/s4.jpg"
+  ]
  },
  {
   "id": "twin-anchors",
@@ -1805,7 +2435,15 @@
    "credit": "discosour",
    "license": "CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Twin_Anchors_(185541550).jpg"
-  }
+  },
+  "why": {
+   "friends": "Ribs and beers in a classic tavern",
+   "family": "Welcoming and kid-friendly"
+  },
+  "sitePhotos": [
+   "/photos/twin-anchors/2.jpg",
+   "/photos/twin-anchors/3.jpg"
+  ]
  },
  {
   "id": "chicago-pizza-and-oven-grinder",
@@ -1836,7 +2474,17 @@
    "credit": "Kimberly Vardeman",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Chicago_Pizza_and_Oven_Grinder_Co.%27s_Pizza_Pot_Pie.jpg"
-  }
+  },
+  "why": {
+   "date": "Cozy basement room, unique pot pie",
+   "friends": "Fun, quirky dinner to share"
+  },
+  "sitePhotos": [
+   "/photos/chicago-pizza-and-oven-grinder/s1.jpg",
+   "/photos/chicago-pizza-and-oven-grinder/s2.jpg",
+   "/photos/chicago-pizza-and-oven-grinder/s3.jpg",
+   "/photos/chicago-pizza-and-oven-grinder/s4.jpg"
+  ]
  },
  {
   "id": "alinea",
@@ -1865,7 +2513,13 @@
    "credit": "Rebecca Siegel",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Alinea_-_Front.jpg"
-  }
+  },
+  "priceRange": "$350+",
+  "sitePhotos": [
+   "/photos/alinea/1.jpg",
+   "/photos/alinea/2.jpg",
+   "/photos/alinea/4.jpg"
+  ]
  },
  {
   "id": "boka",
@@ -1895,7 +2549,17 @@
    "credit": "Taylor Crowley",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Boka_-_Exterior.jpg"
-  }
+  },
+  "why": {
+   "date": "Polished, romantic and plant-filled"
+  },
+  "priceRange": "$100–150",
+  "sitePhotos": [
+   "/photos/boka/s1.jpg",
+   "/photos/boka/s2.jpg",
+   "/photos/boka/s3.jpg",
+   "/photos/boka/s4.jpg"
+  ]
  },
  {
   "id": "pequod-s-pizza",
@@ -1920,7 +2584,17 @@
    "Wings"
   ],
   "lat": 41.92192,
-  "lng": -87.66439
+  "lng": -87.66439,
+  "why": {
+   "friends": "Pan pizza and pitchers",
+   "family": "Easy, casual and filling",
+   "late": "Kitchen open late"
+  },
+  "sitePhotos": [
+   "/photos/pequod-s-pizza/2.jpg",
+   "/photos/pequod-s-pizza/3.jpg",
+   "/photos/pequod-s-pizza/4.jpg"
+  ]
  },
  {
   "id": "galit",
@@ -1950,7 +2624,15 @@
    "credit": "PinkSlipper617",
    "license": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Galit_in_Chicago,_Illinois,_US.jpg"
-  }
+  },
+  "why": {
+   "date": "Warm, fire-kissed plates for two"
+  },
+  "sitePhotos": [
+   "/photos/galit/2.jpg",
+   "/photos/galit/3.jpg",
+   "/photos/galit/4.jpg"
+  ]
  },
  {
   "id": "batter-berries",
@@ -1974,7 +2656,17 @@
    "Lemon pancakes"
   ],
   "lat": 41.93155,
-  "lng": -87.65782
+  "lng": -87.65782,
+  "why": {
+   "friends": "Fun brunch with French toast flights",
+   "family": "Sweet brunch kids enjoy"
+  },
+  "sitePhotos": [
+   "/photos/batter-berries/1.jpg",
+   "/photos/batter-berries/s1.jpg",
+   "/photos/batter-berries/s2.jpg",
+   "/photos/batter-berries/s3.jpg"
+  ]
  },
  {
   "id": "wiener-s-circle",
@@ -2004,7 +2696,17 @@
    "credit": "Victorgrigas",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Wieners_Circle_IMG_2083.jpg"
-  }
+  },
+  "why": {
+   "late": "Late-night chaos is the point",
+   "quick": "Char dogs, fast"
+  },
+  "sitePhotos": [
+   "/photos/wiener-s-circle/s1.jpg",
+   "/photos/wiener-s-circle/s2.jpg",
+   "/photos/wiener-s-circle/s3.jpg",
+   "/photos/wiener-s-circle/s4.jpg"
+  ]
  },
  {
   "id": "del-seoul",
@@ -2028,7 +2730,14 @@
    "Bulgogi tacos"
   ],
   "lat": 41.92947,
-  "lng": -87.64294
+  "lng": -87.64294,
+  "why": {
+   "quick": "Korean tacos at the counter",
+   "friends": "Cheap and fun to share"
+  },
+  "sitePhotos": [
+   "/photos/del-seoul/4.jpg"
+  ]
  },
  {
   "id": "mfk",
@@ -2052,7 +2761,16 @@
    "Octopus"
   ],
   "lat": 41.93307,
-  "lng": -87.6408
+  "lng": -87.6408,
+  "why": {
+   "date": "Tiny, intimate and great wine"
+  },
+  "sitePhotos": [
+   "/photos/mfk/s1.jpg",
+   "/photos/mfk/s2.jpg",
+   "/photos/mfk/s3.jpg",
+   "/photos/mfk/s4.jpg"
+  ]
  },
  {
   "id": "ann-sather",
@@ -2077,7 +2795,17 @@
    "Swedish meatballs"
   ],
   "lat": 41.94379,
-  "lng": -87.64496
+  "lng": -87.64496,
+  "why": {
+   "family": "Classic breakfast and cinnamon rolls",
+   "solo": "Easy solo brunch"
+  },
+  "sitePhotos": [
+   "/photos/ann-sather/s1.jpg",
+   "/photos/ann-sather/s2.jpg",
+   "/photos/ann-sather/s3.jpg",
+   "/photos/ann-sather/s4.jpg"
+  ]
  },
  {
   "id": "chicago-diner",
@@ -2108,7 +2836,17 @@
    "credit": "Orblivion",
    "license": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Chicago_Diner_2.jpg"
-  }
+  },
+  "why": {
+   "friends": "Veggie comfort food everyone enjoys",
+   "family": "Shakes and comfort food"
+  },
+  "sitePhotos": [
+   "/photos/chicago-diner/1.jpg",
+   "/photos/chicago-diner/s1.jpg",
+   "/photos/chicago-diner/s2.jpg",
+   "/photos/chicago-diner/s3.jpg"
+  ]
  },
  {
   "id": "crisp",
@@ -2132,7 +2870,15 @@
    "Fried chicken sandwich"
   ],
   "lat": 41.93612,
-  "lng": -87.6444
+  "lng": -87.6444,
+  "why": {
+   "quick": "Fast bowls and fried chicken",
+   "friends": "Casual and cheap"
+  },
+  "sitePhotos": [
+   "/photos/crisp/2.jpg",
+   "/photos/crisp/4.jpg"
+  ]
  },
  {
   "id": "tac-quick",
@@ -2156,7 +2902,17 @@
    "Larb"
   ],
   "lat": 41.95434,
-  "lng": -87.65509
+  "lng": -87.65509,
+  "why": {
+   "quick": "Fast Thai, BYOB",
+   "solo": "Easy solo bowl"
+  },
+  "sitePhotos": [
+   "/photos/tac-quick/s1.jpg",
+   "/photos/tac-quick/s2.jpg",
+   "/photos/tac-quick/s3.jpg",
+   "/photos/tac-quick/s4.jpg"
+  ]
  },
  {
   "id": "small-cheval",
@@ -2180,7 +2936,17 @@
    "Milkshake"
   ],
   "lat": 41.91287,
-  "lng": -87.68155
+  "lng": -87.68155,
+  "why": {
+   "quick": "Au Cheval burger with no wait",
+   "friends": "Patio and burgers"
+  },
+  "sitePhotos": [
+   "/photos/small-cheval/s1.jpg",
+   "/photos/small-cheval/s2.jpg",
+   "/photos/small-cheval/s3.jpg",
+   "/photos/small-cheval/s4.jpg"
+  ]
  },
  {
   "id": "big-star",
@@ -2204,7 +2970,17 @@
    "Queso fundido"
   ],
   "lat": 41.90917,
-  "lng": -87.67713
+  "lng": -87.67713,
+  "why": {
+   "late": "Bar open late with tacos",
+   "friends": "Patio, whiskey and tacos"
+  },
+  "sitePhotos": [
+   "/photos/big-star/1.jpg",
+   "/photos/big-star/2.jpg",
+   "/photos/big-star/3.jpg",
+   "/photos/big-star/4.jpg"
+  ]
  },
  {
   "id": "piece-brewery-and-pizzeria",
@@ -2228,7 +3004,17 @@
    "House-brewed beer"
   ],
   "lat": 41.91029,
-  "lng": -87.67606
+  "lng": -87.67606,
+  "why": {
+   "friends": "House beer and big pies",
+   "family": "Roomy and casual"
+  },
+  "sitePhotos": [
+   "/photos/piece-brewery-and-pizzeria/s1.jpg",
+   "/photos/piece-brewery-and-pizzeria/s2.jpg",
+   "/photos/piece-brewery-and-pizzeria/s3.jpg",
+   "/photos/piece-brewery-and-pizzeria/s4.jpg"
+  ]
  },
  {
   "id": "tortello",
@@ -2252,7 +3038,16 @@
    "Tiramisu"
   ],
   "lat": 41.90347,
-  "lng": -87.67187
+  "lng": -87.67187,
+  "why": {
+   "date": "Casual but cute pasta night",
+   "solo": "Pasta at the counter"
+  },
+  "sitePhotos": [
+   "/photos/tortello/1.jpg",
+   "/photos/tortello/2.jpg",
+   "/photos/tortello/3.jpg"
+  ]
  },
  {
   "id": "le-bouchon",
@@ -2275,7 +3070,16 @@
    "Escargot"
   ],
   "lat": 41.91756,
-  "lng": -87.67784
+  "lng": -87.67784,
+  "why": {
+   "date": "Tiny, candlelit French bistro"
+  },
+  "sitePhotos": [
+   "/photos/le-bouchon/s1.jpg",
+   "/photos/le-bouchon/s2.jpg",
+   "/photos/le-bouchon/s3.jpg",
+   "/photos/le-bouchon/s4.jpg"
+  ]
  },
  {
   "id": "club-lucky",
@@ -2299,7 +3103,16 @@
    "Martinis"
   ],
   "lat": 41.91248,
-  "lng": -87.67371
+  "lng": -87.67371,
+  "why": {
+   "friends": "Martinis and red sauce in a retro room"
+  },
+  "sitePhotos": [
+   "/photos/club-lucky/1.jpg",
+   "/photos/club-lucky/2.jpg",
+   "/photos/club-lucky/3.jpg",
+   "/photos/club-lucky/4.jpg"
+  ]
  },
  {
   "id": "margie-s-candies",
@@ -2329,7 +3142,15 @@
    "credit": "Zagalejo",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Margie%27s_Candies_crop.JPG"
-  }
+  },
+  "why": {
+   "family": "Giant sundaes kids love",
+   "date": "Sweet, old-fashioned date stop"
+  },
+  "sitePhotos": [
+   "/photos/margie-s-candies/s1.jpg",
+   "/photos/margie-s-candies/s2.jpg"
+  ]
  },
  {
   "id": "redhot-ranch",
@@ -2353,7 +3174,17 @@
    "Double cheeseburger"
   ],
   "lat": 41.91951,
-  "lng": -87.68758
+  "lng": -87.68758,
+  "why": {
+   "late": "Open late",
+   "quick": "Dogs and fried shrimp fast"
+  },
+  "sitePhotos": [
+   "/photos/redhot-ranch/3.jpg",
+   "/photos/redhot-ranch/s1.jpg",
+   "/photos/redhot-ranch/s2.jpg",
+   "/photos/redhot-ranch/s3.jpg"
+  ]
  },
  {
   "id": "irazu",
@@ -2384,7 +3215,18 @@
    "credit": "Theemausoliam",
    "license": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Irazu_Costa_Rican_Restaurant.jpg"
-  }
+  },
+  "why": {
+   "family": "Cheap, friendly and BYOB",
+   "quick": "Quick Costa Rican plates",
+   "friends": "BYOB and shareable"
+  },
+  "sitePhotos": [
+   "/photos/irazu/s1.jpg",
+   "/photos/irazu/s2.jpg",
+   "/photos/irazu/s3.jpg",
+   "/photos/irazu/s4.jpg"
+  ]
  },
  {
   "id": "sultan-s-market",
@@ -2409,7 +3251,16 @@
    "Spinach pie"
   ],
   "lat": 41.91033,
-  "lng": -87.67975
+  "lng": -87.67975,
+  "why": {
+   "quick": "Falafel in minutes",
+   "solo": "Cheap solo lunch"
+  },
+  "sitePhotos": [
+   "/photos/sultan-s-market/1.jpg",
+   "/photos/sultan-s-market/3.jpg",
+   "/photos/sultan-s-market/4.jpg"
+  ]
  },
  {
   "id": "kasama",
@@ -2435,7 +3286,18 @@
    "Ube Basque cake"
   ],
   "lat": 41.89627,
-  "lng": -87.67248
+  "lng": -87.67248,
+  "why": {
+   "date": "Tasting menu for a special night",
+   "solo": "Pastry and coffee by day"
+  },
+  "priceRange": "$30–50 by day, $300+ tasting",
+  "sitePhotos": [
+   "/photos/kasama/s1.jpg",
+   "/photos/kasama/s2.jpg",
+   "/photos/kasama/s3.jpg",
+   "/photos/kasama/s4.jpg"
+  ]
  },
  {
   "id": "hoosier-mama-pie-company",
@@ -2459,7 +3321,17 @@
    "Quiche"
   ],
   "lat": 41.89625,
-  "lng": -87.6681
+  "lng": -87.6681,
+  "why": {
+   "quick": "Slice of pie to go",
+   "date": "Pie and coffee date"
+  },
+  "sitePhotos": [
+   "/photos/hoosier-mama-pie-company/s1.jpg",
+   "/photos/hoosier-mama-pie-company/s2.jpg",
+   "/photos/hoosier-mama-pie-company/s3.jpg",
+   "/photos/hoosier-mama-pie-company/s4.jpg"
+  ]
  },
  {
   "id": "uncle-mike-s-place",
@@ -2484,7 +3356,17 @@
    "Garlic rice"
   ],
   "lat": 41.89108,
-  "lng": -87.66975
+  "lng": -87.66975,
+  "why": {
+   "family": "Filipino breakfast to share",
+   "solo": "Counter-friendly diner"
+  },
+  "sitePhotos": [
+   "/photos/uncle-mike-s-place/s1.jpg",
+   "/photos/uncle-mike-s-place/s2.jpg",
+   "/photos/uncle-mike-s-place/s3.jpg",
+   "/photos/uncle-mike-s-place/s4.jpg"
+  ]
  },
  {
   "id": "papa-s-cache-sabroso",
@@ -2508,7 +3390,14 @@
    "Alcapurrias"
   ],
   "lat": 41.90273,
-  "lng": -87.69021
+  "lng": -87.69021,
+  "why": {
+   "quick": "Jibaritos fast",
+   "family": "Cheap and filling"
+  },
+  "sitePhotos": [
+   "/photos/papa-s-cache-sabroso/4.jpg"
+  ]
  },
  {
   "id": "caf-colao",
@@ -2533,7 +3422,17 @@
    "Café con leche"
   ],
   "lat": 41.90326,
-  "lng": -87.69352
+  "lng": -87.69352,
+  "why": {
+   "quick": "Grab a pastry and coffee",
+   "solo": "Café seat for one"
+  },
+  "sitePhotos": [
+   "/photos/caf-colao/s1.jpg",
+   "/photos/caf-colao/s2.jpg",
+   "/photos/caf-colao/s3.jpg",
+   "/photos/caf-colao/s4.jpg"
+  ]
  },
  {
   "id": "spinning-j",
@@ -2558,7 +3457,17 @@
    "Breakfast sandwich"
   ],
   "lat": 41.89942,
-  "lng": -87.69717
+  "lng": -87.69717,
+  "why": {
+   "solo": "Soda fountain counter seats",
+   "family": "Pie and egg creams for all"
+  },
+  "sitePhotos": [
+   "/photos/spinning-j/s1.jpg",
+   "/photos/spinning-j/s2.jpg",
+   "/photos/spinning-j/s3.jpg",
+   "/photos/spinning-j/s4.jpg"
+  ]
  },
  {
   "id": "jimmy-s-red-hots",
@@ -2582,7 +3491,17 @@
    "Polish sausage"
   ],
   "lat": 41.90643,
-  "lng": -87.72659
+  "lng": -87.72659,
+  "why": {
+   "quick": "Dogs out the window",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/jimmy-s-red-hots/s1.jpg",
+   "/photos/jimmy-s-red-hots/s2.jpg",
+   "/photos/jimmy-s-red-hots/s3.jpg",
+   "/photos/jimmy-s-red-hots/s4.jpg"
+  ]
  },
  {
   "id": "lula-cafe",
@@ -2612,7 +3531,15 @@
    "credit": "Incase",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lula_Cafe_interior,_Chicago,_2012.jpg"
-  }
+  },
+  "why": {
+   "date": "Warm, artsy room and seasonal food",
+   "friends": "Easy neighborhood dinner"
+  },
+  "sitePhotos": [
+   "/photos/lula-cafe/1.jpg",
+   "/photos/lula-cafe/2.jpg"
+  ]
  },
  {
   "id": "daisies",
@@ -2643,7 +3570,17 @@
    "credit": "Pattersonuwu",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Daisies_Chicago_Exterior_-_Sep_2026.jpg"
-  }
+  },
+  "why": {
+   "date": "Sunny, plant-filled room with great pasta",
+   "friends": "Pasta and veggie plates to share"
+  },
+  "sitePhotos": [
+   "/photos/daisies/1.jpg",
+   "/photos/daisies/2.jpg",
+   "/photos/daisies/3.jpg",
+   "/photos/daisies/4.jpg"
+  ]
  },
  {
   "id": "andros-taverna",
@@ -2668,7 +3605,17 @@
    "Lamb shoulder"
   ],
   "lat": 41.9273,
-  "lng": -87.70487
+  "lng": -87.70487,
+  "why": {
+   "date": "Elevated Greek with a cozy room",
+   "friends": "Share dips and grilled fish"
+  },
+  "sitePhotos": [
+   "/photos/andros-taverna/s1.jpg",
+   "/photos/andros-taverna/s2.jpg",
+   "/photos/andros-taverna/s3.jpg",
+   "/photos/andros-taverna/s4.jpg"
+  ]
  },
  {
   "id": "longman-eagle",
@@ -2692,7 +3639,17 @@
    "Whiskey flight"
   ],
   "lat": 41.93008,
-  "lng": -87.70713
+  "lng": -87.70713,
+  "why": {
+   "late": "Whiskey bar open late",
+   "friends": "Great bar food and drinks"
+  },
+  "sitePhotos": [
+   "/photos/longman-eagle/1.jpg",
+   "/photos/longman-eagle/2.jpg",
+   "/photos/longman-eagle/3.jpg",
+   "/photos/longman-eagle/4.jpg"
+  ]
  },
  {
   "id": "parson-s-chicken-fish",
@@ -2717,7 +3674,16 @@
    "Hush puppies"
   ],
   "lat": 41.91763,
-  "lng": -87.70129
+  "lng": -87.70129,
+  "why": {
+   "friends": "Big patio and Negroni slushies",
+   "late": "Bar runs late"
+  },
+  "sitePhotos": [
+   "/photos/parson-s-chicken-fish/1.jpg",
+   "/photos/parson-s-chicken-fish/2.jpg",
+   "/photos/parson-s-chicken-fish/4.jpg"
+  ]
  },
  {
   "id": "bungalow-by-middle-brow",
@@ -2742,7 +3708,17 @@
    "House beer"
   ],
   "lat": 41.91778,
-  "lng": -87.69889
+  "lng": -87.69889,
+  "why": {
+   "friends": "Beer and pizza in a bright hall",
+   "family": "Spacious and kid-friendly"
+  },
+  "sitePhotos": [
+   "/photos/bungalow-by-middle-brow/s1.jpg",
+   "/photos/bungalow-by-middle-brow/s2.jpg",
+   "/photos/bungalow-by-middle-brow/s3.jpg",
+   "/photos/bungalow-by-middle-brow/s4.jpg"
+  ]
  },
  {
   "id": "osteria-langhe",
@@ -2765,7 +3741,14 @@
    "Vitello tonnato"
   ],
   "lat": 41.9177,
-  "lng": -87.69826
+  "lng": -87.69826,
+  "why": {
+   "date": "Intimate, wine-focused Italian"
+  },
+  "sitePhotos": [
+   "/photos/osteria-langhe/1.jpg",
+   "/photos/osteria-langhe/2.jpg"
+  ]
  },
  {
   "id": "akahoshi-ramen",
@@ -2789,7 +3772,16 @@
    "Gyoza"
   ],
   "lat": 41.92395,
-  "lng": -87.69765
+  "lng": -87.69765,
+  "why": {
+   "solo": "Ramen counter for one",
+   "friends": "Worth the wait together"
+  },
+  "sitePhotos": [
+   "/photos/akahoshi-ramen/s1.jpg",
+   "/photos/akahoshi-ramen/s2.jpg",
+   "/photos/akahoshi-ramen/s3.jpg"
+  ]
  },
  {
   "id": "superkhana-international",
@@ -2813,7 +3805,14 @@
    "Chaat"
   ],
   "lat": 41.93179,
-  "lng": -87.70482
+  "lng": -87.70482,
+  "why": {
+   "friends": "Playful dishes to share",
+   "date": "Fun, colorful and different"
+  },
+  "sitePhotos": [
+   "/photos/superkhana-international/1.jpg"
+  ]
  },
  {
   "id": "kuma-s-corner",
@@ -2843,7 +3842,15 @@
    "credit": "JWaltersK",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:The_Kuma_burger_(cropped).png"
-  }
+  },
+  "why": {
+   "friends": "Loud metal and giant burgers",
+   "late": "Kitchen open late"
+  },
+  "sitePhotos": [
+   "/photos/kuma-s-corner/2.jpg",
+   "/photos/kuma-s-corner/3.jpg"
+  ]
  },
  {
   "id": "honey-butter-fried-chicken",
@@ -2868,7 +3875,15 @@
    "Corn muffins"
   ],
   "lat": 41.94259,
-  "lng": -87.70272
+  "lng": -87.70272,
+  "why": {
+   "friends": "Fried chicken and drinks",
+   "family": "Easy and everyone loves it"
+  },
+  "sitePhotos": [
+   "/photos/honey-butter-fried-chicken/1.jpg",
+   "/photos/honey-butter-fried-chicken/2.jpg"
+  ]
  },
  {
   "id": "joong-boo-market",
@@ -2892,7 +3907,16 @@
    "Tteokbokki"
   ],
   "lat": 41.94177,
-  "lng": -87.71217
+  "lng": -87.71217,
+  "why": {
+   "quick": "Food court, fast",
+   "solo": "Grab a stool and a bowl"
+  },
+  "sitePhotos": [
+   "/photos/joong-boo-market/1.jpg",
+   "/photos/joong-boo-market/2.jpg",
+   "/photos/joong-boo-market/3.jpg"
+  ]
  },
  {
   "id": "smoque-bbq",
@@ -2916,7 +3940,16 @@
    "Mac and cheese"
   ],
   "lat": 41.95023,
-  "lng": -87.72782
+  "lng": -87.72782,
+  "why": {
+   "family": "BBQ everyone agrees on",
+   "friends": "Share brisket and ribs"
+  },
+  "sitePhotos": [
+   "/photos/smoque-bbq/1.jpg",
+   "/photos/smoque-bbq/2.jpg",
+   "/photos/smoque-bbq/3.jpg"
+  ]
  },
  {
   "id": "sabatino-s",
@@ -2941,7 +3974,16 @@
    "Shrimp de Jonghe"
   ],
   "lat": 41.95343,
-  "lng": -87.73945
+  "lng": -87.73945,
+  "why": {
+   "date": "Candlelit supper club with a piano bar",
+   "family": "Old-school and welcoming"
+  },
+  "sitePhotos": [
+   "/photos/sabatino-s/2.jpg",
+   "/photos/sabatino-s/3.jpg",
+   "/photos/sabatino-s/4.jpg"
+  ]
  },
  {
   "id": "spacca-napoli",
@@ -2972,7 +4014,16 @@
    "credit": "opacity",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Spacca_Napoli_cooking_beforehand_2_(7085896309).jpg"
-  }
+  },
+  "why": {
+   "date": "Relaxed patio and great pizza",
+   "family": "Easy Neapolitan pies for all"
+  },
+  "sitePhotos": [
+   "/photos/spacca-napoli/2.jpg",
+   "/photos/spacca-napoli/3.jpg",
+   "/photos/spacca-napoli/4.jpg"
+  ]
  },
  {
   "id": "bayan-ko",
@@ -2997,7 +4048,17 @@
    "Cubano"
   ],
   "lat": 41.96164,
-  "lng": -87.67492
+  "lng": -87.67492,
+  "why": {
+   "date": "Small, warm and unique",
+   "friends": "Share Filipino-Cuban plates"
+  },
+  "sitePhotos": [
+   "/photos/bayan-ko/1.jpg",
+   "/photos/bayan-ko/2.jpg",
+   "/photos/bayan-ko/3.jpg",
+   "/photos/bayan-ko/4.jpg"
+  ]
  },
  {
   "id": "cho-sun-ok",
@@ -3021,7 +4082,17 @@
    "Dolsot bibimbap"
   ],
   "lat": 41.95794,
-  "lng": -87.68169
+  "lng": -87.68169,
+  "why": {
+   "friends": "BYOB bulgogi feasts",
+   "family": "Homey Korean for all"
+  },
+  "sitePhotos": [
+   "/photos/cho-sun-ok/s1.jpg",
+   "/photos/cho-sun-ok/s2.jpg",
+   "/photos/cho-sun-ok/s3.jpg",
+   "/photos/cho-sun-ok/s4.jpg"
+  ]
  },
  {
   "id": "boonie-s-filipino-restaurant",
@@ -3045,7 +4116,11 @@
    "Lumpia"
   ],
   "lat": 41.9606,
-  "lng": -87.68303
+  "lng": -87.68303,
+  "why": {
+   "friends": "Shareable Filipino plates",
+   "family": "Home-style and cheap"
+  }
  },
  {
   "id": "gene-s-sausage-shop",
@@ -3069,7 +4144,16 @@
    "German beer"
   ],
   "lat": 41.9678,
-  "lng": -87.68831
+  "lng": -87.68831,
+  "why": {
+   "friends": "Rooftop beer garden",
+   "quick": "Grab a sausage and go"
+  },
+  "sitePhotos": [
+   "/photos/gene-s-sausage-shop/s1.jpg",
+   "/photos/gene-s-sausage-shop/s2.jpg",
+   "/photos/gene-s-sausage-shop/s3.jpg"
+  ]
  },
  {
   "id": "bistro-campagne",
@@ -3092,7 +4176,16 @@
    "Roast chicken"
   ],
   "lat": 41.96364,
-  "lng": -87.68563
+  "lng": -87.68563,
+  "why": {
+   "date": "Garden patio and French comfort"
+  },
+  "sitePhotos": [
+   "/photos/bistro-campagne/1.jpg",
+   "/photos/bistro-campagne/2.jpg",
+   "/photos/bistro-campagne/3.jpg",
+   "/photos/bistro-campagne/4.jpg"
+  ]
  },
  {
   "id": "spoon-thai",
@@ -3116,7 +4209,17 @@
    "Pad see ew"
   ],
   "lat": 41.9652,
-  "lng": -87.68918
+  "lng": -87.68918,
+  "why": {
+   "quick": "Fast Thai dishes",
+   "family": "Cheap, crowd-pleasing menu"
+  },
+  "sitePhotos": [
+   "/photos/spoon-thai/s1.jpg",
+   "/photos/spoon-thai/s2.jpg",
+   "/photos/spoon-thai/s3.jpg",
+   "/photos/spoon-thai/s4.jpg"
+  ]
  },
  {
   "id": "opart-thai-house",
@@ -3140,7 +4243,17 @@
    "Tom yum"
   ],
   "lat": 41.96644,
-  "lng": -87.68895
+  "lng": -87.68895,
+  "why": {
+   "family": "Big menu and fair prices",
+   "quick": "Fast and reliable"
+  },
+  "sitePhotos": [
+   "/photos/opart-thai-house/s1.jpg",
+   "/photos/opart-thai-house/s2.jpg",
+   "/photos/opart-thai-house/s3.jpg",
+   "/photos/opart-thai-house/s4.jpg"
+  ]
  },
  {
   "id": "dancen",
@@ -3164,7 +4277,17 @@
    "Soju"
   ],
   "lat": 41.97454,
-  "lng": -87.69248
+  "lng": -87.69248,
+  "why": {
+   "late": "Korean pub open late",
+   "friends": "Soju and bar food"
+  },
+  "sitePhotos": [
+   "/photos/dancen/s1.jpg",
+   "/photos/dancen/s2.jpg",
+   "/photos/dancen/s3.jpg",
+   "/photos/dancen/s4.jpg"
+  ]
  },
  {
   "id": "san-soo-gab-san",
@@ -3188,7 +4311,16 @@
    "Banchan"
   ],
   "lat": 41.97757,
-  "lng": -87.68875
+  "lng": -87.68875,
+  "why": {
+   "late": "Open very late for BBQ",
+   "friends": "Grill at the table together"
+  },
+  "sitePhotos": [
+   "/photos/san-soo-gab-san/s1.jpg",
+   "/photos/san-soo-gab-san/s2.jpg",
+   "/photos/san-soo-gab-san/s3.jpg"
+  ]
  },
  {
   "id": "noon-o-kabab",
@@ -3212,7 +4344,17 @@
    "Kashk-e bademjan"
   ],
   "lat": 41.9665,
-  "lng": -87.70806
+  "lng": -87.70806,
+  "why": {
+   "family": "Big kebab platters to share",
+   "date": "Calm, warm Persian room"
+  },
+  "sitePhotos": [
+   "/photos/noon-o-kabab/1.jpg",
+   "/photos/noon-o-kabab/s1.jpg",
+   "/photos/noon-o-kabab/s2.jpg",
+   "/photos/noon-o-kabab/s3.jpg"
+  ]
  },
  {
   "id": "semiramis",
@@ -3236,7 +4378,17 @@
    "Hummus"
   ],
   "lat": 41.96595,
-  "lng": -87.70826
+  "lng": -87.70826,
+  "why": {
+   "quick": "Fresh-baked Lebanese, fast",
+   "family": "Cheap and generous"
+  },
+  "sitePhotos": [
+   "/photos/semiramis/s1.jpg",
+   "/photos/semiramis/s2.jpg",
+   "/photos/semiramis/s3.jpg",
+   "/photos/semiramis/s4.jpg"
+  ]
  },
  {
   "id": "salam-restaurant",
@@ -3260,7 +4412,17 @@
    "Lentil soup"
   ],
   "lat": 41.96576,
-  "lng": -87.70873
+  "lng": -87.70873,
+  "why": {
+   "quick": "Falafel in minutes",
+   "solo": "Cheap solo meal"
+  },
+  "sitePhotos": [
+   "/photos/salam-restaurant/s1.jpg",
+   "/photos/salam-restaurant/s2.jpg",
+   "/photos/salam-restaurant/s3.jpg",
+   "/photos/salam-restaurant/s4.jpg"
+  ]
  },
  {
   "id": "nazareth-sweets",
@@ -3285,7 +4447,11 @@
    "Turkish coffee"
   ],
   "lat": 41.96583,
-  "lng": -87.70884
+  "lng": -87.70884,
+  "why": {
+   "quick": "Knafeh to go",
+   "date": "Dessert-date stop"
+  }
  },
  {
   "id": "chicago-kalbi",
@@ -3310,7 +4476,16 @@
    "Banchan"
   ],
   "lat": 41.96854,
-  "lng": -87.72278
+  "lng": -87.72278,
+  "why": {
+   "friends": "Grill at the table with friends"
+  },
+  "sitePhotos": [
+   "/photos/chicago-kalbi/s1.jpg",
+   "/photos/chicago-kalbi/s2.jpg",
+   "/photos/chicago-kalbi/s3.jpg",
+   "/photos/chicago-kalbi/s4.jpg"
+  ]
  },
  {
   "id": "nhu-lan-bakery",
@@ -3335,7 +4510,17 @@
    "Che"
   ],
   "lat": 41.96872,
-  "lng": -87.69447
+  "lng": -87.69447,
+  "why": {
+   "quick": "Banh mi in minutes",
+   "solo": "Cheap solo lunch"
+  },
+  "sitePhotos": [
+   "/photos/nhu-lan-bakery/s1.jpg",
+   "/photos/nhu-lan-bakery/s2.jpg",
+   "/photos/nhu-lan-bakery/s3.jpg",
+   "/photos/nhu-lan-bakery/s4.jpg"
+  ]
  },
  {
   "id": "smak-tak",
@@ -3359,7 +4544,17 @@
    "Bigos (hunter's stew)"
   ],
   "lat": 41.98981,
-  "lng": -87.77704
+  "lng": -87.77704,
+  "why": {
+   "family": "Homey Polish plates for all",
+   "friends": "Pierogi to share"
+  },
+  "sitePhotos": [
+   "/photos/smak-tak/s1.jpg",
+   "/photos/smak-tak/s2.jpg",
+   "/photos/smak-tak/s3.jpg",
+   "/photos/smak-tak/s4.jpg"
+  ]
  },
  {
   "id": "superdawg",
@@ -3390,7 +4585,17 @@
    "credit": "Theemausoliam",
    "license": "CC0",
    "source": "https://commons.wikimedia.org/wiki/File:Superdawg_2026.jpg"
-  }
+  },
+  "why": {
+   "family": "Drive-in fun for kids",
+   "quick": "Order from the car",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/superdawg/s1.jpg",
+   "/photos/superdawg/s2.jpg",
+   "/photos/superdawg/s3.jpg"
+  ]
  },
  {
   "id": "tank-noodle",
@@ -3414,7 +4619,17 @@
    "Banh xeo"
   ],
   "lat": 41.97313,
-  "lng": -87.65955
+  "lng": -87.65955,
+  "why": {
+   "family": "Big menu and fair prices",
+   "friends": "Pho and shareable plates"
+  },
+  "sitePhotos": [
+   "/photos/tank-noodle/s1.jpg",
+   "/photos/tank-noodle/s2.jpg",
+   "/photos/tank-noodle/s3.jpg",
+   "/photos/tank-noodle/s4.jpg"
+  ]
  },
  {
   "id": "pho-777",
@@ -3438,7 +4653,17 @@
    "Vietnamese iced coffee"
   ],
   "lat": 41.97319,
-  "lng": -87.65737
+  "lng": -87.65737,
+  "why": {
+   "quick": "Fast pho",
+   "solo": "Bowl of pho for one"
+  },
+  "sitePhotos": [
+   "/photos/pho-777/1.jpg",
+   "/photos/pho-777/2.jpg",
+   "/photos/pho-777/3.jpg",
+   "/photos/pho-777/4.jpg"
+  ]
  },
  {
   "id": "ba-le-bakery",
@@ -3463,7 +4688,17 @@
    "Iced coffee"
   ],
   "lat": 41.97319,
-  "lng": -87.66024
+  "lng": -87.66024,
+  "why": {
+   "quick": "Banh mi to go",
+   "solo": "Cheap solo lunch"
+  },
+  "sitePhotos": [
+   "/photos/ba-le-bakery/1.jpg",
+   "/photos/ba-le-bakery/2.jpg",
+   "/photos/ba-le-bakery/3.jpg",
+   "/photos/ba-le-bakery/4.jpg"
+  ]
  },
  {
   "id": "sun-wah-bbq",
@@ -3494,6 +4729,10 @@
    "credit": "Awkwafaba",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Sun_Wah_BBQ.jpg"
+  },
+  "why": {
+   "family": "Peking duck for the table",
+   "friends": "Big shareable feast"
   }
  },
  {
@@ -3518,7 +4757,17 @@
    "Crispy pork"
   ],
   "lat": 41.97206,
-  "lng": -87.65987
+  "lng": -87.65987,
+  "why": {
+   "quick": "Fast Thai street food",
+   "friends": "Cheap and shareable"
+  },
+  "sitePhotos": [
+   "/photos/immm-rice-beyond/s1.jpg",
+   "/photos/immm-rice-beyond/s2.jpg",
+   "/photos/immm-rice-beyond/s3.jpg",
+   "/photos/immm-rice-beyond/s4.jpg"
+  ]
  },
  {
   "id": "demera-ethiopian",
@@ -3543,7 +4792,17 @@
    "Coffee ceremony"
   ],
   "lat": 41.96915,
-  "lng": -87.65946
+  "lng": -87.65946,
+  "why": {
+   "date": "Share injera from one platter",
+   "friends": "Communal plates for the group"
+  },
+  "sitePhotos": [
+   "/photos/demera-ethiopian/1.jpg",
+   "/photos/demera-ethiopian/2.jpg",
+   "/photos/demera-ethiopian/3.jpg",
+   "/photos/demera-ethiopian/4.jpg"
+  ]
  },
  {
   "id": "kie-gol-lanee",
@@ -3567,7 +4826,16 @@
    "Chiles rellenos"
   ],
   "lat": 41.97358,
-  "lng": -87.65516
+  "lng": -87.65516,
+  "why": {
+   "date": "Small, warm and special",
+   "family": "Home cooking for all"
+  },
+  "sitePhotos": [
+   "/photos/kie-gol-lanee/1.jpg",
+   "/photos/kie-gol-lanee/2.jpg",
+   "/photos/kie-gol-lanee/3.jpg"
+  ]
  },
  {
   "id": "siam-noodle",
@@ -3591,7 +4859,17 @@
    "Drunken noodles"
   ],
   "lat": 41.9671,
-  "lng": -87.65522
+  "lng": -87.65522,
+  "why": {
+   "quick": "Fast and cheap",
+   "family": "Easy menu for all"
+  },
+  "sitePhotos": [
+   "/photos/siam-noodle/s1.jpg",
+   "/photos/siam-noodle/s2.jpg",
+   "/photos/siam-noodle/s3.jpg",
+   "/photos/siam-noodle/s4.jpg"
+  ]
  },
  {
   "id": "big-jones",
@@ -3615,7 +4893,17 @@
    "Boudin balls"
   ],
   "lat": 41.97946,
-  "lng": -87.66798
+  "lng": -87.66798,
+  "why": {
+   "date": "Charming Southern dinner",
+   "family": "Comforting brunch for all"
+  },
+  "sitePhotos": [
+   "/photos/big-jones/1.jpg",
+   "/photos/big-jones/2.jpg",
+   "/photos/big-jones/3.jpg",
+   "/photos/big-jones/4.jpg"
+  ]
  },
  {
   "id": "hopleaf",
@@ -3646,7 +4934,16 @@
    "credit": "discosour",
    "license": "CC BY-SA 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Fiat_500_in_front_of_Hopleaf_(186814614).jpg"
-  }
+  },
+  "why": {
+   "friends": "Belgian beers and mussels",
+   "late": "Bar open late"
+  },
+  "sitePhotos": [
+   "/photos/hopleaf/1.jpg",
+   "/photos/hopleaf/2.jpg",
+   "/photos/hopleaf/4.jpg"
+  ]
  },
  {
   "id": "lost-larson",
@@ -3671,7 +4968,17 @@
    "Rye toast"
   ],
   "lat": 41.97863,
-  "lng": -87.66848
+  "lng": -87.66848,
+  "why": {
+   "solo": "Pastry and coffee for one",
+   "quick": "Grab a cardamom bun"
+  },
+  "sitePhotos": [
+   "/photos/lost-larson/s1.jpg",
+   "/photos/lost-larson/s2.jpg",
+   "/photos/lost-larson/s3.jpg",
+   "/photos/lost-larson/s4.jpg"
+  ]
  },
  {
   "id": "middle-east-bakery-grocery",
@@ -3696,7 +5003,17 @@
    "Baklava"
   ],
   "lat": 41.9763,
-  "lng": -87.66858
+  "lng": -87.66858,
+  "why": {
+   "quick": "Grab from the deli case",
+   "solo": "Cheap solo lunch"
+  },
+  "sitePhotos": [
+   "/photos/middle-east-bakery-grocery/s1.jpg",
+   "/photos/middle-east-bakery-grocery/s2.jpg",
+   "/photos/middle-east-bakery-grocery/s3.jpg",
+   "/photos/middle-east-bakery-grocery/s4.jpg"
+  ]
  },
  {
   "id": "ras-dashen",
@@ -3721,7 +5038,11 @@
    "Tej (honey wine)"
   ],
   "lat": 41.98284,
-  "lng": -87.66016
+  "lng": -87.66016,
+  "why": {
+   "date": "Cozy room, shared injera",
+   "friends": "Share platters together"
+  }
  },
  {
   "id": "ethiopian-diamond",
@@ -3746,7 +5067,16 @@
    "Injera"
   ],
   "lat": 41.99303,
-  "lng": -87.66047
+  "lng": -87.66047,
+  "why": {
+   "family": "Big shareable platters",
+   "friends": "Communal dining"
+  },
+  "sitePhotos": [
+   "/photos/ethiopian-diamond/s1.jpg",
+   "/photos/ethiopian-diamond/s2.jpg",
+   "/photos/ethiopian-diamond/s3.jpg"
+  ]
  },
  {
   "id": "moody-s-pub",
@@ -3770,7 +5100,17 @@
    "Beer garden pitcher"
   ],
   "lat": 41.98943,
-  "lng": -87.66057
+  "lng": -87.66057,
+  "why": {
+   "friends": "Hidden beer garden",
+   "family": "Burgers in a relaxed garden"
+  },
+  "sitePhotos": [
+   "/photos/moody-s-pub/s1.jpg",
+   "/photos/moody-s-pub/s2.jpg",
+   "/photos/moody-s-pub/s3.jpg",
+   "/photos/moody-s-pub/s4.jpg"
+  ]
  },
  {
   "id": "sabri-nihari",
@@ -3794,7 +5134,17 @@
    "Naan"
   ],
   "lat": 41.99799,
-  "lng": -87.69256
+  "lng": -87.69256,
+  "why": {
+   "family": "Big portions to share",
+   "friends": "Nihari feast together"
+  },
+  "sitePhotos": [
+   "/photos/sabri-nihari/1.jpg",
+   "/photos/sabri-nihari/2.jpg",
+   "/photos/sabri-nihari/3.jpg",
+   "/photos/sabri-nihari/4.jpg"
+  ]
  },
  {
   "id": "ghareeb-nawaz",
@@ -3819,7 +5169,18 @@
    "Mango lassi"
   ],
   "lat": 41.99801,
-  "lng": -87.68155
+  "lng": -87.68155,
+  "why": {
+   "quick": "Huge portions fast",
+   "solo": "Cheap and filling",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/ghareeb-nawaz/1.jpg",
+   "/photos/ghareeb-nawaz/2.jpg",
+   "/photos/ghareeb-nawaz/3.jpg",
+   "/photos/ghareeb-nawaz/4.jpg"
+  ]
  },
  {
   "id": "usmania-fine-dining",
@@ -3843,7 +5204,16 @@
    "Seekh kabab"
   ],
   "lat": 41.99808,
-  "lng": -87.6868
+  "lng": -87.6868,
+  "why": {
+   "family": "Pakistani feast for the table"
+  },
+  "sitePhotos": [
+   "/photos/usmania-fine-dining/s1.jpg",
+   "/photos/usmania-fine-dining/s2.jpg",
+   "/photos/usmania-fine-dining/s3.jpg",
+   "/photos/usmania-fine-dining/s4.jpg"
+  ]
  },
  {
   "id": "annapurna",
@@ -3868,7 +5238,17 @@
    "Pav bhaji"
   ],
   "lat": 41.99772,
-  "lng": -87.69517
+  "lng": -87.69517,
+  "why": {
+   "quick": "Snacks and chaat fast",
+   "solo": "Cheap veggie bites"
+  },
+  "sitePhotos": [
+   "/photos/annapurna/1.jpg",
+   "/photos/annapurna/2.jpg",
+   "/photos/annapurna/3.jpg",
+   "/photos/annapurna/4.jpg"
+  ]
  },
  {
   "id": "khan-bbq",
@@ -3892,7 +5272,17 @@
    "Garlic naan"
   ],
   "lat": 41.99758,
-  "lng": -87.69019
+  "lng": -87.69019,
+  "why": {
+   "friends": "Grilled meats to share",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/khan-bbq/s1.jpg",
+   "/photos/khan-bbq/s2.jpg",
+   "/photos/khan-bbq/s3.jpg",
+   "/photos/khan-bbq/s4.jpg"
+  ]
  },
  {
   "id": "taste-of-peru",
@@ -3917,7 +5307,17 @@
    "Ají de gallina"
   ],
   "lat": 42.00138,
-  "lng": -87.67134
+  "lng": -87.67134,
+  "why": {
+   "family": "Warm, family-run spot",
+   "friends": "Share ceviche and lomo saltado"
+  },
+  "sitePhotos": [
+   "/photos/taste-of-peru/s1.jpg",
+   "/photos/taste-of-peru/s2.jpg",
+   "/photos/taste-of-peru/s3.jpg",
+   "/photos/taste-of-peru/s4.jpg"
+  ]
  },
  {
   "id": "gibsons-bar-steakhouse",
@@ -3941,7 +5341,16 @@
    "Giant carrot cake"
   ],
   "lat": 41.90136,
-  "lng": -87.62808
+  "lng": -87.62808,
+  "why": {
+   "date": "Classic steakhouse glamour"
+  },
+  "priceRange": "$100–150",
+  "sitePhotos": [
+   "/photos/gibsons-bar-steakhouse/1.jpg",
+   "/photos/gibsons-bar-steakhouse/3.jpg",
+   "/photos/gibsons-bar-steakhouse/4.jpg"
+  ]
  },
  {
   "id": "le-colonial",
@@ -3964,7 +5373,16 @@
    "Lemongrass chicken"
   ],
   "lat": 41.90025,
-  "lng": -87.62696
+  "lng": -87.62696,
+  "why": {
+   "date": "1920s Saigon glamour and candlelight"
+  },
+  "sitePhotos": [
+   "/photos/le-colonial/s1.jpg",
+   "/photos/le-colonial/s2.jpg",
+   "/photos/le-colonial/s3.jpg",
+   "/photos/le-colonial/s4.jpg"
+  ]
  },
  {
   "id": "rpm-italian",
@@ -3988,7 +5406,15 @@
    "Meatballs"
   ],
   "lat": 41.89104,
-  "lng": -87.62997
+  "lng": -87.62997,
+  "why": {
+   "date": "Glossy, see-and-be-seen pasta night"
+  },
+  "sitePhotos": [
+   "/photos/rpm-italian/1.jpg",
+   "/photos/rpm-italian/3.jpg",
+   "/photos/rpm-italian/4.jpg"
+  ]
  },
  {
   "id": "joe-s-seafood-prime-steak-stone-crab",
@@ -4012,7 +5438,13 @@
    "Key lime pie"
   ],
   "lat": 41.89186,
-  "lng": -87.62563
+  "lng": -87.62563,
+  "priceRange": "$100–150",
+  "sitePhotos": [
+   "/photos/joe-s-seafood-prime-steak-stone-crab/s2.jpg",
+   "/photos/joe-s-seafood-prime-steak-stone-crab/s3.jpg",
+   "/photos/joe-s-seafood-prime-steak-stone-crab/s4.jpg"
+  ]
  },
  {
   "id": "portillo-s",
@@ -4036,7 +5468,17 @@
    "Chocolate cake shake"
   ],
   "lat": 41.89346,
-  "lng": -87.63152
+  "lng": -87.63152,
+  "why": {
+   "quick": "Fast counter service",
+   "family": "Something for everyone"
+  },
+  "sitePhotos": [
+   "/photos/portillo-s/s1.jpg",
+   "/photos/portillo-s/s2.jpg",
+   "/photos/portillo-s/s3.jpg",
+   "/photos/portillo-s/s4.jpg"
+  ]
  },
  {
   "id": "pizzeria-uno",
@@ -4066,7 +5508,16 @@
    "credit": "Daniel Schwen",
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Uno_Due_Chicago.jpg"
-  }
+  },
+  "why": {
+   "family": "Deep dish classic for all",
+   "friends": "Share the original deep dish"
+  },
+  "sitePhotos": [
+   "/photos/pizzeria-uno/s1.jpg",
+   "/photos/pizzeria-uno/s2.jpg",
+   "/photos/pizzeria-uno/s3.jpg"
+  ]
  },
  {
   "id": "pizzeria-due",
@@ -4089,7 +5540,15 @@
    "Garlic bread"
   ],
   "lat": 41.89311,
-  "lng": -87.62645
+  "lng": -87.62645,
+  "why": {
+   "family": "Deep dish with less wait"
+  },
+  "sitePhotos": [
+   "/photos/pizzeria-due/s1.jpg",
+   "/photos/pizzeria-due/s2.jpg",
+   "/photos/pizzeria-due/s3.jpg"
+  ]
  },
  {
   "id": "sushi-san",
@@ -4113,7 +5572,17 @@
    "Wagyu fried rice"
   ],
   "lat": 41.89147,
-  "lng": -87.63049
+  "lng": -87.63049,
+  "why": {
+   "friends": "Hip-hop and hand rolls to share",
+   "date": "Fun, lively sushi date"
+  },
+  "sitePhotos": [
+   "/photos/sushi-san/1.jpg",
+   "/photos/sushi-san/2.jpg",
+   "/photos/sushi-san/3.jpg",
+   "/photos/sushi-san/4.jpg"
+  ]
  },
  {
   "id": "ramen-san",
@@ -4137,7 +5606,17 @@
    "Japanese whisky highball"
   ],
   "lat": 41.88986,
-  "lng": -87.63027
+  "lng": -87.63027,
+  "why": {
+   "friends": "Ramen and whisky together",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/ramen-san/1.jpg",
+   "/photos/ramen-san/s1.jpg",
+   "/photos/ramen-san/s2.jpg",
+   "/photos/ramen-san/s3.jpg"
+  ]
  },
  {
   "id": "gilt-bar",
@@ -4161,7 +5640,15 @@
    "Burger"
   ],
   "lat": 41.88928,
-  "lng": -87.63511
+  "lng": -87.63511,
+  "why": {
+   "date": "Candlelit and moody",
+   "late": "Bar runs late"
+  },
+  "sitePhotos": [
+   "/photos/gilt-bar/3.jpg",
+   "/photos/gilt-bar/4.jpg"
+  ]
  },
  {
   "id": "bub-city",
@@ -4185,7 +5672,17 @@
    "Whiskey flight"
   ],
   "lat": 41.88979,
-  "lng": -87.6307
+  "lng": -87.6307,
+  "why": {
+   "friends": "Honky-tonk BBQ and live music",
+   "late": "Bar runs late"
+  },
+  "sitePhotos": [
+   "/photos/bub-city/1.jpg",
+   "/photos/bub-city/s1.jpg",
+   "/photos/bub-city/s2.jpg",
+   "/photos/bub-city/s3.jpg"
+  ]
  },
  {
   "id": "ema",
@@ -4209,7 +5706,17 @@
    "Whipped feta"
   ],
   "lat": 41.891,
-  "lng": -87.63085
+  "lng": -87.63085,
+  "why": {
+   "friends": "Mezze spreads to share",
+   "date": "Bright, stylish room"
+  },
+  "sitePhotos": [
+   "/photos/ema/1.jpg",
+   "/photos/ema/2.jpg",
+   "/photos/ema/3.jpg",
+   "/photos/ema/4.jpg"
+  ]
  },
  {
   "id": "obelix",
@@ -4232,7 +5739,16 @@
    "Soufflé"
   ],
   "lat": 41.89494,
-  "lng": -87.63874
+  "lng": -87.63874,
+  "why": {
+   "date": "Playful modern French"
+  },
+  "sitePhotos": [
+   "/photos/obelix/s1.jpg",
+   "/photos/obelix/s2.jpg",
+   "/photos/obelix/s3.jpg",
+   "/photos/obelix/s4.jpg"
+  ]
  },
  {
   "id": "italian-village",
@@ -4256,7 +5772,17 @@
    "Spaghetti and meatballs"
   ],
   "lat": 41.88039,
-  "lng": -87.63015
+  "lng": -87.63015,
+  "why": {
+   "date": "Lantern-lit booths and old-world charm",
+   "family": "Classic Italian for all"
+  },
+  "sitePhotos": [
+   "/photos/italian-village/s1.jpg",
+   "/photos/italian-village/s2.jpg",
+   "/photos/italian-village/s3.jpg",
+   "/photos/italian-village/s4.jpg"
+  ]
  },
  {
   "id": "exchequer",
@@ -4280,7 +5806,16 @@
    "Burger"
   ],
   "lat": 41.87872,
-  "lng": -87.62659
+  "lng": -87.62659,
+  "why": {
+   "family": "Deep dish and pub classics"
+  },
+  "sitePhotos": [
+   "/photos/exchequer/1.jpg",
+   "/photos/exchequer/s1.jpg",
+   "/photos/exchequer/s2.jpg",
+   "/photos/exchequer/s3.jpg"
+  ]
  },
  {
   "id": "miller-s-pub",
@@ -4310,7 +5845,17 @@
    "credit": "Tony Hisgett from Birmingham, UK",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Miller%27s_Pub_Chicago_(15429920989).jpg"
-  }
+  },
+  "why": {
+   "late": "Open late in the Loop",
+   "friends": "Classic pub hang"
+  },
+  "sitePhotos": [
+   "/photos/miller-s-pub/1.jpg",
+   "/photos/miller-s-pub/2.jpg",
+   "/photos/miller-s-pub/3.jpg",
+   "/photos/miller-s-pub/4.jpg"
+  ]
  },
  {
   "id": "do-rite-donuts",
@@ -4334,7 +5879,15 @@
    "Fried chicken sandwich"
   ],
   "lat": 41.88461,
-  "lng": -87.62991
+  "lng": -87.62991,
+  "why": {
+   "quick": "Donut and coffee to go",
+   "solo": "Easy solo treat"
+  },
+  "sitePhotos": [
+   "/photos/do-rite-donuts/1.jpg",
+   "/photos/do-rite-donuts/2.jpg"
+  ]
  },
  {
   "id": "topo-gigio-ristorante",
@@ -4357,7 +5910,16 @@
    "Tiramisu"
   ],
   "lat": 41.90964,
-  "lng": -87.635
+  "lng": -87.635,
+  "why": {
+   "date": "Romantic Old Town patio"
+  },
+  "sitePhotos": [
+   "/photos/topo-gigio-ristorante/1.jpg",
+   "/photos/topo-gigio-ristorante/s1.jpg",
+   "/photos/topo-gigio-ristorante/s2.jpg",
+   "/photos/topo-gigio-ristorante/s3.jpg"
+  ]
  },
  {
   "id": "la-fournette",
@@ -4382,7 +5944,17 @@
    "Macarons"
   ],
   "lat": 41.91053,
-  "lng": -87.63437
+  "lng": -87.63437,
+  "why": {
+   "solo": "Croissant and café for one",
+   "quick": "Grab pastries fast"
+  },
+  "sitePhotos": [
+   "/photos/la-fournette/1.jpg",
+   "/photos/la-fournette/2.jpg",
+   "/photos/la-fournette/3.jpg",
+   "/photos/la-fournette/4.jpg"
+  ]
  },
  {
   "id": "aba",
@@ -4406,7 +5978,16 @@
    "Short rib kebab"
   ],
   "lat": 41.88702,
-  "lng": -87.64887
+  "lng": -87.64887,
+  "why": {
+   "date": "Rooftop Mediterranean with skyline views"
+  },
+  "sitePhotos": [
+   "/photos/aba/s1.jpg",
+   "/photos/aba/s2.jpg",
+   "/photos/aba/s3.jpg",
+   "/photos/aba/s4.jpg"
+  ]
  },
  {
   "id": "formento-s",
@@ -4430,7 +6011,16 @@
    "Tableside Caesar"
   ],
   "lat": 41.88414,
-  "lng": -87.65072
+  "lng": -87.65072,
+  "why": {
+   "date": "Supper-club Italian with great cocktails"
+  },
+  "sitePhotos": [
+   "/photos/formento-s/1.jpg",
+   "/photos/formento-s/2.jpg",
+   "/photos/formento-s/3.jpg",
+   "/photos/formento-s/4.jpg"
+  ]
  },
  {
   "id": "swift-sons",
@@ -4453,7 +6043,14 @@
    "Pie"
   ],
   "lat": 41.88728,
-  "lng": -87.65258
+  "lng": -87.65258,
+  "priceRange": "$100–150",
+  "sitePhotos": [
+   "/photos/swift-sons/1.jpg",
+   "/photos/swift-sons/2.jpg",
+   "/photos/swift-sons/3.jpg",
+   "/photos/swift-sons/4.jpg"
+  ]
  },
  {
   "id": "next",
@@ -4476,7 +6073,11 @@
    "Themed menu"
   ],
   "lat": 41.88659,
-  "lng": -87.65201
+  "lng": -87.65201,
+  "priceRange": "$200+",
+  "sitePhotos": [
+   "/photos/next/4.jpg"
+  ]
  },
  {
   "id": "bonci-pizzeria",
@@ -4506,7 +6107,15 @@
    "credit": "Chris Rycroft from Madison, Wisconsin, United States",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Chicago_in_2022_Pizza_at_Bonci_Pizzeria_(52060592561).jpg"
-  }
+  },
+  "why": {
+   "quick": "Pizza by weight, fast",
+   "solo": "Grab a slice"
+  },
+  "sitePhotos": [
+   "/photos/bonci-pizzeria/2.jpg",
+   "/photos/bonci-pizzeria/4.jpg"
+  ]
  },
  {
   "id": "la-josie",
@@ -4529,7 +6138,14 @@
    "Margarita"
   ],
   "lat": 41.88463,
-  "lng": -87.64729
+  "lng": -87.64729,
+  "why": {
+   "friends": "Tequila and tacos together"
+  },
+  "sitePhotos": [
+   "/photos/la-josie/1.jpg",
+   "/photos/la-josie/3.jpg"
+  ]
  },
  {
   "id": "la-scarola",
@@ -4553,7 +6169,16 @@
    "Eggplant parm"
   ],
   "lat": 41.89104,
-  "lng": -87.64684
+  "lng": -87.64684,
+  "why": {
+   "family": "Generous red-sauce plates",
+   "friends": "Packed, lively and fun"
+  },
+  "sitePhotos": [
+   "/photos/la-scarola/2.jpg",
+   "/photos/la-scarola/3.jpg",
+   "/photos/la-scarola/4.jpg"
+  ]
  },
  {
   "id": "athena-greek-restaurant",
@@ -4577,7 +6202,17 @@
    "Grilled octopus"
   ],
   "lat": 41.87872,
-  "lng": -87.64762
+  "lng": -87.64762,
+  "why": {
+   "friends": "Skyline patio and shared plates",
+   "family": "Big menu for all"
+  },
+  "sitePhotos": [
+   "/photos/athena-greek-restaurant/1.jpg",
+   "/photos/athena-greek-restaurant/2.jpg",
+   "/photos/athena-greek-restaurant/3.jpg",
+   "/photos/athena-greek-restaurant/4.jpg"
+  ]
  },
  {
   "id": "artopolis-bakery",
@@ -4602,7 +6237,17 @@
    "Greek coffee"
   ],
   "lat": 41.87762,
-  "lng": -87.64741
+  "lng": -87.64741,
+  "why": {
+   "quick": "Grab a spanakopita",
+   "solo": "Café for one"
+  },
+  "sitePhotos": [
+   "/photos/artopolis-bakery/s1.jpg",
+   "/photos/artopolis-bakery/s2.jpg",
+   "/photos/artopolis-bakery/s3.jpg",
+   "/photos/artopolis-bakery/s4.jpg"
+  ]
  },
  {
   "id": "chicago-firehouse",
@@ -4625,7 +6270,13 @@
    "Crab cakes"
   ],
   "lat": 41.86396,
-  "lng": -87.6237
+  "lng": -87.6237,
+  "sitePhotos": [
+   "/photos/chicago-firehouse/1.jpg",
+   "/photos/chicago-firehouse/2.jpg",
+   "/photos/chicago-firehouse/3.jpg",
+   "/photos/chicago-firehouse/4.jpg"
+  ]
  },
  {
   "id": "el-ideas",
@@ -4648,7 +6299,14 @@
    "BYOB pairings"
   ],
   "lat": 41.86248,
-  "lng": -87.6869
+  "lng": -87.6869,
+  "priceRange": "$250+",
+  "sitePhotos": [
+   "/photos/el-ideas/s1.jpg",
+   "/photos/el-ideas/s2.jpg",
+   "/photos/el-ideas/s3.jpg",
+   "/photos/el-ideas/s4.jpg"
+  ]
  },
  {
   "id": "r-j-grunts",
@@ -4671,7 +6329,13 @@
    "Milkshake"
   ],
   "lat": 41.92004,
-  "lng": -87.6366
+  "lng": -87.6366,
+  "sitePhotos": [
+   "/photos/r-j-grunts/s1.jpg",
+   "/photos/r-j-grunts/s2.jpg",
+   "/photos/r-j-grunts/s3.jpg",
+   "/photos/r-j-grunts/s4.jpg"
+  ]
  },
  {
   "id": "mon-ami-gabi",
@@ -4694,7 +6358,12 @@
    "Escargot"
   ],
   "lat": 41.92396,
-  "lng": -87.63681
+  "lng": -87.63681,
+  "sitePhotos": [
+   "/photos/mon-ami-gabi/1.jpg",
+   "/photos/mon-ami-gabi/3.jpg",
+   "/photos/mon-ami-gabi/4.jpg"
+  ]
  },
  {
   "id": "floriole-cafe-bakery",
@@ -4719,7 +6388,13 @@
    "Seasonal tartine"
   ],
   "lat": 41.922,
-  "lng": -87.65921
+  "lng": -87.65921,
+  "sitePhotos": [
+   "/photos/floriole-cafe-bakery/1.jpg",
+   "/photos/floriole-cafe-bakery/s1.jpg",
+   "/photos/floriole-cafe-bakery/s2.jpg",
+   "/photos/floriole-cafe-bakery/s3.jpg"
+  ]
  },
  {
   "id": "butcher-the-burger",
@@ -4742,7 +6417,12 @@
    "Shake"
   ],
   "lat": 41.91791,
-  "lng": -87.65424
+  "lng": -87.65424,
+  "sitePhotos": [
+   "/photos/butcher-the-burger/s1.jpg",
+   "/photos/butcher-the-burger/s2.jpg",
+   "/photos/butcher-the-burger/s4.jpg"
+  ]
  },
  {
   "id": "sapori-trattoria",
@@ -4765,7 +6445,12 @@
    "Tiramisu"
   ],
   "lat": 41.93166,
-  "lng": -87.64861
+  "lng": -87.64861,
+  "sitePhotos": [
+   "/photos/sapori-trattoria/1.jpg",
+   "/photos/sapori-trattoria/2.jpg",
+   "/photos/sapori-trattoria/3.jpg"
+  ]
  },
  {
   "id": "pat-s-pizza",
@@ -4788,7 +6473,13 @@
    "Salad"
   ],
   "lat": 41.93813,
-  "lng": -87.66701
+  "lng": -87.66701,
+  "sitePhotos": [
+   "/photos/pat-s-pizza/s1.jpg",
+   "/photos/pat-s-pizza/s2.jpg",
+   "/photos/pat-s-pizza/s3.jpg",
+   "/photos/pat-s-pizza/s4.jpg"
+  ]
  },
  {
   "id": "mia-francesca",
@@ -4811,7 +6502,12 @@
    "Bruschetta"
   ],
   "lat": 41.94218,
-  "lng": -87.6522
+  "lng": -87.6522,
+  "sitePhotos": [
+   "/photos/mia-francesca/s1.jpg",
+   "/photos/mia-francesca/s2.jpg",
+   "/photos/mia-francesca/s3.jpg"
+  ]
  },
  {
   "id": "coda-di-volpe",
@@ -4834,7 +6530,13 @@
    "Meatballs"
   ],
   "lat": 41.94264,
-  "lng": -87.66359
+  "lng": -87.66359,
+  "sitePhotos": [
+   "/photos/coda-di-volpe/1.jpg",
+   "/photos/coda-di-volpe/2.jpg",
+   "/photos/coda-di-volpe/3.jpg",
+   "/photos/coda-di-volpe/4.jpg"
+  ]
  },
  {
   "id": "tango-sur",
@@ -4858,7 +6560,12 @@
    "Chimichurri"
   ],
   "lat": 41.95076,
-  "lng": -87.66392
+  "lng": -87.66392,
+  "sitePhotos": [
+   "/photos/tango-sur/2.jpg",
+   "/photos/tango-sur/3.jpg",
+   "/photos/tango-sur/4.jpg"
+  ]
  },
  {
   "id": "andy-s-thai-kitchen",
@@ -4905,7 +6612,13 @@
    "Polish"
   ],
   "lat": 41.93738,
-  "lng": -87.64889
+  "lng": -87.64889,
+  "sitePhotos": [
+   "/photos/clark-street-dog/1.jpg",
+   "/photos/clark-street-dog/s1.jpg",
+   "/photos/clark-street-dog/s2.jpg",
+   "/photos/clark-street-dog/s3.jpg"
+  ]
  },
  {
   "id": "murphy-s-bleachers",
@@ -4934,7 +6647,13 @@
    "credit": "https://www.flickr.com/photos/bryce_edwards/",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Murphy%27s_Bleachers_in_July_2008.jpg"
-  }
+  },
+  "sitePhotos": [
+   "/photos/murphy-s-bleachers/s1.jpg",
+   "/photos/murphy-s-bleachers/s2.jpg",
+   "/photos/murphy-s-bleachers/s3.jpg",
+   "/photos/murphy-s-bleachers/s4.jpg"
+  ]
  },
  {
   "id": "scooter-s-frozen-custard",
@@ -4958,7 +6677,13 @@
    "Turtle sundae"
   ],
   "lat": 41.93979,
-  "lng": -87.67094
+  "lng": -87.67094,
+  "sitePhotos": [
+   "/photos/scooter-s-frozen-custard/s1.jpg",
+   "/photos/scooter-s-frozen-custard/s2.jpg",
+   "/photos/scooter-s-frozen-custard/s3.jpg",
+   "/photos/scooter-s-frozen-custard/s4.jpg"
+  ]
  },
  {
   "id": "diner-grill",
@@ -4982,7 +6707,10 @@
    "Hash browns"
   ],
   "lat": 41.9541,
-  "lng": -87.67048
+  "lng": -87.67048,
+  "sitePhotos": [
+   "/photos/diner-grill/1.jpg"
+  ]
  },
  {
   "id": "bongo-room",
@@ -5005,7 +6733,13 @@
    "Breakfast burrito"
   ],
   "lat": 41.90845,
-  "lng": -87.67492
+  "lng": -87.67492,
+  "sitePhotos": [
+   "/photos/bongo-room/1.jpg",
+   "/photos/bongo-room/2.jpg",
+   "/photos/bongo-room/3.jpg",
+   "/photos/bongo-room/4.jpg"
+  ]
  },
  {
   "id": "antique-taco",
@@ -5029,7 +6763,13 @@
    "Horchata"
   ],
   "lat": 41.90641,
-  "lng": -87.67166
+  "lng": -87.67166,
+  "sitePhotos": [
+   "/photos/antique-taco/1.jpg",
+   "/photos/antique-taco/2.jpg",
+   "/photos/antique-taco/3.jpg",
+   "/photos/antique-taco/4.jpg"
+  ]
  },
  {
   "id": "cumin",
@@ -5052,7 +6792,13 @@
    "Garlic naan"
   ],
   "lat": 41.90749,
-  "lng": -87.67339
+  "lng": -87.67339,
+  "sitePhotos": [
+   "/photos/cumin/1.jpg",
+   "/photos/cumin/s1.jpg",
+   "/photos/cumin/s2.jpg",
+   "/photos/cumin/s3.jpg"
+  ]
  },
  {
   "id": "nando-milano-trattoria",
@@ -5075,7 +6821,11 @@
    "Tagliatelle"
   ],
   "lat": 41.90333,
-  "lng": -87.68043
+  "lng": -87.68043,
+  "sitePhotos": [
+   "/photos/nando-milano-trattoria/1.jpg",
+   "/photos/nando-milano-trattoria/2.jpg"
+  ]
  },
  {
   "id": "mirai-sushi",
@@ -5122,7 +6872,13 @@
    "Seasonal vegetables"
   ],
   "lat": 41.91072,
-  "lng": -87.67425
+  "lng": -87.67425,
+  "sitePhotos": [
+   "/photos/etta/s1.jpg",
+   "/photos/etta/s2.jpg",
+   "/photos/etta/s3.jpg",
+   "/photos/etta/s4.jpg"
+  ]
  },
  {
   "id": "chef-s-special-cocktail-bar",
@@ -5146,7 +6902,11 @@
    "Fried rice"
   ],
   "lat": 41.92176,
-  "lng": -87.68733
+  "lng": -87.68733,
+  "sitePhotos": [
+   "/photos/chef-s-special-cocktail-bar/3.jpg",
+   "/photos/chef-s-special-cocktail-bar/4.jpg"
+  ]
  },
  {
   "id": "revolution-brewing-brewpub",
@@ -5169,7 +6929,13 @@
    "Anti-Hero IPA"
   ],
   "lat": 41.92367,
-  "lng": -87.69805
+  "lng": -87.69805,
+  "sitePhotos": [
+   "/photos/revolution-brewing-brewpub/s1.jpg",
+   "/photos/revolution-brewing-brewpub/s2.jpg",
+   "/photos/revolution-brewing-brewpub/s3.jpg",
+   "/photos/revolution-brewing-brewpub/s4.jpg"
+  ]
  },
  {
   "id": "paulie-gee-s-logan-square",
@@ -5192,7 +6958,11 @@
    "Vegan options"
   ],
   "lat": 41.92591,
-  "lng": -87.70175
+  "lng": -87.70175,
+  "sitePhotos": [
+   "/photos/paulie-gee-s-logan-square/3.jpg",
+   "/photos/paulie-gee-s-logan-square/4.jpg"
+  ]
  },
  {
   "id": "jibaritos-y-m-s",
@@ -5215,7 +6985,13 @@
    "Arroz con gandules"
   ],
   "lat": 41.92483,
-  "lng": -87.71227
+  "lng": -87.71227,
+  "sitePhotos": [
+   "/photos/jibaritos-y-m-s/s1.jpg",
+   "/photos/jibaritos-y-m-s/s2.jpg",
+   "/photos/jibaritos-y-m-s/s3.jpg",
+   "/photos/jibaritos-y-m-s/s4.jpg"
+  ]
  },
  {
   "id": "la-bomba",
@@ -5238,7 +7014,13 @@
    "Tostones"
   ],
   "lat": 41.91717,
-  "lng": -87.70807
+  "lng": -87.70807,
+  "sitePhotos": [
+   "/photos/la-bomba/s1.jpg",
+   "/photos/la-bomba/s2.jpg",
+   "/photos/la-bomba/s3.jpg",
+   "/photos/la-bomba/s4.jpg"
+  ]
  },
  {
   "id": "caf-central",
@@ -5261,7 +7043,13 @@
    "Tostones"
   ],
   "lat": 41.90773,
-  "lng": -87.69666
+  "lng": -87.69666,
+  "sitePhotos": [
+   "/photos/caf-central/s1.jpg",
+   "/photos/caf-central/s2.jpg",
+   "/photos/caf-central/s3.jpg",
+   "/photos/caf-central/s4.jpg"
+  ]
  },
  {
   "id": "chief-o-neill-s",
@@ -5284,7 +7072,12 @@
    "Guinness"
   ],
   "lat": 41.94452,
-  "lng": -87.70552
+  "lng": -87.70552,
+  "sitePhotos": [
+   "/photos/chief-o-neill-s/s1.jpg",
+   "/photos/chief-o-neill-s/s2.jpg",
+   "/photos/chief-o-neill-s/s3.jpg"
+  ]
  },
  {
   "id": "laschet-s-inn",
@@ -5307,7 +7100,11 @@
    "German beer"
   ],
   "lat": 41.95389,
-  "lng": -87.68199
+  "lng": -87.68199,
+  "sitePhotos": [
+   "/photos/laschet-s-inn/1.jpg",
+   "/photos/laschet-s-inn/s1.jpg"
+  ]
  },
  {
   "id": "resi-s-bierstube",
@@ -5330,7 +7127,13 @@
    "Hefeweizen"
   ],
   "lat": 41.95432,
-  "lng": -87.68019
+  "lng": -87.68019,
+  "sitePhotos": [
+   "/photos/resi-s-bierstube/s1.jpg",
+   "/photos/resi-s-bierstube/s2.jpg",
+   "/photos/resi-s-bierstube/s3.jpg",
+   "/photos/resi-s-bierstube/s4.jpg"
+  ]
  },
  {
   "id": "cafe-28",
@@ -5355,7 +7158,13 @@
    "Plantains"
   ],
   "lat": 41.95458,
-  "lng": -87.6744
+  "lng": -87.6744,
+  "sitePhotos": [
+   "/photos/cafe-28/s1.jpg",
+   "/photos/cafe-28/s2.jpg",
+   "/photos/cafe-28/s3.jpg",
+   "/photos/cafe-28/s4.jpg"
+  ]
  },
  {
   "id": "sticky-rice",
@@ -5401,7 +7210,12 @@
    "Horchata"
   ],
   "lat": 41.96127,
-  "lng": -87.68437
+  "lng": -87.68437,
+  "sitePhotos": [
+   "/photos/taqueria-el-asadero/2.jpg",
+   "/photos/taqueria-el-asadero/3.jpg",
+   "/photos/taqueria-el-asadero/4.jpg"
+  ]
  },
  {
   "id": "isla-pilipina",
@@ -5447,7 +7261,13 @@
    "Lentil soup"
   ],
   "lat": 41.97066,
-  "lng": -87.70819
+  "lng": -87.70819,
+  "sitePhotos": [
+   "/photos/dawali-mediterranean-kitchen/s1.jpg",
+   "/photos/dawali-mediterranean-kitchen/s2.jpg",
+   "/photos/dawali-mediterranean-kitchen/s3.jpg",
+   "/photos/dawali-mediterranean-kitchen/s4.jpg"
+  ]
  },
  {
   "id": "great-sea-restaurant",
@@ -5471,7 +7291,11 @@
    "Fried rice"
   ],
   "lat": 41.96818,
-  "lng": -87.71064
+  "lng": -87.71064,
+  "sitePhotos": [
+   "/photos/great-sea-restaurant/1.jpg",
+   "/photos/great-sea-restaurant/3.jpg"
+  ]
  },
  {
   "id": "marie-s-pizza-liquors",
@@ -5494,7 +7318,13 @@
    "Salad"
   ],
   "lat": 41.96802,
-  "lng": -87.73144
+  "lng": -87.73144,
+  "sitePhotos": [
+   "/photos/marie-s-pizza-liquors/s1.jpg",
+   "/photos/marie-s-pizza-liquors/s2.jpg",
+   "/photos/marie-s-pizza-liquors/s3.jpg",
+   "/photos/marie-s-pizza-liquors/s4.jpg"
+  ]
  },
  {
   "id": "hagen-s-fish-market",
@@ -5517,7 +7347,12 @@
    "Fish and chips"
   ],
   "lat": 41.96019,
-  "lng": -87.76864
+  "lng": -87.76864,
+  "sitePhotos": [
+   "/photos/hagen-s-fish-market/1.jpg",
+   "/photos/hagen-s-fish-market/2.jpg",
+   "/photos/hagen-s-fish-market/4.jpg"
+  ]
  },
  {
   "id": "delightful-pastries",
@@ -5541,7 +7376,13 @@
    "Poppy seed roll"
   ],
   "lat": 41.96735,
-  "lng": -87.77595
+  "lng": -87.77595,
+  "sitePhotos": [
+   "/photos/delightful-pastries/1.jpg",
+   "/photos/delightful-pastries/2.jpg",
+   "/photos/delightful-pastries/3.jpg",
+   "/photos/delightful-pastries/4.jpg"
+  ]
  },
  {
   "id": "gogi-korean-bbq",
@@ -5565,7 +7406,12 @@
    "Banchan"
   ],
   "lat": 41.99513,
-  "lng": -87.7
+  "lng": -87.7,
+  "sitePhotos": [
+   "/photos/gogi-korean-bbq/1.jpg",
+   "/photos/gogi-korean-bbq/3.jpg",
+   "/photos/gogi-korean-bbq/4.jpg"
+  ]
  },
  {
   "id": "mysore-woodlands",
@@ -5589,7 +7435,13 @@
    "Idli"
   ],
   "lat": 41.99787,
-  "lng": -87.69435
+  "lng": -87.69435,
+  "sitePhotos": [
+   "/photos/mysore-woodlands/s1.jpg",
+   "/photos/mysore-woodlands/s2.jpg",
+   "/photos/mysore-woodlands/s3.jpg",
+   "/photos/mysore-woodlands/s4.jpg"
+  ]
  },
  {
   "id": "udupi-palace",
@@ -5613,7 +7465,13 @@
    "Sambar"
   ],
   "lat": 41.9974,
-  "lng": -87.694
+  "lng": -87.694,
+  "sitePhotos": [
+   "/photos/udupi-palace/s1.jpg",
+   "/photos/udupi-palace/s2.jpg",
+   "/photos/udupi-palace/s3.jpg",
+   "/photos/udupi-palace/s4.jpg"
+  ]
  },
  {
   "id": "tahoora-sweets-bakery",
@@ -5637,7 +7495,13 @@
    "Chai"
   ],
   "lat": 41.99743,
-  "lng": -87.68927
+  "lng": -87.68927,
+  "sitePhotos": [
+   "/photos/tahoora-sweets-bakery/s1.jpg",
+   "/photos/tahoora-sweets-bakery/s2.jpg",
+   "/photos/tahoora-sweets-bakery/s3.jpg",
+   "/photos/tahoora-sweets-bakery/s4.jpg"
+  ]
  },
  {
   "id": "nha-hang-viet-nam",
@@ -5683,7 +7547,13 @@
    "Lentil soup"
   ],
   "lat": 41.97773,
-  "lng": -87.66808
+  "lng": -87.66808,
+  "sitePhotos": [
+   "/photos/andies/s1.jpg",
+   "/photos/andies/s2.jpg",
+   "/photos/andies/s3.jpg",
+   "/photos/andies/s4.jpg"
+  ]
  },
  {
   "id": "reza-s",
@@ -5706,7 +7576,13 @@
    "Kashk-e bademjan"
   ],
   "lat": 41.97783,
-  "lng": -87.66822
+  "lng": -87.66822,
+  "sitePhotos": [
+   "/photos/reza-s/s1.jpg",
+   "/photos/reza-s/s2.jpg",
+   "/photos/reza-s/s3.jpg",
+   "/photos/reza-s/s4.jpg"
+  ]
  },
  {
   "id": "fiya",
@@ -5729,7 +7605,13 @@
    "Wood-fired vegetables"
   ],
   "lat": 41.97814,
-  "lng": -87.66819
+  "lng": -87.66819,
+  "sitePhotos": [
+   "/photos/fiya/s1.jpg",
+   "/photos/fiya/s2.jpg",
+   "/photos/fiya/s3.jpg",
+   "/photos/fiya/s4.jpg"
+  ]
  },
  {
   "id": "jin-ju",
@@ -5752,7 +7634,13 @@
    "Bulgogi"
   ],
   "lat": 41.97642,
-  "lng": -87.66807
+  "lng": -87.66807,
+  "sitePhotos": [
+   "/photos/jin-ju/s1.jpg",
+   "/photos/jin-ju/s2.jpg",
+   "/photos/jin-ju/s3.jpg",
+   "/photos/jin-ju/s4.jpg"
+  ]
  },
  {
   "id": "calo-ristorante",
@@ -5775,7 +7663,12 @@
    "Chicken parmesan"
   ],
   "lat": 41.97934,
-  "lng": -87.66795
+  "lng": -87.66795,
+  "sitePhotos": [
+   "/photos/calo-ristorante/1.jpg",
+   "/photos/calo-ristorante/2.jpg",
+   "/photos/calo-ristorante/4.jpg"
+  ]
  },
  {
   "id": "svea-restaurant",
@@ -5845,7 +7738,12 @@
    "Brunch plates"
   ],
   "lat": 41.98337,
-  "lng": -87.66905
+  "lng": -87.66905,
+  "sitePhotos": [
+   "/photos/little-bad-wolf/2.jpg",
+   "/photos/little-bad-wolf/3.jpg",
+   "/photos/little-bad-wolf/4.jpg"
+  ]
  },
  {
   "id": "m-henry",
@@ -5868,7 +7766,13 @@
    "Seasonal frittata"
   ],
   "lat": 41.98567,
-  "lng": -87.66898
+  "lng": -87.66898,
+  "sitePhotos": [
+   "/photos/m-henry/1.jpg",
+   "/photos/m-henry/2.jpg",
+   "/photos/m-henry/3.jpg",
+   "/photos/m-henry/4.jpg"
+  ]
  },
  {
   "id": "chiu-quon-bakery",
@@ -5892,7 +7796,13 @@
    "Sesame balls"
   ],
   "lat": 41.85138,
-  "lng": -87.63165
+  "lng": -87.63165,
+  "sitePhotos": [
+   "/photos/chiu-quon-bakery/1.jpg",
+   "/photos/chiu-quon-bakery/s1.jpg",
+   "/photos/chiu-quon-bakery/s2.jpg",
+   "/photos/chiu-quon-bakery/s3.jpg"
+  ]
  },
  {
   "id": "dolo-restaurant",
@@ -5916,7 +7826,13 @@
    "Soup dumplings"
   ],
   "lat": 41.85261,
-  "lng": -87.63174
+  "lng": -87.63174,
+  "sitePhotos": [
+   "/photos/dolo-restaurant/1.jpg",
+   "/photos/dolo-restaurant/2.jpg",
+   "/photos/dolo-restaurant/3.jpg",
+   "/photos/dolo-restaurant/4.jpg"
+  ]
  },
  {
   "id": "strings-ramen",
@@ -5940,7 +7856,13 @@
    "Gyoza"
   ],
   "lat": 41.85341,
-  "lng": -87.63321
+  "lng": -87.63321,
+  "sitePhotos": [
+   "/photos/strings-ramen/s1.jpg",
+   "/photos/strings-ramen/s2.jpg",
+   "/photos/strings-ramen/s3.jpg",
+   "/photos/strings-ramen/s4.jpg"
+  ]
  },
  {
   "id": "phil-s-pizza",
@@ -5963,7 +7885,13 @@
    "Garlic bread"
   ],
   "lat": 41.83091,
-  "lng": -87.65365
+  "lng": -87.65365,
+  "sitePhotos": [
+   "/photos/phil-s-pizza/s1.jpg",
+   "/photos/phil-s-pizza/s2.jpg",
+   "/photos/phil-s-pizza/s3.jpg",
+   "/photos/phil-s-pizza/s4.jpg"
+  ]
  },
  {
   "id": "home-run-inn",
@@ -5986,7 +7914,11 @@
    "Salad"
   ],
   "lat": 41.837,
-  "lng": -87.73111
+  "lng": -87.73111,
+  "sitePhotos": [
+   "/photos/home-run-inn/1.jpg",
+   "/photos/home-run-inn/2.jpg"
+  ]
  },
  {
   "id": "cafe-jumping-bean",
@@ -6015,7 +7947,13 @@
    "credit": "David Hilowitz from San Antonio, USA",
    "license": "CC BY 2.0",
    "source": "https://commons.wikimedia.org/wiki/File:%22Jumping_Bean_Cafe%22_in_Pilsen_(4560585854).jpg"
-  }
+  },
+  "sitePhotos": [
+   "/photos/cafe-jumping-bean/s1.jpg",
+   "/photos/cafe-jumping-bean/s2.jpg",
+   "/photos/cafe-jumping-bean/s3.jpg",
+   "/photos/cafe-jumping-bean/s4.jpg"
+  ]
  },
  {
   "id": "shawn-michelle-s-ice-cream",
@@ -6038,7 +7976,12 @@
    "Sundae"
   ],
   "lat": 41.80941,
-  "lng": -87.62419
+  "lng": -87.62419,
+  "sitePhotos": [
+   "/photos/shawn-michelle-s-ice-cream/s1.jpg",
+   "/photos/shawn-michelle-s-ice-cream/s2.jpg",
+   "/photos/shawn-michelle-s-ice-cream/s4.jpg"
+  ]
  },
  {
   "id": "robust-coffee-lounge",
@@ -6061,7 +8004,13 @@
    "Pastries"
   ],
   "lat": 41.78036,
-  "lng": -87.59638
+  "lng": -87.59638,
+  "sitePhotos": [
+   "/photos/robust-coffee-lounge/s1.jpg",
+   "/photos/robust-coffee-lounge/s2.jpg",
+   "/photos/robust-coffee-lounge/s3.jpg",
+   "/photos/robust-coffee-lounge/s4.jpg"
+  ]
  },
  {
   "id": "plein-air-cafe",
@@ -6084,7 +8033,11 @@
    "Pastries"
   ],
   "lat": 41.79013,
-  "lng": -87.59608
+  "lng": -87.59608,
+  "sitePhotos": [
+   "/photos/plein-air-cafe/2.jpg",
+   "/photos/plein-air-cafe/3.jpg"
+  ]
  },
  {
   "id": "nella-pizza-e-pasta",
@@ -6108,7 +8061,13 @@
    "Calzone"
   ],
   "lat": 41.79488,
-  "lng": -87.59876
+  "lng": -87.59876,
+  "sitePhotos": [
+   "/photos/nella-pizza-e-pasta/1.jpg",
+   "/photos/nella-pizza-e-pasta/2.jpg",
+   "/photos/nella-pizza-e-pasta/3.jpg",
+   "/photos/nella-pizza-e-pasta/4.jpg"
+  ]
  },
  {
   "id": "uncle-remus-saucy-fried-chicken",
@@ -6131,7 +8090,13 @@
    "Coleslaw"
   ],
   "lat": 41.87996,
-  "lng": -87.7654
+  "lng": -87.7654,
+  "sitePhotos": [
+   "/photos/uncle-remus-saucy-fried-chicken/s1.jpg",
+   "/photos/uncle-remus-saucy-fried-chicken/s2.jpg",
+   "/photos/uncle-remus-saucy-fried-chicken/s3.jpg",
+   "/photos/uncle-remus-saucy-fried-chicken/s4.jpg"
+  ]
  },
  {
   "id": "macarthur-s-restaurant",
@@ -6177,7 +8142,13 @@
    "Shake"
   ],
   "lat": 41.72131,
-  "lng": -87.6753
+  "lng": -87.6753,
+  "sitePhotos": [
+   "/photos/top-notch-beefburgers/1.jpg",
+   "/photos/top-notch-beefburgers/2.jpg",
+   "/photos/top-notch-beefburgers/3.jpg",
+   "/photos/top-notch-beefburgers/4.jpg"
+  ]
  },
  {
   "id": "smyth",
@@ -6200,7 +8171,14 @@
    "Wine pairing"
   ],
   "lat": 41.88497,
-  "lng": -87.66041
+  "lng": -87.66041,
+  "priceRange": "$300+",
+  "sitePhotos": [
+   "/photos/smyth/1.jpg",
+   "/photos/smyth/2.jpg",
+   "/photos/smyth/3.jpg",
+   "/photos/smyth/4.jpg"
+  ]
  },
  {
   "id": "oriole",
@@ -6223,7 +8201,12 @@
    "Wine pairing"
   ],
   "lat": 41.88612,
-  "lng": -87.64514
+  "lng": -87.64514,
+  "priceRange": "$300+",
+  "sitePhotos": [
+   "/photos/oriole/1.jpg",
+   "/photos/oriole/2.jpg"
+  ]
  },
  {
   "id": "ever",
@@ -6246,7 +8229,14 @@
    "Wine pairing"
   ],
   "lat": 41.88685,
-  "lng": -87.66049
+  "lng": -87.66049,
+  "priceRange": "$300+",
+  "sitePhotos": [
+   "/photos/ever/1.jpg",
+   "/photos/ever/s1.jpg",
+   "/photos/ever/s2.jpg",
+   "/photos/ever/s3.jpg"
+  ]
  },
  {
   "id": "esm",
@@ -6270,7 +8260,16 @@
    "Cocktail pairing"
   ],
   "lat": 41.92205,
-  "lng": -87.63845
+  "lng": -87.63845,
+  "why": {
+   "date": "Artistic tasting menu for a big night"
+  },
+  "priceRange": "$250+",
+  "sitePhotos": [
+   "/photos/esm/1.jpg",
+   "/photos/esm/3.jpg",
+   "/photos/esm/4.jpg"
+  ]
  },
  {
   "id": "elske",
@@ -6294,7 +8293,17 @@
    "Aquavit"
   ],
   "lat": 41.88446,
-  "lng": -87.66094
+  "lng": -87.66094,
+  "why": {
+   "date": "Fireside patio and refined plates"
+  },
+  "priceRange": "$150+",
+  "sitePhotos": [
+   "/photos/elske/s1.jpg",
+   "/photos/elske/s2.jpg",
+   "/photos/elske/s3.jpg",
+   "/photos/elske/s4.jpg"
+  ]
  },
  {
   "id": "schwa",
@@ -6317,7 +8326,14 @@
    "BYOB pairings"
   ],
   "lat": 41.90894,
-  "lng": -87.66795
+  "lng": -87.66795,
+  "priceRange": "$200+",
+  "sitePhotos": [
+   "/photos/schwa/s1.jpg",
+   "/photos/schwa/s2.jpg",
+   "/photos/schwa/s3.jpg",
+   "/photos/schwa/s4.jpg"
+  ]
  },
  {
   "id": "indienne",
@@ -6341,7 +8357,17 @@
    "Saffron dessert"
   ],
   "lat": 41.89456,
-  "lng": -87.6351
+  "lng": -87.6351,
+  "why": {
+   "date": "Elegant Indian tasting menu"
+  },
+  "priceRange": "$150+",
+  "sitePhotos": [
+   "/photos/indienne/s1.jpg",
+   "/photos/indienne/s2.jpg",
+   "/photos/indienne/s3.jpg",
+   "/photos/indienne/s4.jpg"
+  ]
  },
  {
   "id": "topolobampo",
@@ -6364,7 +8390,12 @@
    "Ceviche"
   ],
   "lat": 41.89054,
-  "lng": -87.63092
+  "lng": -87.63092,
+  "priceRange": "$150+",
+  "sitePhotos": [
+   "/photos/topolobampo/1.jpg",
+   "/photos/topolobampo/3.jpg"
+  ]
  },
  {
   "id": "xoco",
@@ -6388,7 +8419,17 @@
    "Mexican hot chocolate"
   ],
   "lat": 41.8907,
-  "lng": -87.63076
+  "lng": -87.63076,
+  "why": {
+   "quick": "Tortas fast",
+   "solo": "Counter seat and churros"
+  },
+  "sitePhotos": [
+   "/photos/xoco/1.jpg",
+   "/photos/xoco/2.jpg",
+   "/photos/xoco/3.jpg",
+   "/photos/xoco/4.jpg"
+  ]
  },
  {
   "id": "tzuco",
@@ -6412,7 +8453,15 @@
    "Chocolate dessert"
   ],
   "lat": 41.89551,
-  "lng": -87.6285
+  "lng": -87.6285,
+  "why": {
+   "date": "Glamorous room and modern Mexican"
+  },
+  "sitePhotos": [
+   "/photos/tzuco/1.jpg",
+   "/photos/tzuco/2.jpg",
+   "/photos/tzuco/4.jpg"
+  ]
  },
  {
   "id": "mako",
@@ -6435,7 +8484,14 @@
    "Seasonal fish"
   ],
   "lat": 41.8855,
-  "lng": -87.64688
+  "lng": -87.64688,
+  "priceRange": "$200+",
+  "sitePhotos": [
+   "/photos/mako/1.jpg",
+   "/photos/mako/2.jpg",
+   "/photos/mako/3.jpg",
+   "/photos/mako/4.jpg"
+  ]
  },
  {
   "id": "ky-ten",
@@ -6458,7 +8514,14 @@
    "Hand roll"
   ],
   "lat": 41.91742,
-  "lng": -87.6903
+  "lng": -87.6903,
+  "priceRange": "$400+",
+  "sitePhotos": [
+   "/photos/ky-ten/s1.jpg",
+   "/photos/ky-ten/s2.jpg",
+   "/photos/ky-ten/s3.jpg",
+   "/photos/ky-ten/s4.jpg"
+  ]
  },
  {
   "id": "omakase-yume",
@@ -6482,7 +8545,16 @@
    "Uni"
   ],
   "lat": 41.8829,
-  "lng": -87.64447
+  "lng": -87.64447,
+  "why": {
+   "date": "Eight-seat omakase, very intimate"
+  },
+  "priceRange": "$175+",
+  "sitePhotos": [
+   "/photos/omakase-yume/1.jpg",
+   "/photos/omakase-yume/2.jpg",
+   "/photos/omakase-yume/3.jpg"
+  ]
  },
  {
   "id": "gaijin",
@@ -6505,7 +8577,10 @@
    "Yakisoba"
   ],
   "lat": 41.88053,
-  "lng": -87.6516
+  "lng": -87.6516,
+  "why": {
+   "friends": "Watch okonomiyaki cooked together"
+  }
  },
  {
   "id": "kamehachi",
@@ -6529,7 +8604,17 @@
    "Bento"
   ],
   "lat": 41.91006,
-  "lng": -87.63423
+  "lng": -87.63423,
+  "why": {
+   "friends": "Casual sushi to share",
+   "family": "Long-standing, welcoming"
+  },
+  "sitePhotos": [
+   "/photos/kamehachi/s1.jpg",
+   "/photos/kamehachi/s2.jpg",
+   "/photos/kamehachi/s3.jpg",
+   "/photos/kamehachi/s4.jpg"
+  ]
  },
  {
   "id": "wasabi",
@@ -6552,7 +8637,16 @@
    "Pork buns"
   ],
   "lat": 41.92761,
-  "lng": -87.70456
+  "lng": -87.70456,
+  "why": {
+   "friends": "Ramen and rolls, casual"
+  },
+  "sitePhotos": [
+   "/photos/wasabi/s1.jpg",
+   "/photos/wasabi/s2.jpg",
+   "/photos/wasabi/s3.jpg",
+   "/photos/wasabi/s4.jpg"
+  ]
  },
  {
   "id": "jeong",
@@ -6576,7 +8670,17 @@
    "Galbi"
   ],
   "lat": 41.89632,
-  "lng": -87.66481
+  "lng": -87.66481,
+  "why": {
+   "date": "Refined Korean tasting"
+  },
+  "priceRange": "$150+",
+  "sitePhotos": [
+   "/photos/jeong/1.jpg",
+   "/photos/jeong/s1.jpg",
+   "/photos/jeong/s2.jpg",
+   "/photos/jeong/s3.jpg"
+  ]
  },
  {
   "id": "mott-st",
@@ -6600,7 +8704,16 @@
    "Chicken wings"
   ],
   "lat": 41.90713,
-  "lng": -87.66729
+  "lng": -87.66729,
+  "why": {
+   "friends": "Playful plates to pass around"
+  },
+  "sitePhotos": [
+   "/photos/mott-st/s1.jpg",
+   "/photos/mott-st/s2.jpg",
+   "/photos/mott-st/s3.jpg",
+   "/photos/mott-st/s4.jpg"
+  ]
  },
  {
   "id": "han-202",
@@ -6623,7 +8736,16 @@
    "Seafood course"
   ],
   "lat": 41.8379,
-  "lng": -87.64171
+  "lng": -87.64171,
+  "why": {
+   "date": "Prix fixe at a bargain, quiet room"
+  },
+  "priceRange": "$50–70",
+  "sitePhotos": [
+   "/photos/han-202/s1.jpg",
+   "/photos/han-202/s2.jpg",
+   "/photos/han-202/s3.jpg"
+  ]
  },
  {
   "id": "joy-yee-noodle",
@@ -6647,7 +8769,16 @@
    "Orange chicken"
   ],
   "lat": 41.85408,
-  "lng": -87.63392
+  "lng": -87.63392,
+  "why": {
+   "family": "Giant menu for all",
+   "quick": "Fast with bubble tea"
+  },
+  "sitePhotos": [
+   "/photos/joy-yee-noodle/s1.jpg",
+   "/photos/joy-yee-noodle/s2.jpg",
+   "/photos/joy-yee-noodle/s3.jpg"
+  ]
  },
  {
   "id": "pho-xe-tang",
@@ -6670,7 +8801,15 @@
    "Spring rolls"
   ],
   "lat": 41.97313,
-  "lng": -87.65955
+  "lng": -87.65955,
+  "why": {
+   "quick": "Fast, great pho"
+  },
+  "sitePhotos": [
+   "/photos/pho-xe-tang/s1.jpg",
+   "/photos/pho-xe-tang/s2.jpg",
+   "/photos/pho-xe-tang/s4.jpg"
+  ]
  },
  {
   "id": "rooh",
@@ -6694,7 +8833,17 @@
    "Naan"
   ],
   "lat": 41.88484,
-  "lng": -87.64714
+  "lng": -87.64714,
+  "why": {
+   "date": "Stylish, modern Indian",
+   "friends": "Shareable small plates"
+  },
+  "sitePhotos": [
+   "/photos/rooh/1.jpg",
+   "/photos/rooh/2.jpg",
+   "/photos/rooh/3.jpg",
+   "/photos/rooh/4.jpg"
+  ]
  },
  {
   "id": "jaipur",
@@ -6718,7 +8867,16 @@
    "Garlic naan"
   ],
   "lat": 41.88408,
-  "lng": -87.64929
+  "lng": -87.64929,
+  "why": {
+   "friends": "Curries to share",
+   "family": "Easy Indian for all"
+  },
+  "sitePhotos": [
+   "/photos/jaipur/s1.jpg",
+   "/photos/jaipur/s2.jpg",
+   "/photos/jaipur/s3.jpg"
+  ]
  },
  {
   "id": "sifr",
@@ -6742,7 +8900,17 @@
    "Wood-fired bread"
   ],
   "lat": 41.89413,
-  "lng": -87.63737
+  "lng": -87.63737,
+  "why": {
+   "date": "Live-fire and moody lighting",
+   "friends": "Share mezze and grilled meats"
+  },
+  "sitePhotos": [
+   "/photos/sifr/s1.jpg",
+   "/photos/sifr/s2.jpg",
+   "/photos/sifr/s3.jpg",
+   "/photos/sifr/s4.jpg"
+  ]
  },
  {
   "id": "old-jerusalem",
@@ -6765,7 +8933,16 @@
    "Hummus"
   ],
   "lat": 41.90805,
-  "lng": -87.6343
+  "lng": -87.6343,
+  "why": {
+   "quick": "Falafel fast"
+  },
+  "sitePhotos": [
+   "/photos/old-jerusalem/1.jpg",
+   "/photos/old-jerusalem/2.jpg",
+   "/photos/old-jerusalem/3.jpg",
+   "/photos/old-jerusalem/4.jpg"
+  ]
  },
  {
   "id": "avli-taverna",
@@ -6789,7 +8966,17 @@
    "Spanakopita"
   ],
   "lat": 41.92866,
-  "lng": -87.66239
+  "lng": -87.66239,
+  "why": {
+   "date": "Warm modern Greek",
+   "friends": "Share dips and grilled plates"
+  },
+  "sitePhotos": [
+   "/photos/avli-taverna/1.jpg",
+   "/photos/avli-taverna/2.jpg",
+   "/photos/avli-taverna/3.jpg",
+   "/photos/avli-taverna/4.jpg"
+  ]
  },
  {
   "id": "bolat-african-cuisine",
@@ -6812,7 +8999,16 @@
    "Egusi soup"
   ],
   "lat": 41.94281,
-  "lng": -87.65311
+  "lng": -87.65311,
+  "why": {
+   "friends": "Hearty Nigerian plates to share"
+  },
+  "sitePhotos": [
+   "/photos/bolat-african-cuisine/s1.jpg",
+   "/photos/bolat-african-cuisine/s2.jpg",
+   "/photos/bolat-african-cuisine/s3.jpg",
+   "/photos/bolat-african-cuisine/s4.jpg"
+  ]
  },
  {
   "id": "yassa-african-restaurant",
@@ -6835,7 +9031,15 @@
    "Mafé"
   ],
   "lat": 41.82555,
-  "lng": -87.61807
+  "lng": -87.61807,
+  "why": {
+   "family": "Senegalese home cooking for all"
+  },
+  "sitePhotos": [
+   "/photos/yassa-african-restaurant/2.jpg",
+   "/photos/yassa-african-restaurant/3.jpg",
+   "/photos/yassa-african-restaurant/4.jpg"
+  ]
  },
  {
   "id": "iyanze",
@@ -6858,7 +9062,16 @@
    "Suya"
   ],
   "lat": 41.96701,
-  "lng": -87.65863
+  "lng": -87.65863,
+  "why": {
+   "friends": "Big flavors to share"
+  },
+  "sitePhotos": [
+   "/photos/iyanze/s1.jpg",
+   "/photos/iyanze/s2.jpg",
+   "/photos/iyanze/s3.jpg",
+   "/photos/iyanze/s4.jpg"
+  ]
  },
  {
   "id": "margeaux-brasserie",
@@ -6881,7 +9094,15 @@
    "Croque monsieur"
   ],
   "lat": 41.89974,
-  "lng": -87.62748
+  "lng": -87.62748,
+  "why": {
+   "date": "Parisian brasserie elegance"
+  },
+  "sitePhotos": [
+   "/photos/margeaux-brasserie/2.jpg",
+   "/photos/margeaux-brasserie/3.jpg",
+   "/photos/margeaux-brasserie/4.jpg"
+  ]
  },
  {
   "id": "caf-marie-jeanne",
@@ -6906,7 +9127,17 @@
    "Wine"
   ],
   "lat": 41.89943,
-  "lng": -87.69647
+  "lng": -87.69647,
+  "why": {
+   "date": "Cozy neighborhood bistro",
+   "solo": "Bar seat and a good plate"
+  },
+  "sitePhotos": [
+   "/photos/caf-marie-jeanne/s1.jpg",
+   "/photos/caf-marie-jeanne/s2.jpg",
+   "/photos/caf-marie-jeanne/s3.jpg",
+   "/photos/caf-marie-jeanne/s4.jpg"
+  ]
  },
  {
   "id": "lardon",
@@ -6930,7 +9161,17 @@
    "Breakfast sandwich"
   ],
   "lat": 41.92185,
-  "lng": -87.69748
+  "lng": -87.69748,
+  "why": {
+   "solo": "Sandwich and a stool",
+   "quick": "Fast salumi sandwiches"
+  },
+  "sitePhotos": [
+   "/photos/lardon/1.jpg",
+   "/photos/lardon/2.jpg",
+   "/photos/lardon/3.jpg",
+   "/photos/lardon/4.jpg"
+  ]
  },
  {
   "id": "mi-tocaya-antojer-a",
@@ -6954,7 +9195,17 @@
    "Seasonal antojitos"
   ],
   "lat": 41.92893,
-  "lng": -87.69771
+  "lng": -87.69771,
+  "why": {
+   "friends": "Playful plates to share",
+   "date": "Colorful, lively room"
+  },
+  "sitePhotos": [
+   "/photos/mi-tocaya-antojer-a/1.jpg",
+   "/photos/mi-tocaya-antojer-a/2.jpg",
+   "/photos/mi-tocaya-antojer-a/3.jpg",
+   "/photos/mi-tocaya-antojer-a/4.jpg"
+  ]
  },
  {
   "id": "cari-o",
@@ -6978,7 +9229,17 @@
    "Seasonal plates"
   ],
   "lat": 41.967,
-  "lng": -87.65862
+  "lng": -87.65862,
+  "why": {
+   "date": "Mexican-inspired tasting for two"
+  },
+  "priceRange": "$150+",
+  "sitePhotos": [
+   "/photos/cari-o/1.jpg",
+   "/photos/cari-o/2.jpg",
+   "/photos/cari-o/3.jpg",
+   "/photos/cari-o/4.jpg"
+  ]
  },
  {
   "id": "taqueria-ching-n",
@@ -7002,7 +9263,16 @@
    "Elote"
   ],
   "lat": 41.92267,
-  "lng": -87.68781
+  "lng": -87.68781,
+  "why": {
+   "quick": "Al pastor fast",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/taqueria-ching-n/2.jpg",
+   "/photos/taqueria-ching-n/3.jpg",
+   "/photos/taqueria-ching-n/4.jpg"
+  ]
  },
  {
   "id": "cruz-blanca",
@@ -7025,7 +9295,16 @@
    "House beer"
   ],
   "lat": 41.8846,
-  "lng": -87.65014
+  "lng": -87.65014,
+  "why": {
+   "friends": "Tacos and house beer"
+  },
+  "sitePhotos": [
+   "/photos/cruz-blanca/1.jpg",
+   "/photos/cruz-blanca/2.jpg",
+   "/photos/cruz-blanca/3.jpg",
+   "/photos/cruz-blanca/4.jpg"
+  ]
  },
  {
   "id": "tecalitlan",
@@ -7049,7 +9328,17 @@
    "Enchiladas"
   ],
   "lat": 41.89618,
-  "lng": -87.6728
+  "lng": -87.6728,
+  "why": {
+   "family": "Giant burritos for all",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/tecalitlan/s1.jpg",
+   "/photos/tecalitlan/s2.jpg",
+   "/photos/tecalitlan/s3.jpg",
+   "/photos/tecalitlan/s4.jpg"
+  ]
  },
  {
   "id": "la-casa-de-samuel",
@@ -7072,7 +9361,16 @@
    "Grilled quail"
   ],
   "lat": 41.85215,
-  "lng": -87.69687
+  "lng": -87.69687,
+  "why": {
+   "family": "Handmade tortillas and big plates"
+  },
+  "sitePhotos": [
+   "/photos/la-casa-de-samuel/s1.jpg",
+   "/photos/la-casa-de-samuel/s2.jpg",
+   "/photos/la-casa-de-samuel/s3.jpg",
+   "/photos/la-casa-de-samuel/s4.jpg"
+  ]
  },
  {
   "id": "ixcateco-grill",
@@ -7095,7 +9393,16 @@
    "Ceviche"
   ],
   "lat": 41.96131,
-  "lng": -87.71342
+  "lng": -87.71342,
+  "why": {
+   "date": "BYOB and intimate"
+  },
+  "sitePhotos": [
+   "/photos/ixcateco-grill/s1.jpg",
+   "/photos/ixcateco-grill/s2.jpg",
+   "/photos/ixcateco-grill/s3.jpg",
+   "/photos/ixcateco-grill/s4.jpg"
+  ]
  },
  {
   "id": "90-miles-cuban-cafe",
@@ -7119,7 +9426,17 @@
    "Plantains"
   ],
   "lat": 41.938,
-  "lng": -87.68579
+  "lng": -87.68579,
+  "why": {
+   "quick": "Cuban sandwiches fast",
+   "friends": "Casual and cheap"
+  },
+  "sitePhotos": [
+   "/photos/90-miles-cuban-cafe/s1.jpg",
+   "/photos/90-miles-cuban-cafe/s2.jpg",
+   "/photos/90-miles-cuban-cafe/s3.jpg",
+   "/photos/90-miles-cuban-cafe/s4.jpg"
+  ]
  },
  {
   "id": "asador-bastian",
@@ -7142,7 +9459,14 @@
    "Basque cheesecake"
   ],
   "lat": 41.89423,
-  "lng": -87.63479
+  "lng": -87.63479,
+  "priceRange": "$100–150",
+  "sitePhotos": [
+   "/photos/asador-bastian/s1.jpg",
+   "/photos/asador-bastian/s2.jpg",
+   "/photos/asador-bastian/s3.jpg",
+   "/photos/asador-bastian/s4.jpg"
+  ]
  },
  {
   "id": "maple-ash",
@@ -7165,7 +9489,13 @@
    "Cocktails"
   ],
   "lat": 41.90197,
-  "lng": -87.62874
+  "lng": -87.62874,
+  "priceRange": "$120–175",
+  "sitePhotos": [
+   "/photos/maple-ash/1.jpg",
+   "/photos/maple-ash/2.jpg",
+   "/photos/maple-ash/3.jpg"
+  ]
  },
  {
   "id": "chicago-cut-steakhouse",
@@ -7188,7 +9518,12 @@
    "Creamed spinach"
   ],
   "lat": 41.88823,
-  "lng": -87.63315
+  "lng": -87.63315,
+  "priceRange": "$100–150",
+  "sitePhotos": [
+   "/photos/chicago-cut-steakhouse/1.jpg",
+   "/photos/chicago-cut-steakhouse/4.jpg"
+  ]
  },
  {
   "id": "boeufhaus",
@@ -7212,7 +9547,16 @@
    "Frites"
   ],
   "lat": 41.89984,
-  "lng": -87.68733
+  "lng": -87.68733,
+  "why": {
+   "date": "Cozy brasserie steaks"
+  },
+  "sitePhotos": [
+   "/photos/boeufhaus/1.jpg",
+   "/photos/boeufhaus/2.jpg",
+   "/photos/boeufhaus/3.jpg",
+   "/photos/boeufhaus/4.jpg"
+  ]
  },
  {
   "id": "hugo-s-frog-bar-fish-house",
@@ -7236,7 +9580,15 @@
    "Banana cream pie"
   ],
   "lat": 41.90116,
-  "lng": -87.62798
+  "lng": -87.62798,
+  "why": {
+   "friends": "Lively seafood and drinks"
+  },
+  "sitePhotos": [
+   "/photos/hugo-s-frog-bar-fish-house/s1.jpg",
+   "/photos/hugo-s-frog-bar-fish-house/s2.jpg",
+   "/photos/hugo-s-frog-bar-fish-house/s4.jpg"
+  ]
  },
  {
   "id": "two-fish-crab-shack",
@@ -7259,7 +9611,16 @@
    "Fried catfish"
   ],
   "lat": 41.80932,
-  "lng": -87.60973
+  "lng": -87.60973,
+  "why": {
+   "friends": "Seafood boils to share"
+  },
+  "sitePhotos": [
+   "/photos/two-fish-crab-shack/1.jpg",
+   "/photos/two-fish-crab-shack/s1.jpg",
+   "/photos/two-fish-crab-shack/s2.jpg",
+   "/photos/two-fish-crab-shack/s3.jpg"
+  ]
  },
  {
   "id": "piccolo-sogno",
@@ -7282,7 +9643,16 @@
    "Tiramisu"
   ],
   "lat": 41.89086,
-  "lng": -87.64783
+  "lng": -87.64783,
+  "why": {
+   "date": "Garden patio, romantic"
+  },
+  "sitePhotos": [
+   "/photos/piccolo-sogno/1.jpg",
+   "/photos/piccolo-sogno/2.jpg",
+   "/photos/piccolo-sogno/3.jpg",
+   "/photos/piccolo-sogno/4.jpg"
+  ]
  },
  {
   "id": "volare",
@@ -7306,7 +9676,15 @@
    "Calamari"
   ],
   "lat": 41.89153,
-  "lng": -87.62251
+  "lng": -87.62251,
+  "why": {
+   "family": "Family-style plates for all",
+   "friends": "Big portions to share"
+  },
+  "sitePhotos": [
+   "/photos/volare/1.jpg",
+   "/photos/volare/2.jpg"
+  ]
  },
  {
   "id": "ciccio-mio",
@@ -7329,7 +9707,16 @@
    "Tiramisu"
   ],
   "lat": 41.89566,
-  "lng": -87.63502
+  "lng": -87.63502,
+  "why": {
+   "date": "Tiny, candlelit Italian"
+  },
+  "sitePhotos": [
+   "/photos/ciccio-mio/s1.jpg",
+   "/photos/ciccio-mio/s2.jpg",
+   "/photos/ciccio-mio/s3.jpg",
+   "/photos/ciccio-mio/s4.jpg"
+  ]
  },
  {
   "id": "adalina",
@@ -7353,7 +9740,17 @@
    "Tiramisu"
   ],
   "lat": 41.9017,
-  "lng": -87.62816
+  "lng": -87.62816,
+  "why": {
+   "date": "Elegant coastal Italian"
+  },
+  "priceRange": "$90–130",
+  "sitePhotos": [
+   "/photos/adalina/1.jpg",
+   "/photos/adalina/2.jpg",
+   "/photos/adalina/3.jpg",
+   "/photos/adalina/4.jpg"
+  ]
  },
  {
   "id": "tre-dita",
@@ -7376,7 +9773,13 @@
    "Gelato"
   ],
   "lat": 41.88726,
-  "lng": -87.61713
+  "lng": -87.61713,
+  "priceRange": "$100–150",
+  "sitePhotos": [
+   "/photos/tre-dita/s1.jpg",
+   "/photos/tre-dita/s2.jpg",
+   "/photos/tre-dita/s3.jpg"
+  ]
  },
  {
   "id": "gioia",
@@ -7399,7 +9802,16 @@
    "Burrata"
   ],
   "lat": 41.88399,
-  "lng": -87.6558
+  "lng": -87.6558,
+  "why": {
+   "date": "Fresh pasta, intimate room"
+  },
+  "sitePhotos": [
+   "/photos/gioia/1.jpg",
+   "/photos/gioia/2.jpg",
+   "/photos/gioia/3.jpg",
+   "/photos/gioia/4.jpg"
+  ]
  },
  {
   "id": "giordano-s",
@@ -7423,7 +9835,11 @@
    "Salad"
   ],
   "lat": 41.8959,
-  "lng": -87.62568
+  "lng": -87.62568,
+  "why": {
+   "family": "Stuffed deep dish for all",
+   "friends": "Share a stuffed pie"
+  }
  },
  {
   "id": "gino-s-east",
@@ -7446,7 +9862,16 @@
    "Garlic bread"
   ],
   "lat": 41.89601,
-  "lng": -87.62305
+  "lng": -87.62305,
+  "why": {
+   "family": "Graffiti walls kids enjoy"
+  },
+  "sitePhotos": [
+   "/photos/gino-s-east/1.jpg",
+   "/photos/gino-s-east/2.jpg",
+   "/photos/gino-s-east/3.jpg",
+   "/photos/gino-s-east/4.jpg"
+  ]
  },
  {
   "id": "bartoli-s",
@@ -7469,7 +9894,16 @@
    "Salad"
   ],
   "lat": 41.94663,
-  "lng": -87.67829
+  "lng": -87.67829,
+  "why": {
+   "family": "Deep dish everyone agrees on"
+  },
+  "sitePhotos": [
+   "/photos/bartoli-s/1.jpg",
+   "/photos/bartoli-s/2.jpg",
+   "/photos/bartoli-s/3.jpg",
+   "/photos/bartoli-s/4.jpg"
+  ]
  },
  {
   "id": "milly-s-pizza-in-the-pan",
@@ -7492,7 +9926,10 @@
    "Seasonal special"
   ],
   "lat": 41.8995,
-  "lng": -87.69654
+  "lng": -87.69654,
+  "why": {
+   "friends": "Crispy pan pizza to share"
+  }
  },
  {
   "id": "pizza-lobo",
@@ -7515,7 +9952,16 @@
    "Draft beer"
   ],
   "lat": 41.91752,
-  "lng": -87.70261
+  "lng": -87.70261,
+  "why": {
+   "friends": "Pizza and patio hang"
+  },
+  "sitePhotos": [
+   "/photos/pizza-lobo/s1.jpg",
+   "/photos/pizza-lobo/s2.jpg",
+   "/photos/pizza-lobo/s3.jpg",
+   "/photos/pizza-lobo/s4.jpg"
+  ]
  },
  {
   "id": "art-of-pizza",
@@ -7539,7 +9985,15 @@
    "Stuffed pizza"
   ],
   "lat": 41.93717,
-  "lng": -87.6681
+  "lng": -87.6681,
+  "why": {
+   "quick": "Slices fast",
+   "family": "Cheap pies for all"
+  },
+  "sitePhotos": [
+   "/photos/art-of-pizza/2.jpg",
+   "/photos/art-of-pizza/3.jpg"
+  ]
  },
  {
   "id": "gene-jude-s",
@@ -7563,7 +10017,17 @@
    "Tamale"
   ],
   "lat": 41.93117,
-  "lng": -87.84175
+  "lng": -87.84175,
+  "why": {
+   "quick": "Dogs and fries in minutes",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/gene-jude-s/s1.jpg",
+   "/photos/gene-jude-s/s2.jpg",
+   "/photos/gene-jude-s/s3.jpg",
+   "/photos/gene-jude-s/s4.jpg"
+  ]
  },
  {
   "id": "johnnie-s-beef",
@@ -7586,7 +10050,16 @@
    "Lemon ice"
   ],
   "lat": 41.90884,
-  "lng": -87.81326
+  "lng": -87.81326,
+  "why": {
+   "quick": "Beef and lemon ice, fast"
+  },
+  "sitePhotos": [
+   "/photos/johnnie-s-beef/s1.jpg",
+   "/photos/johnnie-s-beef/s2.jpg",
+   "/photos/johnnie-s-beef/s3.jpg",
+   "/photos/johnnie-s-beef/s4.jpg"
+  ]
  },
  {
   "id": "fatso-s-last-stand",
@@ -7610,7 +10083,17 @@
    "Fries"
   ],
   "lat": 41.89597,
-  "lng": -87.68425
+  "lng": -87.68425,
+  "why": {
+   "late": "Open late",
+   "quick": "Char dogs fast"
+  },
+  "sitePhotos": [
+   "/photos/fatso-s-last-stand/1.jpg",
+   "/photos/fatso-s-last-stand/2.jpg",
+   "/photos/fatso-s-last-stand/3.jpg",
+   "/photos/fatso-s-last-stand/4.jpg"
+  ]
  },
  {
   "id": "wolfy-s",
@@ -7634,7 +10117,15 @@
    "Fries"
   ],
   "lat": 41.99077,
-  "lng": -87.69856
+  "lng": -87.69856,
+  "why": {
+   "quick": "Hot dogs fast",
+   "family": "Cheap and kid-friendly"
+  },
+  "sitePhotos": [
+   "/photos/wolfy-s/s1.jpg",
+   "/photos/wolfy-s/s2.jpg"
+  ]
  },
  {
   "id": "golden-nugget",
@@ -7658,7 +10149,17 @@
    "Burger"
   ],
   "lat": 41.93197,
-  "lng": -87.64501
+  "lng": -87.64501,
+  "why": {
+   "late": "Open 24 hours",
+   "family": "Classic diner for all"
+  },
+  "sitePhotos": [
+   "/photos/golden-nugget/s1.jpg",
+   "/photos/golden-nugget/s2.jpg",
+   "/photos/golden-nugget/s3.jpg",
+   "/photos/golden-nugget/s4.jpg"
+  ]
  },
  {
   "id": "haymarket-pub-brewery",
@@ -7681,7 +10182,16 @@
    "Pretzel"
   ],
   "lat": 41.8842,
-  "lng": -87.64729
+  "lng": -87.64729,
+  "why": {
+   "friends": "House beer and pub food"
+  },
+  "sitePhotos": [
+   "/photos/haymarket-pub-brewery/1.jpg",
+   "/photos/haymarket-pub-brewery/s1.jpg",
+   "/photos/haymarket-pub-brewery/s2.jpg",
+   "/photos/haymarket-pub-brewery/s3.jpg"
+  ]
  },
  {
   "id": "monk-s-pub",
@@ -7705,7 +10215,16 @@
    "Fries"
   ],
   "lat": 41.88548,
-  "lng": -87.63431
+  "lng": -87.63431,
+  "why": {
+   "friends": "Cozy Loop pub",
+   "solo": "Burger at the bar"
+  },
+  "sitePhotos": [
+   "/photos/monk-s-pub/1.jpg",
+   "/photos/monk-s-pub/3.jpg",
+   "/photos/monk-s-pub/4.jpg"
+  ]
  },
  {
   "id": "atwood",
@@ -7728,7 +10247,16 @@
    "Cocktails"
   ],
   "lat": 41.88304,
-  "lng": -87.62823
+  "lng": -87.62823,
+  "why": {
+   "date": "Polished Loop dinner"
+  },
+  "sitePhotos": [
+   "/photos/atwood/s1.jpg",
+   "/photos/atwood/s2.jpg",
+   "/photos/atwood/s3.jpg",
+   "/photos/atwood/s4.jpg"
+  ]
  },
  {
   "id": "summer-house-santa-monica",
@@ -7751,7 +10279,16 @@
    "Cookies"
   ],
   "lat": 41.91757,
-  "lng": -87.64868
+  "lng": -87.64868,
+  "why": {
+   "friends": "Bright, breezy and fun"
+  },
+  "sitePhotos": [
+   "/photos/summer-house-santa-monica/s1.jpg",
+   "/photos/summer-house-santa-monica/s2.jpg",
+   "/photos/summer-house-santa-monica/s3.jpg",
+   "/photos/summer-house-santa-monica/s4.jpg"
+  ]
  },
  {
   "id": "caf-ba-ba-reeba",
@@ -7774,7 +10311,15 @@
    "Sangria"
   ],
   "lat": 41.91897,
-  "lng": -87.64889
+  "lng": -87.64889,
+  "why": {
+   "friends": "Tapas and sangria for the group"
+  },
+  "sitePhotos": [
+   "/photos/caf-ba-ba-reeba/1.jpg",
+   "/photos/caf-ba-ba-reeba/3.jpg",
+   "/photos/caf-ba-ba-reeba/4.jpg"
+  ]
  },
  {
   "id": "tavern-on-rush",
@@ -7797,7 +10342,16 @@
    "Burger"
   ],
   "lat": 41.90179,
-  "lng": -87.62777
+  "lng": -87.62777,
+  "why": {
+   "friends": "People-watching patio"
+  },
+  "sitePhotos": [
+   "/photos/tavern-on-rush/1.jpg",
+   "/photos/tavern-on-rush/s1.jpg",
+   "/photos/tavern-on-rush/s2.jpg",
+   "/photos/tavern-on-rush/s3.jpg"
+  ]
  },
  {
   "id": "josephine-s-southern-cooking",
@@ -7820,7 +10374,16 @@
    "Peach cobbler"
   ],
   "lat": 41.75137,
-  "lng": -87.61337
+  "lng": -87.61337,
+  "why": {
+   "family": "Southern comfort for all"
+  },
+  "sitePhotos": [
+   "/photos/josephine-s-southern-cooking/s1.jpg",
+   "/photos/josephine-s-southern-cooking/s2.jpg",
+   "/photos/josephine-s-southern-cooking/s3.jpg",
+   "/photos/josephine-s-southern-cooking/s4.jpg"
+  ]
  },
  {
   "id": "original-soul-vegetarian",
@@ -7844,7 +10407,10 @@
    "Collard greens"
   ],
   "lat": 41.75815,
-  "lng": -87.6196
+  "lng": -87.6196,
+  "why": {
+   "family": "Vegan soul food for all"
+  }
  },
  {
   "id": "alice-friends-vegan-kitchen",
@@ -7868,7 +10434,16 @@
    "Rice bowls"
   ],
   "lat": 41.98748,
-  "lng": -87.66048
+  "lng": -87.66048,
+  "why": {
+   "quick": "Fast vegan bowls"
+  },
+  "sitePhotos": [
+   "/photos/alice-friends-vegan-kitchen/s1.jpg",
+   "/photos/alice-friends-vegan-kitchen/s2.jpg",
+   "/photos/alice-friends-vegan-kitchen/s3.jpg",
+   "/photos/alice-friends-vegan-kitchen/s4.jpg"
+  ]
  },
  {
   "id": "bang-bang-pie-biscuits",
@@ -7891,7 +10466,13 @@
    "Coffee"
   ],
   "lat": 41.92141,
-  "lng": -87.69698
+  "lng": -87.69698,
+  "why": {
+   "solo": "Pie and coffee for one"
+  },
+  "sitePhotos": [
+   "/photos/bang-bang-pie-biscuits/4.jpg"
+  ]
  },
  {
   "id": "aya-pastry",
@@ -7915,7 +10496,17 @@
    "Morning bun"
   ],
   "lat": 41.89119,
-  "lng": -87.66039
+  "lng": -87.66039,
+  "why": {
+   "solo": "Pastry and café for one",
+   "quick": "Grab a pastry"
+  },
+  "sitePhotos": [
+   "/photos/aya-pastry/s1.jpg",
+   "/photos/aya-pastry/s2.jpg",
+   "/photos/aya-pastry/s3.jpg",
+   "/photos/aya-pastry/s4.jpg"
+  ]
  },
  {
   "id": "hendrickx-belgian-bread-crafter",
@@ -7938,7 +10529,13 @@
    "Bread"
   ],
   "lat": 41.90029,
-  "lng": -87.62519
+  "lng": -87.62519,
+  "why": {
+   "quick": "Grab bread and pastries"
+  },
+  "sitePhotos": [
+   "/photos/hendrickx-belgian-bread-crafter/3.jpg"
+  ]
  },
  {
   "id": "firecakes-donuts",
@@ -7961,7 +10558,16 @@
    "Coffee"
   ],
   "lat": 41.89019,
-  "lng": -87.63067
+  "lng": -87.63067,
+  "why": {
+   "quick": "Donuts to go"
+  },
+  "sitePhotos": [
+   "/photos/firecakes-donuts/1.jpg",
+   "/photos/firecakes-donuts/2.jpg",
+   "/photos/firecakes-donuts/3.jpg",
+   "/photos/firecakes-donuts/4.jpg"
+  ]
  },
  {
   "id": "cafe-selmarie",
@@ -7985,7 +10591,17 @@
    "Cakes"
   ],
   "lat": 41.96746,
-  "lng": -87.68761
+  "lng": -87.68761,
+  "why": {
+   "solo": "Café seat for one",
+   "family": "Cakes and brunch for all"
+  },
+  "sitePhotos": [
+   "/photos/cafe-selmarie/s1.jpg",
+   "/photos/cafe-selmarie/s2.jpg",
+   "/photos/cafe-selmarie/s3.jpg",
+   "/photos/cafe-selmarie/s4.jpg"
+  ]
  },
  {
   "id": "pretty-cool-ice-cream",
@@ -8008,7 +10624,16 @@
    "Sundaes"
   ],
   "lat": 41.92447,
-  "lng": -87.69725
+  "lng": -87.69725,
+  "why": {
+   "family": "Ice cream bars kids love"
+  },
+  "sitePhotos": [
+   "/photos/pretty-cool-ice-cream/s1.jpg",
+   "/photos/pretty-cool-ice-cream/s2.jpg",
+   "/photos/pretty-cool-ice-cream/s3.jpg",
+   "/photos/pretty-cool-ice-cream/s4.jpg"
+  ]
  },
  {
   "id": "chicago-brauhaus",
@@ -8031,7 +10656,16 @@
    "German beer"
   ],
   "lat": 41.96742,
-  "lng": -87.68811
+  "lng": -87.68811,
+  "why": {
+   "friends": "German beer hall with music"
+  },
+  "sitePhotos": [
+   "/photos/chicago-brauhaus/s1.jpg",
+   "/photos/chicago-brauhaus/s2.jpg",
+   "/photos/chicago-brauhaus/s3.jpg",
+   "/photos/chicago-brauhaus/s4.jpg"
+  ]
  },
  {
   "id": "forbidden-root",
@@ -8054,7 +10688,10 @@
    "House beer"
   ],
   "lat": 41.89617,
-  "lng": -87.67154
+  "lng": -87.67154,
+  "why": {
+   "friends": "Botanical beers and shared plates"
+  }
  },
  {
   "id": "dove-s-luncheonette",
@@ -8078,7 +10715,15 @@
    "Pie"
   ],
   "lat": 41.90944,
-  "lng": -87.6773
+  "lng": -87.6773,
+  "why": {
+   "friends": "Retro diner and mezcal"
+  },
+  "sitePhotos": [
+   "/photos/dove-s-luncheonette/2.jpg",
+   "/photos/dove-s-luncheonette/3.jpg",
+   "/photos/dove-s-luncheonette/4.jpg"
+  ]
  },
  {
   "id": "lady-gregory-s",
@@ -8101,7 +10746,16 @@
    "Whiskey"
   ],
   "lat": 41.9779,
-  "lng": -87.66853
+  "lng": -87.66853,
+  "why": {
+   "friends": "Irish pub with big booths"
+  },
+  "sitePhotos": [
+   "/photos/lady-gregory-s/s1.jpg",
+   "/photos/lady-gregory-s/s2.jpg",
+   "/photos/lady-gregory-s/s3.jpg",
+   "/photos/lady-gregory-s/s4.jpg"
+  ]
  },
  {
   "id": "john-s-food-and-wine",
@@ -8124,7 +10778,16 @@
    "Wine"
   ],
   "lat": 41.92022,
-  "lng": -87.64874
+  "lng": -87.64874,
+  "why": {
+   "date": "Neighborhood wine bistro"
+  },
+  "sitePhotos": [
+   "/photos/john-s-food-and-wine/1.jpg",
+   "/photos/john-s-food-and-wine/s1.jpg",
+   "/photos/john-s-food-and-wine/s2.jpg",
+   "/photos/john-s-food-and-wine/s3.jpg"
+  ]
  },
  {
   "id": "red-light-chicken",
@@ -8148,7 +10811,17 @@
    "Fries"
   ],
   "lat": 41.92136,
-  "lng": -87.65332
+  "lng": -87.65332,
+  "why": {
+   "quick": "Fried chicken fast",
+   "late": "Open late"
+  },
+  "sitePhotos": [
+   "/photos/red-light-chicken/s1.jpg",
+   "/photos/red-light-chicken/s2.jpg",
+   "/photos/red-light-chicken/s3.jpg",
+   "/photos/red-light-chicken/s4.jpg"
+  ]
  },
  {
   "id": "monster-ramen",
@@ -8172,7 +10845,17 @@
    "Gyoza"
   ],
   "lat": 41.92448,
-  "lng": -87.71353
+  "lng": -87.71353,
+  "why": {
+   "solo": "Ramen for one",
+   "friends": "Hearty bowls together"
+  },
+  "sitePhotos": [
+   "/photos/monster-ramen/s1.jpg",
+   "/photos/monster-ramen/s2.jpg",
+   "/photos/monster-ramen/s3.jpg",
+   "/photos/monster-ramen/s4.jpg"
+  ]
  },
  {
   "id": "the-leavitt-st-inn-tavern",
@@ -8195,7 +10878,16 @@
    "Cocktails"
   ],
   "lat": 41.92403,
-  "lng": -87.68246
+  "lng": -87.68246,
+  "why": {
+   "friends": "Corner tavern with great food"
+  },
+  "sitePhotos": [
+   "/photos/the-leavitt-st-inn-tavern/1.jpg",
+   "/photos/the-leavitt-st-inn-tavern/2.jpg",
+   "/photos/the-leavitt-st-inn-tavern/3.jpg",
+   "/photos/the-leavitt-st-inn-tavern/4.jpg"
+  ]
  },
  {
   "id": "honey-1-bbq",
@@ -8219,7 +10911,17 @@
    "Smoked chicken"
   ],
   "lat": 41.81699,
-  "lng": -87.60711
+  "lng": -87.60711,
+  "why": {
+   "quick": "Ribs to go",
+   "family": "Cheap, big portions"
+  },
+  "sitePhotos": [
+   "/photos/honey-1-bbq/s1.jpg",
+   "/photos/honey-1-bbq/s2.jpg",
+   "/photos/honey-1-bbq/s3.jpg",
+   "/photos/honey-1-bbq/s4.jpg"
+  ]
  },
  {
   "id": "munno-pizzeria-bistro",
@@ -8244,7 +10946,16 @@
    "Fresh pasta"
   ],
   "lat": 41.96693,
-  "lng": -87.66726
+  "lng": -87.66726,
+  "why": {
+   "date": "Cozy Neapolitan pizza date",
+   "family": "Pizza and pasta for all"
+  },
+  "sitePhotos": [
+   "/photos/munno-pizzeria-bistro/2.jpg",
+   "/photos/munno-pizzeria-bistro/3.jpg",
+   "/photos/munno-pizzeria-bistro/4.jpg"
+  ]
  },
  {
   "id": "zazas-pizzeria",
@@ -8268,7 +10979,17 @@
    "Slices"
   ],
   "lat": 41.93741,
-  "lng": -87.64841
+  "lng": -87.64841,
+  "why": {
+   "quick": "Slices fast",
+   "friends": "Cheap pizza hang"
+  },
+  "sitePhotos": [
+   "/photos/zazas-pizzeria/1.jpg",
+   "/photos/zazas-pizzeria/2.jpg",
+   "/photos/zazas-pizzeria/3.jpg",
+   "/photos/zazas-pizzeria/4.jpg"
+  ]
  },
  {
   "id": "kai-zan",
@@ -8291,7 +11012,16 @@
    "Signature maki"
   ],
   "lat": 41.89554,
-  "lng": -87.69156
+  "lng": -87.69156,
+  "why": {
+   "date": "Small, playful sushi room"
+  },
+  "sitePhotos": [
+   "/photos/kai-zan/s1.jpg",
+   "/photos/kai-zan/s2.jpg",
+   "/photos/kai-zan/s3.jpg",
+   "/photos/kai-zan/s4.jpg"
+  ]
  },
  {
   "id": "perilla-fare",
@@ -8315,7 +11045,14 @@
    "Kimchi fried rice"
   ],
   "lat": 41.88935,
-  "lng": -87.64451
+  "lng": -87.64451,
+  "why": {
+   "friends": "Korean-American plates to share"
+  },
+  "sitePhotos": [
+   "/photos/perilla-fare/1.jpg",
+   "/photos/perilla-fare/2.jpg"
+  ]
  },
  {
   "id": "hokkaido-ramen-santouka",
@@ -8339,7 +11076,15 @@
    "Rice bowl"
   ],
   "lat": 42.04582,
-  "lng": -87.97984
+  "lng": -87.97984,
+  "why": {
+   "solo": "Food-court ramen for one",
+   "quick": "Order and eat fast"
+  },
+  "sitePhotos": [
+   "/photos/hokkaido-ramen-santouka/2.jpg",
+   "/photos/hokkaido-ramen-santouka/4.jpg"
+  ]
  },
  {
   "id": "gopchang-story",
@@ -8363,7 +11108,10 @@
    "Fried rice"
   ],
   "lat": 42.04998,
-  "lng": -87.83008
+  "lng": -87.83008,
+  "why": {
+   "friends": "Grill intestines together"
+  }
  },
  {
   "id": "half-shell",
@@ -8386,7 +11134,14 @@
    "Fried shrimp"
   ],
   "lat": 41.933,
-  "lng": -87.64656
+  "lng": -87.64656,
+  "why": {
+   "friends": "Cash-only basement oysters"
+  },
+  "sitePhotos": [
+   "/photos/half-shell/2.jpg",
+   "/photos/half-shell/4.jpg"
+  ]
  },
  {
   "id": "halal-inn",
@@ -8411,7 +11166,16 @@
    "Grilled chicken"
   ],
   "lat": 41.96933,
-  "lng": -87.70807
+  "lng": -87.70807,
+  "why": {
+   "quick": "Halal pizza fast",
+   "family": "Cheap pizza for all"
+  },
+  "sitePhotos": [
+   "/photos/halal-inn/1.jpg",
+   "/photos/halal-inn/s1.jpg",
+   "/photos/halal-inn/s3.jpg"
+  ]
  },
  {
   "id": "jimmy-s-pizza-caf",
@@ -8435,7 +11199,17 @@
    "Garlic knots"
   ],
   "lat": 41.97533,
-  "lng": -87.6922
+  "lng": -87.6922,
+  "why": {
+   "quick": "NY slices fast",
+   "solo": "Grab a slice"
+  },
+  "sitePhotos": [
+   "/photos/jimmy-s-pizza-caf/s1.jpg",
+   "/photos/jimmy-s-pizza-caf/s2.jpg",
+   "/photos/jimmy-s-pizza-caf/s3.jpg",
+   "/photos/jimmy-s-pizza-caf/s4.jpg"
+  ]
  },
  {
   "id": "torteria-san-lenchito",
@@ -8458,7 +11232,16 @@
    "Agua fresca"
   ],
   "lat": 41.96869,
-  "lng": -87.71715
+  "lng": -87.71715,
+  "why": {
+   "quick": "Tortas fast"
+  },
+  "sitePhotos": [
+   "/photos/torteria-san-lenchito/s1.jpg",
+   "/photos/torteria-san-lenchito/s2.jpg",
+   "/photos/torteria-san-lenchito/s3.jpg",
+   "/photos/torteria-san-lenchito/s4.jpg"
+  ]
  },
  {
   "id": "pho-nam-lua",
@@ -8482,7 +11265,17 @@
    "Spring rolls"
   ],
   "lat": 41.9953,
-  "lng": -87.71311
+  "lng": -87.71311,
+  "why": {
+   "family": "Pho for all",
+   "quick": "Fast bowls"
+  },
+  "sitePhotos": [
+   "/photos/pho-nam-lua/1.jpg",
+   "/photos/pho-nam-lua/2.jpg",
+   "/photos/pho-nam-lua/3.jpg",
+   "/photos/pho-nam-lua/4.jpg"
+  ]
  },
  {
   "id": "bob-chinn-s-crab-house",
@@ -8506,7 +11299,15 @@
    "Mai tai"
   ],
   "lat": 42.1208,
-  "lng": -87.91128
+  "lng": -87.91128,
+  "why": {
+   "family": "Big seafood feast for the table"
+  },
+  "sitePhotos": [
+   "/photos/bob-chinn-s-crab-house/s1.jpg",
+   "/photos/bob-chinn-s-crab-house/s2.jpg",
+   "/photos/bob-chinn-s-crab-house/s3.jpg"
+  ]
  },
  {
   "id": "omarcito-s-latin-cafe",
@@ -8529,7 +11330,14 @@
    "Plantains"
   ],
   "lat": 41.92438,
-  "lng": -87.72215
+  "lng": -87.72215,
+  "why": {
+   "quick": "Food trailer, fast"
+  },
+  "sitePhotos": [
+   "/photos/omarcito-s-latin-cafe/2.jpg",
+   "/photos/omarcito-s-latin-cafe/3.jpg"
+  ]
  },
  {
   "id": "evanston-chicken-shack",
@@ -8553,7 +11361,17 @@
    "Fries"
   ],
   "lat": 42.05451,
-  "lng": -87.68639
+  "lng": -87.68639,
+  "why": {
+   "quick": "Fried chicken fast",
+   "family": "Cheap and filling"
+  },
+  "sitePhotos": [
+   "/photos/evanston-chicken-shack/s1.jpg",
+   "/photos/evanston-chicken-shack/s2.jpg",
+   "/photos/evanston-chicken-shack/s3.jpg",
+   "/photos/evanston-chicken-shack/s4.jpg"
+  ]
  },
  {
   "id": "jeonju-restaurant",
@@ -8576,7 +11394,10 @@
    "Banchan"
   ],
   "lat": 42.04075,
-  "lng": -87.77367
+  "lng": -87.77367,
+  "why": {
+   "family": "Korean home cooking for all"
+  }
  },
  {
   "id": "monti-s",
@@ -8599,7 +11420,16 @@
    "Fries"
   ],
   "lat": 41.96828,
-  "lng": -87.69483
+  "lng": -87.69483,
+  "why": {
+   "friends": "Cheesesteaks and beers"
+  },
+  "sitePhotos": [
+   "/photos/monti-s/s1.jpg",
+   "/photos/monti-s/s2.jpg",
+   "/photos/monti-s/s3.jpg",
+   "/photos/monti-s/s4.jpg"
+  ]
  },
  {
   "id": "sgd-dubu-so-gong-dong-tofu",
@@ -8623,7 +11453,17 @@
    "Banchan"
   ],
   "lat": 42.04491,
-  "lng": -87.82595
+  "lng": -87.82595,
+  "why": {
+   "family": "Bubbling tofu stew for all",
+   "solo": "Bowl of stew for one"
+  },
+  "sitePhotos": [
+   "/photos/sgd-dubu-so-gong-dong-tofu/s1.jpg",
+   "/photos/sgd-dubu-so-gong-dong-tofu/s2.jpg",
+   "/photos/sgd-dubu-so-gong-dong-tofu/s3.jpg",
+   "/photos/sgd-dubu-so-gong-dong-tofu/s4.jpg"
+  ]
  },
  {
   "id": "bonyeon",
@@ -8646,7 +11486,14 @@
    "Rice"
   ],
   "lat": 41.8829,
-  "lng": -87.64447
+  "lng": -87.64447,
+  "priceRange": "$200+",
+  "sitePhotos": [
+   "/photos/bonyeon/s1.jpg",
+   "/photos/bonyeon/s2.jpg",
+   "/photos/bonyeon/s3.jpg",
+   "/photos/bonyeon/s4.jpg"
+  ]
  },
  {
   "id": "kabobi",
@@ -8670,7 +11517,16 @@
    "Saffron rice"
   ],
   "lat": 41.96861,
-  "lng": -87.70953
+  "lng": -87.70953,
+  "why": {
+   "quick": "Kebabs fast",
+   "family": "Cheap Persian plates"
+  },
+  "sitePhotos": [
+   "/photos/kabobi/s1.jpg",
+   "/photos/kabobi/s2.jpg",
+   "/photos/kabobi/s3.jpg"
+  ]
  },
  {
   "id": "cross-rhodes",
@@ -8694,7 +11550,14 @@
    "Chicken kebab"
   ],
   "lat": 42.03658,
-  "lng": -87.67983
+  "lng": -87.67983,
+  "why": {
+   "quick": "Greek fries fast",
+   "family": "Cheap, casual and filling"
+  },
+  "sitePhotos": [
+   "/photos/cross-rhodes/4.jpg"
+  ]
  },
  {
   "id": "brasero",
@@ -8717,7 +11580,16 @@
    "Grilled fish"
   ],
   "lat": 41.8959,
-  "lng": -87.67018
+  "lng": -87.67018,
+  "why": {
+   "date": "Wood-fired, warm room"
+  },
+  "sitePhotos": [
+   "/photos/brasero/s1.jpg",
+   "/photos/brasero/s2.jpg",
+   "/photos/brasero/s3.jpg",
+   "/photos/brasero/s4.jpg"
+  ]
  },
  {
   "id": "jt-s-genuine-sandwich-shop",
@@ -8740,7 +11612,14 @@
    "Fries"
   ],
   "lat": 41.95326,
-  "lng": -87.71875
+  "lng": -87.71875,
+  "why": {
+   "quick": "Sandwiches fast"
+  },
+  "sitePhotos": [
+   "/photos/jt-s-genuine-sandwich-shop/1.jpg",
+   "/photos/jt-s-genuine-sandwich-shop/2.jpg"
+  ]
  },
  {
   "id": "han-bat",
@@ -8764,7 +11643,17 @@
    "Mandu"
   ],
   "lat": 41.9682,
-  "lng": -87.69727
+  "lng": -87.69727,
+  "why": {
+   "solo": "Ox bone soup for one",
+   "family": "Comforting soup for all"
+  },
+  "sitePhotos": [
+   "/photos/han-bat/s1.jpg",
+   "/photos/han-bat/s2.jpg",
+   "/photos/han-bat/s3.jpg",
+   "/photos/han-bat/s4.jpg"
+  ]
  },
  {
   "id": "happy-lamb-hot-pot",
@@ -8788,7 +11677,17 @@
    "Hand-cut noodles"
   ],
   "lat": 41.83591,
-  "lng": -87.64601
+  "lng": -87.64601,
+  "why": {
+   "friends": "Hot pot to share",
+   "family": "Everyone cooks their own"
+  },
+  "sitePhotos": [
+   "/photos/happy-lamb-hot-pot/s1.jpg",
+   "/photos/happy-lamb-hot-pot/s2.jpg",
+   "/photos/happy-lamb-hot-pot/s3.jpg",
+   "/photos/happy-lamb-hot-pot/s4.jpg"
+  ]
  },
  {
   "id": "nine-bar",
@@ -8812,7 +11711,17 @@
    "Dumplings"
   ],
   "lat": 41.8531,
-  "lng": -87.63255
+  "lng": -87.63255,
+  "why": {
+   "late": "Hidden cocktail bar open late",
+   "date": "Secret bar date"
+  },
+  "sitePhotos": [
+   "/photos/nine-bar/s1.jpg",
+   "/photos/nine-bar/s2.jpg",
+   "/photos/nine-bar/s3.jpg",
+   "/photos/nine-bar/s4.jpg"
+  ]
  },
  {
   "id": "rpm-steak",
@@ -8835,7 +11744,13 @@
    "Crab cake"
   ],
   "lat": 41.88937,
-  "lng": -87.63059
+  "lng": -87.63059,
+  "priceRange": "$120–175",
+  "sitePhotos": [
+   "/photos/rpm-steak/1.jpg",
+   "/photos/rpm-steak/2.jpg",
+   "/photos/rpm-steak/4.jpg"
+  ]
  },
  {
   "id": "rpm-seafood",
@@ -8859,7 +11774,11 @@
    "Seafood tower"
   ],
   "lat": 41.88794,
-  "lng": -87.63063
+  "lng": -87.63063,
+  "why": {
+   "date": "Riverfront seafood glamour"
+  },
+  "priceRange": "$100–150"
  },
  {
   "id": "mccb-chicago",
@@ -8883,7 +11802,17 @@
    "Cumin lamb"
   ],
   "lat": 41.85391,
-  "lng": -87.6337
+  "lng": -87.6337,
+  "why": {
+   "friends": "Bold Sichuan to share",
+   "family": "Big lazy Susan dinners"
+  },
+  "sitePhotos": [
+   "/photos/mccb-chicago/1.jpg",
+   "/photos/mccb-chicago/s1.jpg",
+   "/photos/mccb-chicago/s2.jpg",
+   "/photos/mccb-chicago/s3.jpg"
+  ]
  },
  {
   "id": "go-4-food",
@@ -8907,7 +11836,15 @@
    "Fried rice"
   ],
   "lat": 41.85113,
-  "lng": -87.6326
+  "lng": -87.6326,
+  "why": {
+   "family": "Cantonese seafood for the table"
+  },
+  "sitePhotos": [
+   "/photos/go-4-food/1.jpg",
+   "/photos/go-4-food/2.jpg",
+   "/photos/go-4-food/3.jpg"
+  ]
  },
  {
   "id": "goose-island-shrimp-house",
@@ -8931,7 +11868,17 @@
    "Fries"
   ],
   "lat": 41.95424,
-  "lng": -87.65498
+  "lng": -87.65498,
+  "why": {
+   "quick": "Fried shrimp in a bag",
+   "family": "Cheap and fun"
+  },
+  "sitePhotos": [
+   "/photos/goose-island-shrimp-house/s1.jpg",
+   "/photos/goose-island-shrimp-house/s2.jpg",
+   "/photos/goose-island-shrimp-house/s3.jpg",
+   "/photos/goose-island-shrimp-house/s4.jpg"
+  ]
  },
  {
   "id": "wildberry-pancakes-caf",
@@ -8955,7 +11902,17 @@
    "French toast"
   ],
   "lat": 41.88498,
-  "lng": -87.62315
+  "lng": -87.62315,
+  "why": {
+   "family": "Big pancake brunch",
+   "friends": "Brunch hang"
+  },
+  "sitePhotos": [
+   "/photos/wildberry-pancakes-caf/1.jpg",
+   "/photos/wildberry-pancakes-caf/2.jpg",
+   "/photos/wildberry-pancakes-caf/3.jpg",
+   "/photos/wildberry-pancakes-caf/4.jpg"
+  ]
  },
  {
   "id": "the-breakfast-club-grill",
@@ -8978,7 +11935,16 @@
    "Chicken and waffles"
   ],
   "lat": 41.88973,
-  "lng": -87.66207
+  "lng": -87.66207,
+  "why": {
+   "family": "Old-school breakfast for all"
+  },
+  "sitePhotos": [
+   "/photos/the-breakfast-club-grill/s1.jpg",
+   "/photos/the-breakfast-club-grill/s2.jpg",
+   "/photos/the-breakfast-club-grill/s3.jpg",
+   "/photos/the-breakfast-club-grill/s4.jpg"
+  ]
  },
  {
   "id": "yolk",
@@ -9002,7 +11968,16 @@
    "Crepes"
   ],
   "lat": 41.8959,
-  "lng": -87.63407
+  "lng": -87.63407,
+  "why": {
+   "family": "Big breakfast menu",
+   "friends": "Easy brunch spot"
+  },
+  "sitePhotos": [
+   "/photos/yolk/1.jpg",
+   "/photos/yolk/3.jpg",
+   "/photos/yolk/4.jpg"
+  ]
  },
  {
   "id": "dear-margaret",
@@ -9025,7 +12000,15 @@
    "Butter tart"
   ],
   "lat": 41.93583,
-  "lng": -87.66295
+  "lng": -87.66295,
+  "why": {
+   "date": "Cozy French-Canadian bistro"
+  },
+  "sitePhotos": [
+   "/photos/dear-margaret/2.jpg",
+   "/photos/dear-margaret/3.jpg",
+   "/photos/dear-margaret/4.jpg"
+  ]
  },
  {
   "id": "cabra",
@@ -9049,7 +12032,15 @@
    "Pisco sour"
   ],
   "lat": 41.88588,
-  "lng": -87.64914
+  "lng": -87.64914,
+  "why": {
+   "friends": "Rooftop Peruvian and drinks",
+   "date": "Rooftop with skyline views"
+  },
+  "sitePhotos": [
+   "/photos/cabra/3.jpg",
+   "/photos/cabra/4.jpg"
+  ]
  },
  {
   "id": "honky-tonk-bbq",
@@ -9072,7 +12063,16 @@
    "Pulled pork"
   ],
   "lat": 41.85784,
-  "lng": -87.65665
+  "lng": -87.65665,
+  "why": {
+   "friends": "BBQ and live music"
+  },
+  "sitePhotos": [
+   "/photos/honky-tonk-bbq/s1.jpg",
+   "/photos/honky-tonk-bbq/s2.jpg",
+   "/photos/honky-tonk-bbq/s3.jpg",
+   "/photos/honky-tonk-bbq/s4.jpg"
+  ]
  },
  {
   "id": "moody-tongue",
@@ -9096,7 +12096,17 @@
    "Chocolate cake"
   ],
   "lat": 41.84693,
-  "lng": -87.62488
+  "lng": -87.62488,
+  "why": {
+   "date": "Brewery tasting menu, polished"
+  },
+  "priceRange": "$250+",
+  "sitePhotos": [
+   "/photos/moody-tongue/1.jpg",
+   "/photos/moody-tongue/2.jpg",
+   "/photos/moody-tongue/3.jpg",
+   "/photos/moody-tongue/4.jpg"
+  ]
  },
  {
   "id": "lao-peng-you",
@@ -9120,7 +12130,17 @@
    "Cumin lamb"
   ],
   "lat": 41.89609,
-  "lng": -87.67793
+  "lng": -87.67793,
+  "why": {
+   "friends": "Hand-pulled noodles to share",
+   "quick": "Fast noodles"
+  },
+  "sitePhotos": [
+   "/photos/lao-peng-you/1.jpg",
+   "/photos/lao-peng-you/2.jpg",
+   "/photos/lao-peng-you/3.jpg",
+   "/photos/lao-peng-you/4.jpg"
+  ]
  },
  {
   "id": "giant",
@@ -9144,7 +12164,17 @@
    "Pasta"
   ],
   "lat": 41.91725,
-  "lng": -87.70748
+  "lng": -87.70748,
+  "why": {
+   "date": "Tiny, inventive and beloved",
+   "friends": "Share inventive plates"
+  },
+  "sitePhotos": [
+   "/photos/giant/1.jpg",
+   "/photos/giant/2.jpg",
+   "/photos/giant/3.jpg",
+   "/photos/giant/4.jpg"
+  ]
  },
  {
   "id": "j-p-graziano-grocery",
@@ -9167,7 +12197,16 @@
    "Meatball sub"
   ],
   "lat": 41.88408,
-  "lng": -87.64999
+  "lng": -87.64999,
+  "why": {
+   "quick": "Classic Italian subs fast"
+  },
+  "sitePhotos": [
+   "/photos/j-p-graziano-grocery/1.jpg",
+   "/photos/j-p-graziano-grocery/2.jpg",
+   "/photos/j-p-graziano-grocery/3.jpg",
+   "/photos/j-p-graziano-grocery/4.jpg"
+  ]
  },
  {
   "id": "intelligentsia-coffee",
@@ -9190,7 +12229,16 @@
    "Pastries"
   ],
   "lat": 41.93826,
-  "lng": -87.64418
+  "lng": -87.64418,
+  "why": {
+   "solo": "Coffee for one"
+  },
+  "sitePhotos": [
+   "/photos/intelligentsia-coffee/s1.jpg",
+   "/photos/intelligentsia-coffee/s2.jpg",
+   "/photos/intelligentsia-coffee/s3.jpg",
+   "/photos/intelligentsia-coffee/s4.jpg"
+  ]
  },
  {
   "id": "sawada-coffee",
@@ -9214,7 +12262,15 @@
    "Pastries"
   ],
   "lat": 41.88365,
-  "lng": -87.64894
+  "lng": -87.64894,
+  "why": {
+   "solo": "Latte and a seat",
+   "quick": "Coffee to go"
+  },
+  "sitePhotos": [
+   "/photos/sawada-coffee/1.jpg",
+   "/photos/sawada-coffee/2.jpg"
+  ]
  },
  {
   "id": "the-gundis-kurdish-kitchen",
@@ -9238,7 +12294,17 @@
    "Pide"
   ],
   "lat": 41.93476,
-  "lng": -87.65358
+  "lng": -87.65358,
+  "why": {
+   "date": "Warm, unique Kurdish dinner",
+   "family": "Comfort food for all"
+  },
+  "sitePhotos": [
+   "/photos/the-gundis-kurdish-kitchen/s1.jpg",
+   "/photos/the-gundis-kurdish-kitchen/s2.jpg",
+   "/photos/the-gundis-kurdish-kitchen/s3.jpg",
+   "/photos/the-gundis-kurdish-kitchen/s4.jpg"
+  ]
  },
  {
   "id": "haisous-vietnamese-kitchen",
@@ -9262,6 +12328,16 @@
    "Crispy spring rolls"
   ],
   "lat": 41.85788,
-  "lng": -87.65352
+  "lng": -87.65352,
+  "why": {
+   "date": "Chef-driven Vietnamese",
+   "friends": "Share plates together"
+  },
+  "sitePhotos": [
+   "/photos/haisous-vietnamese-kitchen/1.jpg",
+   "/photos/haisous-vietnamese-kitchen/2.jpg",
+   "/photos/haisous-vietnamese-kitchen/3.jpg",
+   "/photos/haisous-vietnamese-kitchen/4.jpg"
+  ]
  }
 ]

@@ -65,8 +65,9 @@ button.tile, button.price-tag, button.craving, button.way { position: relative; 
 .price-tag {
   display: flex;
   align-items: baseline;
-  gap: 14px;
-  padding: 16px 20px 16px 40px;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  padding: 16px 44px 16px 40px;
   border-radius: 10px 22px 22px 10px;
   background: var(--white);
   box-shadow: inset 0 0 0 1.5px var(--line);
@@ -141,3 +142,6 @@ button.tile, button.price-tag, button.craving, button.way { position: relative; 
 
 .surprise .craving-plate { box-shadow: none; outline: 2px dashed var(--star); outline-offset: -6px; }
 .surprise:active .craving-plate { transform: scale(0.94) rotate(-12deg); }
+
+/* Surprise me sits alone, centered, on the last row */
+.craving.surprise { grid-column: 2; }

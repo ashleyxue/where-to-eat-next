@@ -7,9 +7,39 @@ import RadiusSlider from '../components/RadiusSlider.jsx';
 import RestaurantCard from '../components/RestaurantCard.jsx';
 import LocationPicker from '../components/LocationPicker.jsx';
 import { spoonIcon, youIcon } from '../components/SpoonMarker.js';
-import { rankRestaurants } from '../lib/rank.js';
-import { formatMiles } from '../lib/geo.js';
-import { RADIUS_MAX, cuisineGroupLabel, cuisineLabel, occasionLabel, priceLabel } from '../lib/options.js';
+import { WEIGHTS, rankRestaurants } from '../lib/rank.js';
+import { photosFor } from '../data/photos.js';
+import {
+  OCCASIONS, RADIUS_MAX, budgetRange, cuisineGroupLabel, cuisineIcon, cuisineLabel, occasionLabel, priceRange, travelLabel,
+} from '../lib/options.js';
+
+function Thumb({ photo }) {
+  const [broken, setBroken] = useState(false);
+  return broken ? (
+    <span className="thumb thumb-fallback" aria-hidden="true">{photo.emoji}</span>
+  ) : (
+    <img className="thumb" src={photo.url} alt="" loading="lazy" onError={() => setBroken(true)} />
+  );
+}
+
+/** One line on why this place suits the chosen occasion (or what it's better for). */
+function WhyLine({ r, occasion }) {
+  const o = OCCASIONS.find((x) => x.key === occasion);
+  if (r.why?.[occasion]) {
+    return (
+      <span className="result-why">
+        <span aria-hidden="true">{o?.emoji} </span>
+        <strong>{o?.label}:</strong> {r.why[occasion]}
+      </span>
+    );
+  }
+  const better = r.occasions.filter((x) => OCCASIONS.some((y) => y.key === x)).map(occasionLabel);
+  return (
+    <span className="result-why result-why-off">
+      Not a classic {o?.label.toLowerCase()} pick{better.length ? `; better for ${better.join(', ').toLowerCase()}` : ''}.
+    </span>
+  );
+}
 import './Results.css';
 
 const MILES_TO_M = 1609.34;
@@ -63,7 +93,7 @@ export default function Results({ answers, location, onLocationChange, onBack })
 
   const summary = [
     occasionLabel(answers.occasion),
-    answers.budgets.map(priceLabel).join(' / '),
+    answers.budgets.map(budgetRange).join(' / ') + ' pp',
     answers.cuisines.length ? answers.cuisines.map(cuisineGroupLabel).join(', ') : 'any cuisine',
   ].join(' · ');
 
@@ -100,11 +130,11 @@ export default function Results({ answers, location, onLocationChange, onBack })
             },
           }}
         />
-        {visible.map((r, i) => (
+        {visible.map((r) => (
           <Marker
             key={r.id}
             position={[r.lat, r.lng]}
-            icon={spoonIcon({ rank: i + 1, selected: r.id === selectedId })}
+            icon={spoonIcon({ selected: r.id === selectedId })}
             zIndexOffset={r.id === selectedId ? 900 : 0}
             title={r.name}
             eventHandlers={{ click: () => open(r.id) }}
@@ -151,28 +181,54 @@ export default function Results({ answers, location, onLocationChange, onBack })
           </div>
         )}
 
-        <ol className="result-list">
-          {visible.map((r, i) => (
+        {visible.length > 0 && (
+          <details className="how-ranked">
+            <summary>Best match first. How we rank</summary>
+            <ul>
+              {WEIGHTS.map((w) => (
+                <li key={w.key}>
+                  <span>{w.label}</span>
+                  <span className="how-bar" style={{ '--w': `${w.points}%` }} />
+                  <strong>{w.points}</strong>
+                </li>
+              ))}
+            </ul>
+            <p>Each place gets up to 100 points. Ties go to whichever is closer.</p>
+          </details>
+        )}
+
+        <ul className="result-list">
+          {visible.map((r) => (
             <li key={r.id}>
               <button
                 className={`result ${r.id === selectedId ? 'result-selected' : ''}`}
                 onClick={() => open(r.id)}
               >
-                <span className="result-rank">{i + 1}</span>
-                <span className="result-main">
+                <span className="result-thumbs">
+                  {photosFor(r, 3).map((ph, k) => (
+                    <Thumb key={k} photo={ph} />
+                  ))}
+                </span>
+                <span className="result-top">
                   <span className="result-name">{r.name}</span>
-                  <span className="result-sub">
-                    {r.neighborhood} · {cuisineLabel(r.cuisine[0])} · {priceLabel(r.price)}
+                  <span className="result-match" title="Match score out of 100">{r.match}% match</span>
+                </span>
+                <span className="result-sub">
+                  <span className="cuisine-icons">
+                    {r.cuisine.map((c) => (
+                      <span key={c} className="cuisine-icon" title={cuisineLabel(c)} role="img" aria-label={cuisineLabel(c)}>
+                        {cuisineIcon(c)}
+                      </span>
+                    ))}
                   </span>
-                  <span className="result-vibe">{r.vibe}</span>
+                  {r.neighborhood} · {priceRange(r)} pp
                 </span>
-                <span className="result-side">
-                  <span className="result-dist">{formatMiles(r.distance)}</span>
-                </span>
+                <WhyLine r={r} occasion={answers.occasion} />
+                <span className="result-travel">{travelLabel(r.distance, answers.mode)}</span>
               </button>
             </li>
           ))}
-        </ol>
+        </ul>
         {results.length > shown && (
           <button className="btn btn-ghost show-more" onClick={() => setShown((n) => n + PAGE)}>
             Show {Math.min(PAGE, results.length - shown)} more

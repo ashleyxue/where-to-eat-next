@@ -10,8 +10,8 @@ const SPOON_PATH =
   'C15.6 31 16.6 40 17.6 50 C18 54 16.4 57 14 57 C11.6 57 10 54 10.4 50 ' +
   'C11.4 40 12.4 31 11.8 25.6 C6.7 24.2 3 19.6 3 13.5 C3 6.6 7.4 1 14 1 Z';
 
-/** A tiny spoon pin, with the result's rank number in the bowl. */
-export function spoonIcon({ rank, selected }) {
+/** A tiny spoon pin. */
+export function spoonIcon({ selected }) {
   const fill = selected ? COLORS.selected : COLORS.pin;
   const scale = selected ? 1.3 : 1;
   const w = 28 * scale;
@@ -26,7 +26,6 @@ export function spoonIcon({ rank, selected }) {
         <path d="${SPOON_PATH}" fill="${fill}" stroke="#FFFDF7" stroke-width="1.6" stroke-linejoin="round"/>
         <ellipse cx="14" cy="14" rx="7.6" ry="9" fill="rgba(30,43,69,0.14)"/>
         <ellipse cx="10.2" cy="8.6" rx="2.2" ry="3.6" fill="rgba(255,253,247,0.45)" transform="rotate(-20 10.2 8.6)"/>
-        <text x="14" y="18" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11" font-weight="700" fill="#FFFDF7">${rank}</text>
       </svg>`,
   });
 }

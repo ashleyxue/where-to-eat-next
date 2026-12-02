@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import LocationPicker from '../components/LocationPicker.jsx';
-import { BUDGETS, CUISINE_GROUPS, DISTANCES, OCCASIONS } from '../lib/options.js';
+import { BUDGETS, CUISINE_GROUPS, DISTANCES, OCCASIONS, travelMinutes } from '../lib/options.js';
 import { getCurrentLocation } from '../lib/location.js';
 import './Quiz.css';
 
@@ -38,8 +38,10 @@ export default function Quiz({ initialAnswers, location, onLocationChange, onSub
   const back = () => (step === 0 ? onBack() : setStep(step - 1));
   const toggleCuisine = (k) => setCuisines((c) => (c.includes(k) ? c.filter((x) => x !== k) : [...c, k]));
 
-  const finish = (r) =>
-    onSubmit({ occasion, budgets: [budget], cuisines, radius: r ?? radius });
+  const finish = (r) => {
+    const d = DISTANCES.find((x) => x.key === (r ?? radius));
+    onSubmit({ occasion, budgets: [budget], cuisines, radius: r ?? radius, mode: d?.mode ?? 'walk' });
+  };
 
   return (
     <main className="screen quiz">
@@ -153,7 +155,7 @@ export default function Quiz({ initialAnswers, location, onLocationChange, onSub
                   <span className="way-emoji" aria-hidden="true">{d.emoji}</span>
                   <span className="way-text">
                     <span className="way-label">{d.label}</span>
-                    <span className="way-note">{d.note}</span>
+                    <span className="way-note">up to ~{travelMinutes(d.key, d.mode)} min · {d.key} mi</span>
                   </span>
                   <Star />
                 </button>

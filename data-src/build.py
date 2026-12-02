@@ -147,10 +147,39 @@ def main():
             w = wiki[r["id"]]
             r["photo"] = {k: w[k] for k in ("url", "credit", "license", "source")}
 
+    # Why each place fits an occasion (reasons.txt), per-person price (prices.txt),
+    # and photos scraped from the restaurant's own site (photos.json, from photos.py).
+    by_name = {r["name"]: r for r in rows}
+    for fname, apply in (("reasons.txt", "why"), ("prices.txt", "priceRange")):
+        for line in (ROOT / fname).read_text().splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            name, value = (x.strip() for x in line.split(" | ", 1))
+            if name not in by_name:
+                errors.append(f"{fname}: unknown restaurant {name!r}")
+                continue
+            if apply == "priceRange":
+                by_name[name]["priceRange"] = value
+            else:
+                why = {}
+                for part in value.split(";"):
+                    occ, text = (x.strip() for x in part.split(":", 1))
+                    if occ not in OCCASIONS:
+                        errors.append(f"reasons.txt ({name}): unknown occasion {occ!r}")
+                    why[occ] = text
+                by_name[name]["why"] = why
+    if errors:
+        print("\n".join(errors))
+        sys.exit(1)
+    site_photos = json.loads((ROOT / "photos.json").read_text()) if (ROOT / "photos.json").exists() else {}
+    for r in rows:
+        if site_photos.get(r["id"]):
+            r["sitePhotos"] = site_photos[r["id"]]
+
     OUT.write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n")
     gems = sum(r["gem"] for r in rows)
     print(f"Wrote {len(rows)} restaurants ({gems} hidden gems, {len(rows) - gems} local favorites) to {OUT}")
-    print(f"{sum('photo' in r for r in rows)} have a real Wikimedia photo")
+    print(f"{sum('photo' in r for r in rows)} have a real Wikimedia photo, {sum('sitePhotos' in r for r in rows)} have website photos")
     print(f"{by_osm} placed by OpenStreetMap address lookup, the rest by the street grid")
     if far:
         print("Check these:\n" + "\n".join(far))

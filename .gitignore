@@ -3,3 +3,6 @@ dist
 .DS_Store
 .env
 .env.*
+__pycache__/
+# Restaurant photos are downloaded for personal use; regenerate with data-src/photos.py and photos_search.py
+public/photos/
