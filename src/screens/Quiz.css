@@ -143,5 +143,5 @@ button.tile, button.price-tag, button.craving, button.way { position: relative; 
 .surprise .craving-plate { box-shadow: none; outline: 2px dashed var(--star); outline-offset: -6px; }
 .surprise:active .craving-plate { transform: scale(0.94) rotate(-12deg); }
 
-/* Surprise me sits alone, centered, on the last row */
+/* Any cuisine sits alone, centered, on the last row */
 .craving.surprise { grid-column: 2; }

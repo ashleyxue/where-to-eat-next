@@ -333,7 +333,7 @@ Tecalitlan | Ukrainian Village | 1814 W Chicago Ave | 800,1814 | mexican | 1 | f
 La Casa de Samuel | Little Village | 2834 W Cermak Rd | -2200,2834 | mexican | 2 | family | G | Exotic meats, handmade tortillas | A family-run Mexican restaurant known for grilled meats. | Carne asada; Handmade tortillas; Grilled quail
 Ixcateco Grill | Albany Park | 3402 W Montrose Ave | 4400,3402 | mexican | 2 | date | G | BYOB Oaxacan | A small, refined Mexican BYOB with chef-driven plates. | Mole; Duck; Ceviche
 90 Miles Cuban Cafe | Lincoln Park | 3101 N Clybourn Ave | 3101,1600 | latin | 1 | quick,friends | G | Cuban sandwiches | A colorful Cuban café with pressed sandwiches. | Cubano; Ropa vieja; Plantains
-Asador Bastian | River North | 214 W Erie St | 660,214 | latin | 4 | celebration | G | Basque steakhouse | A Basque-style steakhouse in a historic townhouse. | Galician beef chop; Seafood; Basque cheesecake
+Asador Bastian | River North | 214 W Erie St | 660,214 | mediterranean | 4 | celebration | G | Basque steakhouse | A Basque-style steakhouse in a historic townhouse. | Galician beef chop; Seafood; Basque cheesecake
 Maple & Ash | Gold Coast | 8 W Maple St | 1000,8 | american | 4 | celebration | H | Flashy steakhouse | A glitzy steakhouse with a dramatic seafood tower. | Seafood tower; Dry-aged steak; Cocktails
 Chicago Cut Steakhouse | River North | 300 N LaSalle Dr | 300,140 | american | 4 | celebration | H | Riverfront steakhouse | A classic steakhouse with river views. | Bone-in ribeye; Crab cakes; Creamed spinach
 Boeufhaus | Ukrainian Village | 1012 N Western Ave | 1012,2400 | american,french | 3 | date | G | Cozy brasserie steaks | A small, beloved brasserie known for its steaks and beef sandwich. | Ribeye; Beef sandwich; Frites

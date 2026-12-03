@@ -41,17 +41,23 @@ export const CUISINES = [
   { key: 'vegetarian', label: 'Veggie-friendly' },
 ];
 
-// What the quiz offers: a short list of groups, each covering several data tags.
+// What the quiz offers: based on Google Maps' cuisine list, with Asian food grouped
+// by region, and "Other" for everything else. Ordered by how many restaurants each covers; Other stays last.
 export const CUISINE_GROUPS = [
-  { key: 'italian', label: 'Italian', emoji: '🍝', includes: ['italian', 'pizza'] },
   { key: 'american', label: 'American', emoji: '🍔', includes: ['american', 'southern', 'seafood'] },
+  { key: 'east-asian', label: 'East & SE Asian', emoji: '🥢', includes: ['chinese', 'japanese', 'korean', 'thai', 'vietnamese', 'filipino'] },
+  { key: 'italian', label: 'Italian', emoji: '🍝', includes: ['italian', 'pizza'] },
   { key: 'mexican', label: 'Mexican & Latin', emoji: '🌮', includes: ['mexican', 'latin'] },
-  { key: 'asian', label: 'East & SE Asian', emoji: '🥟', includes: ['chinese', 'japanese', 'korean', 'thai', 'vietnamese', 'filipino'] },
+  { key: 'middle-eastern', label: 'Middle Eastern', emoji: '🧆', includes: ['middle-eastern'] },
+  { key: 'mediterranean', label: 'Mediterranean', emoji: '🫒', includes: ['mediterranean'] },
   { key: 'south-asian', label: 'South Asian', emoji: '🍛', includes: ['south-asian'] },
-  { key: 'african', label: 'African', emoji: '🍲', includes: ['african'] },
-  { key: 'mediterranean', label: 'Mediterranean', emoji: '🧆', includes: ['middle-eastern', 'mediterranean'] },
   { key: 'french', label: 'French', emoji: '🥐', includes: ['french'] },
-  { key: 'polish-german', label: 'Polish & German', emoji: '🥨', includes: ['eastern-european'] },
+  {
+    key: 'other',
+    label: 'Other',
+    emoji: '🌍',
+    includes: ['african', 'eastern-european', 'bakery-cafe', 'vegetarian'],
+  },
 ];
 
 /** All data tags covered by the chosen quiz groups. */
